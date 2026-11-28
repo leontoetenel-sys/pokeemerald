@@ -71,8 +71,8 @@ static const struct WeightedWildPokemon sWeighted_ROUTE110_water_mons[] = {
     {{15, 15, SPECIES_MUDKIP}, 5},
 };
 static const struct WeightedWildPokemon sWeighted_ROUTE117_water_mons[] = {
-    {{5, 35, SPECIES_MARILL}, 89},
-    {{20, 30, SPECIES_GOLDEEN}, 1},
+    {{8, 14, SPECIES_AZURILL}, 80},
+    {{20, 30, SPECIES_GOLDEEN}, 10},
     {{15, 15, SPECIES_SQUIRTLE}, 5},
     {{15, 15, SPECIES_MUDKIP}, 5},
 };
@@ -104,11 +104,13 @@ static const struct WeightedWildPokemon sWeighted_ROUTE116_land_mons[] = {
     {{7, 8, SPECIES_SKITTY}, 2},
 };
 static const struct WeightedWildPokemon sWeighted_ROUTE117_land_mons[] = {
-    {{13, 14, SPECIES_POOCHYENA}, 15},
+    {{13, 14, SPECIES_POOCHYENA}, 10},
     {{15, 15, SPECIES_SPEAROW}, 10},
-    {{13, 14, SPECIES_ODDISH}, 40},
+    {{13, 14, SPECIES_ODDISH}, 35},
     {{13, 13, SPECIES_WOOPER}, 10},
     {{13, 14, SPECIES_ILLUMISE}, 18},
+    {{13, 13, SPECIES_MARILL}, 5},
+    {{13, 13, SPECIES_AZURILL}, 5},
     {{13, 13, SPECIES_VOLBEAT}, 1},
     {{13, 13, SPECIES_SEEDOT}, 1},
     {{13, 14, SPECIES_HOUNDOUR}, 5},
