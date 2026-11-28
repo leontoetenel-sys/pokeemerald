@@ -456,21 +456,23 @@ static const struct WeightedWildPokemon sWeighted_SAFARI_ZONE_SOUTH_land_mons[] 
 };
 
 static const struct WeightedWildPokemon sWeighted_UNDERWATER_ROUTE124_water_mons[] = {
-    {{20, 30, SPECIES_CLAMPERL}, 50},
+    {{20, 30, SPECIES_CLAMPERL}, 45},
     {{20, 30, SPECIES_CHINCHOU}, 30},
     {{30, 35, SPECIES_CLAMPERL}, 5},
     {{30, 35, SPECIES_RELICANTH}, 4},
     {{30, 35, SPECIES_RELICANTH}, 1},
     {{25, 30, SPECIES_KABUTO}, 10},
+    {{25, 30, SPECIES_OMANYTE}, 5},
 };
 
 static const struct WeightedWildPokemon sWeighted_UNDERWATER_ROUTE126_water_mons[] = {
-    {{20, 30, SPECIES_CLAMPERL}, 50},
+    {{20, 30, SPECIES_CLAMPERL}, 45},
     {{20, 30, SPECIES_CHINCHOU}, 30},
     {{30, 35, SPECIES_CLAMPERL}, 5},
     {{30, 35, SPECIES_RELICANTH}, 4},
     {{30, 35, SPECIES_RELICANTH}, 1},
     {{25, 30, SPECIES_OMANYTE}, 10},
+    {{25, 30, SPECIES_KABUTO}, 5},
 };
 
 static const struct WeightedWildTable sWeightedWildTables[] = {
