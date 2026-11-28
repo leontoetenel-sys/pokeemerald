@@ -3489,6 +3489,13 @@ static const struct TrainerMonItemCustomMoves sParty_Flannery1[] = {
     .moves = {MOVE_OVERHEAT, MOVE_TACKLE, MOVE_SUNNY_DAY, MOVE_ATTRACT}
     },
     {
+    .iv = 200,
+    .lvl = 29,
+    .species = SPECIES_HOUNDOOM,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_SUNNY_DAY, MOVE_SOLAR_BEAM, MOVE_CRUNCH, MOVE_FLAMETHROWER}
+    },
+    {
     .iv = 250,
     .lvl = 31,
     .species = SPECIES_TORKOAL,
