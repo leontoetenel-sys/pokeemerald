@@ -8650,7 +8650,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Johanna[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_Gerald[] = {
     {
     .iv = 100,
-    .lvl = 23,
+    .lvl = 22,
+    .species = SPECIES_HOUNDOUR,
+    .moves = {MOVE_BITE, MOVE_SOLAR_BEAM, MOVE_SUNNY_DAY, MOVE_EMBER}
+    },
+    {
+    .iv = 100,
+    .lvl = 25,
     .species = SPECIES_KECLEON,
     .moves = {MOVE_FLAMETHROWER, MOVE_FURY_SWIPES, MOVE_FAINT_ATTACK, MOVE_BIND}
     }
@@ -8674,7 +8680,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_Vivian[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_Danielle[] = {
     {
     .iv = 100,
-    .lvl = 23,
+    .lvl = 22,
+    .species = SPECIES_HOUNDOUR,
+    .moves = {MOVE_BITE, MOVE_SOLAR_BEAM, MOVE_SUNNY_DAY, MOVE_EMBER}
+    },
+    {
+    .iv = 100,
+    .lvl = 25,
     .species = SPECIES_MEDITITE,
     .moves = {MOVE_BIDE, MOVE_DETECT, MOVE_CONFUSION, MOVE_FIRE_PUNCH}
     }
