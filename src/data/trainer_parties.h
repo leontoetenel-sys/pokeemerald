@@ -2480,6 +2480,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Axle[] = {
     .iv = 100,
     .lvl = 23,
     .species = SPECIES_NUMEL,
+    },
+    {
+    .iv = 100,
+    .lvl = 25,
+    .species = SPECIES_GROWLITHE,
     }
 };
 
@@ -2492,6 +2497,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Jace[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Keegan[] = {
+    {
+    .iv = 120,
+    .lvl = 21,
+    .species = SPECIES_PONYTA,
+    },
     {
     .iv = 120,
     .lvl = 23,
