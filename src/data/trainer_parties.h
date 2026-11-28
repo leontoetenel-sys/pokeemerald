@@ -2719,6 +2719,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Brent[] = {
     .iv = 100,
     .lvl = 26,
     .species = SPECIES_SURSKIT,
+    },
+    {
+    .iv = 100,
+    .lvl = 28,
+    .species = SPECIES_SCYTHER,
     }
 };
 
@@ -8251,6 +8256,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Kent[] = {
     .iv = 0,
     .lvl = 25,
     .species = SPECIES_NINJASK,
+    },
+    {
+    .iv = 0,
+    .lvl = 27,
+    .species = SPECIES_PINSIR,
     }
 };
 
