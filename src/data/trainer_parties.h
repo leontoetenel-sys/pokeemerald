@@ -4016,6 +4016,12 @@ static const struct TrainerMonItemDefaultMoves sParty_Vanessa[] = {
     .lvl = 30,
     .species = SPECIES_PIKACHU,
     .heldItem = ITEM_ORAN_BERRY
+    },
+    {
+    .iv = 0,
+    .lvl = 30,
+    .species = SPECIES_MEOWTH,
+    .heldItem = ITEM_NONE
     }
 };
 
