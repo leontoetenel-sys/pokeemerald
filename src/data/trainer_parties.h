@@ -3542,6 +3542,13 @@ static const struct TrainerMonItemCustomMoves sParty_Norman1[] = {
     .moves = {MOVE_SLASH, MOVE_BELLY_DRUM, MOVE_FACADE, MOVE_HEADBUTT}
     },
     {
+    .iv = 200,
+    .lvl = 32,
+    .species = SPECIES_PERSIAN,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_FAKE_OUT, MOVE_SLASH, MOVE_BITE, MOVE_FACADE}
+    },
+    {
     .iv = 250,
     .lvl = 35,
     .species = SPECIES_SLAKING,
