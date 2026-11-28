@@ -439,7 +439,24 @@ static const struct WeightedWildPokemon sWeighted_ROUTE121_land_mons[] = {
     {{24, 27, SPECIES_MEOWTH}, 5},
 };
 
+static const struct WeightedWildPokemon sWeighted_SAFARI_ZONE_SOUTH_land_mons[] = {
+    {{25, 25, SPECIES_ODDISH}, 18},
+    {{27, 27, SPECIES_ODDISH}, 20},
+    {{25, 25, SPECIES_GIRAFARIG}, 10},
+    {{27, 27, SPECIES_GIRAFARIG}, 10},
+    {{25, 25, SPECIES_NATU}, 10},
+    {{25, 25, SPECIES_DODUO}, 10},
+    {{25, 25, SPECIES_GLOOM}, 5},
+    {{27, 27, SPECIES_WOBBUFFET}, 5},
+    {{25, 25, SPECIES_PIKACHU}, 4},
+    {{27, 27, SPECIES_WOBBUFFET}, 4},
+    {{27, 27, SPECIES_PIKACHU}, 1},
+    {{29, 29, SPECIES_WOBBUFFET}, 1},
+    {{25, 30, SPECIES_CHANSEY}, 2},
+};
+
 static const struct WeightedWildTable sWeightedWildTables[] = {
+    {20, WILD_AREA_LAND, ARRAY_COUNT(sWeighted_SAFARI_ZONE_SOUTH_land_mons), sWeighted_SAFARI_ZONE_SOUTH_land_mons},
     {35, WILD_AREA_LAND, ARRAY_COUNT(sWeighted_ROUTE121_land_mons), sWeighted_ROUTE121_land_mons},
     {44, WILD_AREA_LAND, ARRAY_COUNT(sWeighted_MT_PYRE_SUMMIT_land_mons), sWeighted_MT_PYRE_SUMMIT_land_mons},
     {8, WILD_AREA_LAND, ARRAY_COUNT(sWeighted_ROUTE113_land_mons), sWeighted_ROUTE113_land_mons},
