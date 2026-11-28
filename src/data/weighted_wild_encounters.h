@@ -423,7 +423,7 @@ static const struct WeightedWildPokemon sWeighted_MT_PYRE_SUMMIT_land_mons[] = {
     {{28, 35, SPECIES_SABLEYE}, 10},
 };
 static const struct WeightedWildPokemon sWeighted_ROUTE121_land_mons[] = {
-    {{26, 26, SPECIES_POOCHYENA}, 18},
+    {{26, 26, SPECIES_POOCHYENA}, 13},
     {{26, 26, SPECIES_SHUPPET}, 20},
     {{26, 26, SPECIES_MIGHTYENA}, 10},
     {{28, 28, SPECIES_SHUPPET}, 10},
@@ -436,6 +436,7 @@ static const struct WeightedWildPokemon sWeighted_ROUTE121_land_mons[] = {
     {{28, 28, SPECIES_WINGULL}, 1},
     {{25, 25, SPECIES_KECLEON}, 1},
     {{28, 30, SPECIES_PERSIAN}, 2},
+    {{24, 27, SPECIES_MEOWTH}, 5},
 };
 
 static const struct WeightedWildTable sWeightedWildTables[] = {
