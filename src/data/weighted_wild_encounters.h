@@ -455,7 +455,27 @@ static const struct WeightedWildPokemon sWeighted_SAFARI_ZONE_SOUTH_land_mons[] 
     {{25, 30, SPECIES_CHANSEY}, 2},
 };
 
+static const struct WeightedWildPokemon sWeighted_UNDERWATER_ROUTE124_water_mons[] = {
+    {{20, 30, SPECIES_CLAMPERL}, 50},
+    {{20, 30, SPECIES_CHINCHOU}, 30},
+    {{30, 35, SPECIES_CLAMPERL}, 5},
+    {{30, 35, SPECIES_RELICANTH}, 4},
+    {{30, 35, SPECIES_RELICANTH}, 1},
+    {{25, 30, SPECIES_KABUTO}, 10},
+};
+
+static const struct WeightedWildPokemon sWeighted_UNDERWATER_ROUTE126_water_mons[] = {
+    {{20, 30, SPECIES_CLAMPERL}, 50},
+    {{20, 30, SPECIES_CHINCHOU}, 30},
+    {{30, 35, SPECIES_CLAMPERL}, 5},
+    {{30, 35, SPECIES_RELICANTH}, 4},
+    {{30, 35, SPECIES_RELICANTH}, 1},
+    {{25, 30, SPECIES_OMANYTE}, 10},
+};
+
 static const struct WeightedWildTable sWeightedWildTables[] = {
+    {91, WILD_AREA_WATER, ARRAY_COUNT(sWeighted_UNDERWATER_ROUTE124_water_mons), sWeighted_UNDERWATER_ROUTE124_water_mons},
+    {21, WILD_AREA_WATER, ARRAY_COUNT(sWeighted_UNDERWATER_ROUTE126_water_mons), sWeighted_UNDERWATER_ROUTE126_water_mons},
     {20, WILD_AREA_LAND, ARRAY_COUNT(sWeighted_SAFARI_ZONE_SOUTH_land_mons), sWeighted_SAFARI_ZONE_SOUTH_land_mons},
     {35, WILD_AREA_LAND, ARRAY_COUNT(sWeighted_ROUTE121_land_mons), sWeighted_ROUTE121_land_mons},
     {44, WILD_AREA_LAND, ARRAY_COUNT(sWeighted_MT_PYRE_SUMMIT_land_mons), sWeighted_MT_PYRE_SUMMIT_land_mons},
