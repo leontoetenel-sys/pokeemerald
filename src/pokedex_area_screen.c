@@ -96,7 +96,8 @@ static void BuildAreaGlowTilemap(void);
 static void SetAreaHasMon(u16, u16);
 static void SetSpecialMapHasMon(u16, u16);
 static mapsec_u16_t GetRegionMapSectionId(u8, u8);
-static bool8 MapHasSpecies(const struct WildPokemonHeader *, u16);
+static bool8 MapHasSpecies(const struct WildPokemonHeader *, u16, u16);
+static bool8 MethodHasSpecies(u16, const struct WildPokemonInfo *, u16, u16);
 static bool8 MonListHasSpecies(const struct WildPokemonInfo *, u16, u16);
 static void DoAreaGlow(void);
 static void Task_ShowPokedexAreaScreen(u8);
@@ -287,7 +288,7 @@ static void FindMapsWithMon(u16 species)
         // Add regular species to the area map
         for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
         {
-            if (MapHasSpecies(&gWildMonHeaders[i], species))
+            if (MapHasSpecies(&gWildMonHeaders[i], i, species))
             {
                 switch (gWildMonHeaders[i].mapGroup)
                 {
@@ -375,9 +376,20 @@ static mapsec_u16_t GetRegionMapSectionId(u8 mapGroup, u8 mapNum)
     return Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum)->regionMapSectionId;
 }
 
-static bool8 MapHasSpecies(const struct WildPokemonHeader *info, u16 species)
+static bool8 MethodHasSpecies(u16 headerId, const struct WildPokemonInfo *info, u16 species, u16 size)
 {
-    // If this is a header for Altering Cave, skip it if it's not the current Altering Cave encounter set
+    bool8 hasWeightedTable;
+
+    if (WeightedWildEncounterHasSpecies(headerId, info, species, &hasWeightedTable))
+        return TRUE;
+    if (hasWeightedTable)
+        return FALSE;
+    return MonListHasSpecies(info, species, size);
+}
+
+static bool8 MapHasSpecies(const struct WildPokemonHeader *info, u16 headerId, u16 species)
+{
+    // Altering Cave uses multiple headers for one map; only the active set is visible.
     if (GetRegionMapSectionId(info->mapGroup, info->mapNum) == MAPSEC_ALTERING_CAVE)
     {
         sPokedexAreaScreen->alteringCaveCounter++;
@@ -385,19 +397,15 @@ static bool8 MapHasSpecies(const struct WildPokemonHeader *info, u16 species)
             return FALSE;
     }
 
-    if (MonListHasSpecies(info->landMonsInfo, species, NUM_LAND_MONS_ENCOUNTER_SLOTS))
+    if (MethodHasSpecies(headerId, info->landMonsInfo, species, NUM_LAND_MONS_ENCOUNTER_SLOTS))
         return TRUE;
-    if (MonListHasSpecies(info->waterMonsInfo, species, NUM_WATER_MONS_ENCOUNTER_SLOTS))
+    if (MethodHasSpecies(headerId, info->waterMonsInfo, species, NUM_WATER_MONS_ENCOUNTER_SLOTS))
         return TRUE;
-// When searching the fishing encounters, this incorrectly uses the size of the land encounters.
-// As a result it's reading out of bounds of the fishing encounters tables.
-#ifdef BUGFIX
+    if (MethodHasSpecies(headerId, info->rockSmashMonsInfo, species, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS))
+        return TRUE;
     if (MonListHasSpecies(info->fishingMonsInfo, species, NUM_FISHING_MONS_ENCOUNTER_SLOTS))
-#else
-    if (MonListHasSpecies(info->fishingMonsInfo, species, NUM_LAND_MONS_ENCOUNTER_SLOTS))
-#endif
         return TRUE;
-    if (MonListHasSpecies(info->rockSmashMonsInfo, species, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS))
+    if (info->fishingMonsInfo != NULL && SpecialFishingEncounterHasSpecies(headerId, species))
         return TRUE;
     return FALSE;
 }

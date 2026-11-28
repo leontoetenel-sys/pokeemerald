@@ -421,6 +421,53 @@ static void CreateWildMon(u16 species, u8 level)
 
 #include "data/weighted_wild_encounters.h"
 
+bool8 WeightedWildEncounterHasSpecies(u16 headerId, const struct WildPokemonInfo *info, u16 species, bool8 *hasWeightedTable)
+{
+    u16 i;
+    u8 j;
+
+    *hasWeightedTable = FALSE;
+    if (info == NULL)
+        return FALSE;
+
+    for (i = 0; i < ARRAY_COUNT(sWeightedWildTables); i++)
+    {
+        const struct WeightedWildTable *table = &sWeightedWildTables[i];
+        const struct WildPokemonHeader *header = &gWildMonHeaders[headerId];
+
+        if (table->headerId != headerId)
+            continue;
+        if ((table->area == WILD_AREA_LAND && header->landMonsInfo != info)
+         || (table->area == WILD_AREA_WATER && header->waterMonsInfo != info)
+         || (table->area == WILD_AREA_ROCKS && header->rockSmashMonsInfo != info))
+            continue;
+
+        *hasWeightedTable = TRUE;
+        for (j = 0; j < table->count; j++)
+        {
+            if (table->mons[j].weight != 0 && table->mons[j].mon.species == species)
+                return TRUE;
+        }
+        return FALSE;
+    }
+    return FALSE;
+}
+
+bool8 SpecialFishingEncounterHasSpecies(u16 headerId, u16 species)
+{
+    if ((headerId == 5 || headerId == 11 || headerId == 12)
+     && (species == SPECIES_MUDKIP || species == SPECIES_SQUIRTLE))
+        return TRUE;
+    if ((headerId == 28 || headerId == 29 || headerId == 30)
+     && (species == SPECIES_KRABBY || species == SPECIES_SEEL || species == SPECIES_MANTINE
+      || species == SPECIES_DRATINI || species == SPECIES_LAPRAS))
+        return TRUE;
+    if (headerId == 31 && (species == SPECIES_DRATINI || species == SPECIES_LAPRAS))
+        return TRUE;
+    return FALSE;
+}
+
+
 static const struct WildPokemon *ChooseWeightedWildMon(const struct WildPokemonInfo *info, u8 area, bool8 useAbility)
 {
     u16 headerId = GetCurrentMapWildMonHeaderId();
