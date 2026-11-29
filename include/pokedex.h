@@ -18,6 +18,16 @@ enum
     FLAG_SET_CAUGHT
 };
 
+// Static ADV Smogon tier groups. These are Pokédex metadata only; they are
+// deliberately not stored in a save file or on an individual Pokémon.
+enum SmogonRating
+{
+    SMOGON_RATING_WEAK,
+    SMOGON_RATING_NORMAL,
+    SMOGON_RATING_MIGHTY,
+    SMOGON_RATING_LEGENDARY,
+};
+
 struct PokedexEntry
 {
     /*0x00*/ u8 categoryName[12];
@@ -29,6 +39,7 @@ struct PokedexEntry
     /*0x18*/ u16 pokemonOffset;
     /*0x1A*/ u16 trainerScale;
     /*0x1C*/ u16 trainerOffset;
+    /*0x1E*/ u8 smogonRating;
 };  /*size = 0x20*/
 
 void ResetPokedex(void);
