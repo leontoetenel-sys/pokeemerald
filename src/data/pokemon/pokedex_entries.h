@@ -46,6 +46,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 388,
         .trainerOffset = 6,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_CHARMANDER] =
@@ -82,6 +83,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 302,
         .trainerOffset = 3,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SQUIRTLE] =
@@ -118,6 +120,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -1,
         .trainerScale = 293,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_CATERPIE] =
@@ -274,6 +277,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_EKANS] =
@@ -346,6 +350,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 11,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_NIDORAN_F] =
@@ -382,6 +387,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_NIDORAN_M] =
@@ -418,6 +424,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_CLEFAIRY] =
@@ -550,6 +557,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_PARAS] =
@@ -622,6 +630,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 18,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MEOWTH] =
@@ -670,6 +679,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 273,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_MANKEY] =
@@ -718,6 +728,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 312,
         .trainerOffset = 4,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_POLIWAG] =
@@ -778,6 +789,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_ALAKAZAM] =
@@ -790,6 +802,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MACHOP] =
@@ -826,6 +839,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 269,
         .trainerOffset = -1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_BELLSPROUT] =
@@ -886,6 +900,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 312,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_GEODUDE] =
@@ -922,6 +937,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 296,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_PONYTA] =
@@ -970,6 +986,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 6,
         .trainerScale = 296,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MAGNEMITE] =
@@ -994,6 +1011,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_FARFETCHD] =
@@ -1030,6 +1048,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 268,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SEEL] =
@@ -1078,6 +1097,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 2,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_SHELLDER] =
@@ -1102,6 +1122,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 269,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_GASTLY] =
@@ -1138,6 +1159,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 2,
         .trainerScale = 302,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_ONIX] =
@@ -1222,6 +1244,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_EXEGGCUTE] =
@@ -1246,6 +1269,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 309,
         .trainerOffset = 5,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_CUBONE] =
@@ -1270,6 +1294,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 12,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_HITMONLEE] =
@@ -1282,6 +1307,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 259,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_HITMONCHAN] =
@@ -1330,6 +1356,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_RHYHORN] =
@@ -1354,6 +1381,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 299,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_CHANSEY] =
@@ -1366,6 +1394,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 7,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_TANGELA] =
@@ -1390,6 +1419,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 387,
         .trainerOffset = 8,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_HORSEA] =
@@ -1462,6 +1492,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MR_MIME] =
@@ -1486,6 +1517,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 293,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_JYNX] =
@@ -1498,6 +1530,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 300,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_ELECTABUZZ] =
@@ -1510,6 +1543,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_MAGMAR] =
@@ -1534,6 +1568,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 2,
         .trainerScale = 257,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_TAUROS] =
@@ -1546,6 +1581,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MAGIKARP] =
@@ -1570,6 +1606,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 6,
         .trainerScale = 481,
         .trainerOffset = 13,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_LAPRAS] =
@@ -1582,6 +1619,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 10,
         .trainerScale = 423,
         .trainerOffset = 8,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_DITTO] =
@@ -1618,6 +1656,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_JOLTEON] =
@@ -1630,6 +1669,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_FLAREON] =
@@ -1678,6 +1718,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 7,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_KABUTO] =
@@ -1714,6 +1755,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 302,
         .trainerOffset = 4,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SNORLAX] =
@@ -1726,6 +1768,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 423,
         .trainerOffset = 11,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_ARTICUNO] =
@@ -1738,6 +1781,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 309,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_ZAPDOS] =
@@ -1750,6 +1794,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 318,
         .trainerOffset = 3,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MOLTRES] =
@@ -1762,6 +1807,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 387,
         .trainerOffset = 8,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_DRATINI] =
@@ -1798,6 +1844,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 309,
         .trainerOffset = 4,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MEWTWO] =
@@ -1810,6 +1857,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 309,
         .trainerOffset = 4,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_MEW] =
@@ -1822,6 +1870,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -2,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_CHIKORITA] =
@@ -1894,6 +1943,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 268,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_TOTODILE] =
@@ -1930,6 +1980,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 342,
         .trainerOffset = 7,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_SENTRET] =
@@ -2038,6 +2089,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 281,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_CHINCHOU] =
@@ -2062,6 +2114,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 6,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_PICHU] =
@@ -2182,6 +2235,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_BELLOSSOM] =
@@ -2278,6 +2332,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_AIPOM] =
@@ -2350,6 +2405,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_ESPEON] =
@@ -2362,6 +2418,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 14,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_UMBREON] =
@@ -2374,6 +2431,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 11,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MURKROW] =
@@ -2398,6 +2456,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 309,
         .trainerOffset = 5,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_MISDREAVUS] =
@@ -2410,6 +2469,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -8,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_UNOWN] =
@@ -2434,6 +2494,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_GIRAFARIG] =
@@ -2446,6 +2507,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_PINECO] =
@@ -2470,6 +2532,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 5,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_DUNSPARCE] =
@@ -2494,6 +2557,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -1,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_STEELIX] =
@@ -2506,6 +2570,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 516,
         .trainerOffset = 13,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SNUBBULL] =
@@ -2530,6 +2595,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_QWILFISH] =
@@ -2542,6 +2608,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_SCIZOR] =
@@ -2554,6 +2621,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 1,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SHUCKLE] =
@@ -2578,6 +2646,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SNEASEL] =
@@ -2614,6 +2683,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SLUGMA] =
@@ -2734,6 +2804,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 271,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_HOUNDOUR] =
@@ -2758,6 +2829,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_KINGDRA] =
@@ -2770,6 +2842,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 287,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_PHANPY] =
@@ -2794,6 +2867,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 9,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_PORYGON2] =
@@ -2806,6 +2880,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 17,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_STANTLER] =
@@ -2830,6 +2905,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 5,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_TYROGUE] =
@@ -2854,6 +2930,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 2,
         .trainerScale = 257,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_SMOOCHUM] =
@@ -2902,6 +2979,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 5,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_BLISSEY] =
@@ -2914,6 +2992,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 310,
         .trainerOffset = 3,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_RAIKOU] =
@@ -2926,6 +3005,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 345,
         .trainerOffset = 7,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_ENTEI] =
@@ -2938,6 +3018,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 345,
         .trainerOffset = 7,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SUICUNE] =
@@ -2950,6 +3031,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 345,
         .trainerOffset = 7,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_LARVITAR] =
@@ -2986,6 +3068,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 345,
         .trainerOffset = 7,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_LUGIA] =
@@ -2998,6 +3081,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 721,
         .trainerOffset = 19,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_HO_OH] =
@@ -3010,6 +3094,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 610,
         .trainerOffset = 17,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_CELEBI] =
@@ -3022,6 +3107,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -10,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_TREECKO] =
@@ -3058,6 +3144,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -1,
         .trainerScale = 275,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_TORCHIC] =
@@ -3094,6 +3181,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 301,
         .trainerOffset = 4,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_MUDKIP] =
@@ -3130,6 +3218,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_POOCHYENA] =
@@ -3178,6 +3267,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 7,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_WURMPLE] =
@@ -3274,6 +3364,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 268,
         .trainerOffset = -1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SEEDOT] =
@@ -3334,6 +3425,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 15,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_WINGULL] =
@@ -3394,6 +3486,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SURSKIT] =
@@ -3442,6 +3535,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 6,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SLAKOTH] =
@@ -3478,6 +3572,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 2,
         .trainerScale = 300,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_NINCADA] =
@@ -3502,6 +3597,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -9,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_SHEDINJA] =
@@ -3574,6 +3670,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 343,
         .trainerOffset = 7,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_AZURILL] =
@@ -3706,6 +3803,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 5,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_ELECTRIKE] =
@@ -3730,6 +3828,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 257,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_PLUSLE] =
@@ -3922,6 +4021,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_SPINDA] =
@@ -3970,6 +4070,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 268,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_CACNEA] =
@@ -4018,6 +4119,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_ZANGOOSE] =
@@ -4030,6 +4132,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_SEVIPER] =
@@ -4054,6 +4157,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_SOLROCK] =
@@ -4066,6 +4170,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_BARBOACH] =
@@ -4138,6 +4243,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 280,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_LILEEP] =
@@ -4162,6 +4268,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_ANORITH] =
@@ -4186,6 +4293,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 271,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_FEEBAS] =
@@ -4210,6 +4318,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 360,
         .trainerOffset = 7,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_CASTFORM] =
@@ -4282,6 +4391,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 299,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_TROPIUS] =
@@ -4330,6 +4440,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 19,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_SNORUNT] =
@@ -4390,6 +4501,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_CLAMPERL] =
@@ -4426,6 +4538,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 5,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_RELICANTH] =
@@ -4486,6 +4599,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_BELDUM] =
@@ -4522,6 +4636,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 4,
         .trainerScale = 447,
         .trainerOffset = 9,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_REGIROCK] =
@@ -4534,6 +4649,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 2,
         .trainerScale = 309,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_REGICE] =
@@ -4546,6 +4662,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 301,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_REGISTEEL] =
@@ -4558,6 +4675,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 359,
         .trainerOffset = 6,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_LATIAS] =
@@ -4570,6 +4688,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_LATIOS] =
@@ -4582,6 +4701,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 294,
         .trainerOffset = 3,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_KYOGRE] =
@@ -4594,6 +4714,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 614,
         .trainerOffset = 13,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_GROUDON] =
@@ -4606,6 +4727,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 515,
         .trainerOffset = 14,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_RAYQUAZA] =
@@ -4618,6 +4740,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 448,
         .trainerOffset = 12,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 
     [NATIONAL_DEX_JIRACHI] =
@@ -4630,6 +4753,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = -8,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_DEOXYS] =
@@ -4642,5 +4766,6 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 290,
         .trainerOffset = 2,
+        .smogonRating = SMOGON_RATING_LEGENDARY,
     },
 };
