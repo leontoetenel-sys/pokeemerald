@@ -1920,6 +1920,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 277,
         .trainerOffset = 1,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_CYNDAQUIL] =
