@@ -373,6 +373,7 @@ gBattleAnims_Moves::
 	.4byte Move_DOOM_DESIRE
 	.4byte Move_PSYCHO_BOOST
 	.4byte Move_AIR_SLASH
+	.4byte Move_AURA_SPHERE
 	.4byte Move_COUNT @ sentinel
 
 	.align 2
@@ -3055,6 +3056,29 @@ Move_AIR_SLASH:
 	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_TARGET
 	waitforvisualfinish
 	call UnsetSkyBg
+	end
+
+Move_AURA_SPHERE:
+	loadspritegfx ANIM_TAG_IMPACT_2
+	monbg ANIM_ATK_PARTNER
+	splitbgprio ANIM_ATTACKER
+	setalpha 12, 8
+	fadetobg BG_AURA_SPHERE
+	waitbgfadeout
+	createvisualtask AnimTask_StartSlidingBg, 5, -2304, 0, 1, -1
+	waitbgfadein
+	playsewithpan SE_M_SKY_UPPERCUT, SOUND_PAN_MIDDLE
+	delay 60
+	createsprite gAuraSphereBlast, ANIM_TARGET, 3, 0
+	playsewithpan SE_M_SWAGGER, SOUND_PAN_ATTACKER
+	delay 16
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 8, 0, 16, 1
+	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_TARGET
+	waitforvisualfinish
+	call UnsetSkyBg
+	clearmonbg ANIM_ATK_PARTNER
+	blendoff
+	delay 1
 	end
 
 Move_STRUGGLE:
