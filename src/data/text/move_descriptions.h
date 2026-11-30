@@ -1429,6 +1429,10 @@ static const u8 sDischargeDescription[] = _(
     "Een elektrische golf.\n"
     "Kan iedereen verlammen.");
 
+static const u8 sGigaImpactDescription[] = _(
+    "Een enorme botsing.\n"
+    "Daarna een beurt rust.");
+
 // MOVE_NONE is ignored in this table. Make sure to always subtract 1 before getting the right pointer.
 const u8 *const gMoveDescriptionPointers[MOVES_COUNT - 1] =
 {
@@ -1789,4 +1793,5 @@ const u8 *const gMoveDescriptionPointers[MOVES_COUNT - 1] =
     [MOVE_AIR_SLASH - 1] = sAirSlashDescription,
     [MOVE_AURA_SPHERE - 1] = sAuraSphereDescription,
     [MOVE_DISCHARGE - 1] = sDischargeDescription,
+    [MOVE_GIGA_IMPACT - 1] = sGigaImpactDescription,
 };
