@@ -165,7 +165,7 @@ const struct MonCoords gMonBackPicCoords[] =
     [SPECIES_TOTODILE]    = { .size = MON_COORDS_SIZE(48, 48), .y_offset = 11 },
     [SPECIES_CROCONAW]    = { .size = MON_COORDS_SIZE(48, 56), .y_offset =  7 },
     [SPECIES_FERALIGATR]  = { .size = MON_COORDS_SIZE(64, 64), .y_offset =  1 },
-    [SPECIES_SENTRET]     = { .size = MON_COORDS_SIZE(48, 56), .y_offset =  5 },
+    [SPECIES_SENTRET]     = { .size = MON_COORDS_SIZE(40, 56), .y_offset =   11 },
     [SPECIES_FURRET]      = { .size = MON_COORDS_SIZE(48, 48), .y_offset =  8 },
     [SPECIES_HOOTHOOT]    = { .size = MON_COORDS_SIZE(48, 48), .y_offset =  8 },
     [SPECIES_NOCTOWL]     = { .size = MON_COORDS_SIZE(48, 64), .y_offset =  3 },
