@@ -977,16 +977,16 @@ const u8 gFurretPokedexText[] = _(
     "vol giftige doornen zitten.");
 
 const u8 gHoothootPokedexText[] = _(
-    "Een orgaan in zijn lijf voelt\n"
-    "hoe de aarde draait. Daarmee\n"
-    "weet HOOTHOOT elke dag precies\n"
-    "op welk moment hij moet roepen.");
+    "TOGEKISS verschijnt op plekken\n"
+    "waar vrede en vreugde heersen.\n"
+    "Hij brengt geluk aan mensen\n"
+    "die goed voor elkaar zorgen." );
 
 const u8 gNoctowlPokedexText[] = _(
-    "NOCTOWL vangt prooi in het donker.\n"
-    "Zijn scherpe ogen hebben maar\n"
-    "weinig licht nodig. Zijn soepele\n"
-    "vleugels maken geen geluid.");
+    "ELECTIVIRE raakt zijn vijand\n"
+    "met zijn twee staarten.\n"
+    "Hij kan enorme hoeveelheden\n"
+    "elektriciteit opwekken." );
 
 const u8 gLedybaPokedexText[] = _(
     "Bij de aanzet van hun poten\n"
