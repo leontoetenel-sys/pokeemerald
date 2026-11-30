@@ -971,10 +971,10 @@ const u8 gSentretPokedexText[] = _(
     "dat niesbuien veroorzaakt.");
 
 const u8 gFurretPokedexText[] = _(
-    "FURRET is slank. Bij een aanval\n"
-    "wurmt hij zich door nauwe kieren\n"
-    "om te ontsnappen. Met zijn korte\n"
-    "poten is hij snel en behendig.");
+    "Met een zoete geur lokt ROSERADE\n"
+    "zijn prooi. Hij beweegt als een\n"
+    "danser en slaat met zwepen die\n"
+    "vol giftige doornen zitten.");
 
 const u8 gHoothootPokedexText[] = _(
     "Een orgaan in zijn lijf voelt\n"
