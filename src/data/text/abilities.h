@@ -1,3 +1,4 @@
+static const u8 sMotorDriveDescription[] = _("Stroom verhoogt SPEED.");
 static const u8 sNoneDescription[] = _("Geen speciale vaardigheid.");
 static const u8 sStenchDescription[] = _("Weert wilde POKéMON af.");
 static const u8 sDrizzleDescription[] = _("Laat het regenen in gevecht.");
@@ -157,6 +158,7 @@ const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
     [ABILITY_SHELL_ARMOR] = _("SHELL ARMOR"),
     [ABILITY_CACOPHONY] = _("CACOPHONY"),
     [ABILITY_AIR_LOCK] = _("AIR LOCK"),
+    [ABILITY_MOTOR_DRIVE] = _("MOTOR DRIVE"),
 };
 
 const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
@@ -239,4 +241,5 @@ const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
     [ABILITY_SHELL_ARMOR] = sShellArmorDescription,
     [ABILITY_CACOPHONY] = sCacophonyDescription,
     [ABILITY_AIR_LOCK] = sAirLockDescription,
+    [ABILITY_MOTOR_DRIVE] = sMotorDriveDescription,
 };
