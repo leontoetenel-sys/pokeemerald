@@ -490,7 +490,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
     } },
 
@@ -515,7 +514,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
     } },
 
@@ -853,7 +851,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
     } },
@@ -891,7 +888,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
     } },
@@ -969,7 +965,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
     } },
@@ -1005,7 +1000,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
     } },
@@ -1031,7 +1025,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .STEEL_WING = TRUE,
-        .SNATCH = TRUE,
     } },
 
     [SPECIES_GOLBAT] = { .learnset = {
@@ -1056,7 +1049,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .STEEL_WING = TRUE,
-        .SNATCH = TRUE,
     } },
 
     [SPECIES_ODDISH] = { .learnset = {
@@ -1282,7 +1274,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .FLASH = TRUE,
     } },
@@ -1313,7 +1304,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .FLASH = TRUE,
     } },
@@ -1600,7 +1590,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -1630,7 +1619,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -1661,7 +1649,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -1718,6 +1705,7 @@ const union {
     } },
 
     [SPECIES_MACHAMP] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .TOXIC = TRUE,
         .BULK_UP = TRUE,
@@ -1908,6 +1896,7 @@ const union {
     } },
 
     [SPECIES_GOLEM] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .ROAR = TRUE,
         .TOXIC = TRUE,
@@ -2312,7 +2301,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
     } },
 
     [SPECIES_HAUNTER] = { .learnset = {
@@ -2337,7 +2325,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
     } },
 
     [SPECIES_GENGAR] = { .learnset = {
@@ -2366,7 +2353,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .ROCK_SMASH = TRUE,
     } },
@@ -2420,7 +2406,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -2450,7 +2435,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -2829,6 +2813,7 @@ const union {
     } },
 
     [SPECIES_RHYDON] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .ROAR = TRUE,
         .TOXIC = TRUE,
@@ -2900,7 +2885,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
         .ROCK_SMASH = TRUE,
@@ -2930,6 +2914,7 @@ const union {
     } },
 
     [SPECIES_KANGASKHAN] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .WATER_PULSE = TRUE,
         .ROAR = TRUE,
@@ -3140,7 +3125,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -3274,6 +3258,7 @@ const union {
     } },
 
     [SPECIES_TAUROS] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .WATER_PULSE = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
@@ -3309,6 +3294,7 @@ const union {
     } },
 
     [SPECIES_GYARADOS] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .WATER_PULSE = TRUE,
         .ROAR = TRUE,
         .TOXIC = TRUE,
@@ -3636,6 +3622,7 @@ const union {
     } },
 
     [SPECIES_SNORLAX] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .WATER_PULSE = TRUE,
         .TOXIC = TRUE,
@@ -3805,6 +3792,7 @@ const union {
     } },
 
     [SPECIES_DRAGONITE] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .DRAGON_CLAW = TRUE,
         .WATER_PULSE = TRUE,
@@ -3887,7 +3875,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
         .ROCK_SMASH = TRUE,
@@ -3942,7 +3929,6 @@ const union {
         .THIEF = TRUE,
         .STEEL_WING = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .OVERHEAT = TRUE,
         .CUT = TRUE,
         .FLY = TRUE,
@@ -4260,6 +4246,7 @@ const union {
     } },
 
     [SPECIES_NOCTOWL] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
         .SUNNY_DAY = TRUE,
@@ -4399,7 +4386,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .STEEL_WING = TRUE,
-        .SNATCH = TRUE,
         .FLY = TRUE,
     } },
 
@@ -4930,7 +4916,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .STRENGTH = TRUE,
         .ROCK_SMASH = TRUE,
@@ -5110,7 +5095,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .FLASH = TRUE,
     } },
@@ -5135,7 +5119,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .STEEL_WING = TRUE,
-        .SNATCH = TRUE,
         .FLY = TRUE,
     } },
 
@@ -5200,7 +5183,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -5348,6 +5330,7 @@ const union {
     } },
 
     [SPECIES_STEELIX] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .ROAR = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
@@ -5519,6 +5502,7 @@ const union {
     } },
 
     [SPECIES_HERACROSS] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .TOXIC = TRUE,
         .BULK_UP = TRUE,
@@ -5570,7 +5554,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .SURF = TRUE,
         .STRENGTH = TRUE,
@@ -5606,6 +5589,7 @@ const union {
     } },
 
     [SPECIES_URSARING] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .ROAR = TRUE,
         .TOXIC = TRUE,
@@ -5910,7 +5894,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .OVERHEAT = TRUE,
         .ROCK_SMASH = TRUE,
     } },
@@ -5938,7 +5921,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .OVERHEAT = TRUE,
         .STRENGTH = TRUE,
         .ROCK_SMASH = TRUE,
@@ -5988,6 +5970,7 @@ const union {
     } },
 
     [SPECIES_DONPHAN] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .ROAR = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
@@ -6254,7 +6237,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
         .ROCK_SMASH = TRUE,
@@ -6393,6 +6375,7 @@ const union {
     } },
 
     [SPECIES_TYRANITAR] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .DRAGON_CLAW = TRUE,
         .WATER_PULSE = TRUE,
@@ -6887,7 +6870,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .ROCK_SMASH = TRUE,
     } },
 
@@ -6912,7 +6894,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .ROCK_SMASH = TRUE,
     } },
@@ -7321,7 +7302,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -7347,7 +7327,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
@@ -7379,7 +7358,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
         .ROCK_SMASH = TRUE,
@@ -7508,6 +7486,7 @@ const union {
     } },
 
     [SPECIES_WAILORD] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .WATER_PULSE = TRUE,
         .ROAR = TRUE,
         .TOXIC = TRUE,
@@ -7624,7 +7603,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
@@ -7757,7 +7735,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .FLASH = TRUE,
         .ROCK_SMASH = TRUE,
@@ -8097,6 +8074,7 @@ const union {
     } },
 
     [SPECIES_HARIYAMA] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .TOXIC = TRUE,
         .BULK_UP = TRUE,
@@ -8487,7 +8465,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -8517,7 +8494,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -8722,7 +8698,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -8752,7 +8727,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
         .ROCK_SMASH = TRUE,
@@ -8847,6 +8821,7 @@ const union {
     } },
 
     [SPECIES_SLAKING] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .WATER_PULSE = TRUE,
         .ROAR = TRUE,
@@ -8903,7 +8878,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .ROCK_SMASH = TRUE,
     } },
@@ -8930,7 +8904,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .ROCK_SMASH = TRUE,
     } },
@@ -9089,7 +9062,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
-        .SNATCH = TRUE,
         .SURF = TRUE,
         .WATERFALL = TRUE,
         .DIVE = TRUE,
@@ -9151,7 +9123,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
@@ -9181,7 +9152,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -9209,7 +9179,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -9234,7 +9203,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .THIEF = TRUE,
-        .SNATCH = TRUE,
         .STRENGTH = TRUE,
         .ROCK_SMASH = TRUE,
     } },
@@ -9358,6 +9326,7 @@ const union {
     } },
 
     [SPECIES_AGGRON] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .FOCUS_PUNCH = TRUE,
         .DRAGON_CLAW = TRUE,
         .WATER_PULSE = TRUE,
@@ -9548,6 +9517,7 @@ const union {
     } },
 
     [SPECIES_ARMALDO] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .WATER_PULSE = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
@@ -9598,7 +9568,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -9627,7 +9596,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -9657,7 +9625,6 @@ const union {
         .ATTRACT = TRUE,
         .THIEF = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
@@ -9712,6 +9679,7 @@ const union {
     } },
 
     [SPECIES_SALAMENCE] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .DRAGON_CLAW = TRUE,
         .ROAR = TRUE,
         .TOXIC = TRUE,
@@ -9774,6 +9742,7 @@ const union {
     } },
 
     [SPECIES_METAGROSS] = { .learnset = {
+        .GIGA_IMPACT = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
         .SUNNY_DAY = TRUE,
@@ -10128,7 +10097,6 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .CUT = TRUE,
         .STRENGTH = TRUE,
         .FLASH = TRUE,
@@ -10158,7 +10126,6 @@ const union {
         .REST = TRUE,
         .ATTRACT = TRUE,
         .SKILL_SWAP = TRUE,
-        .SNATCH = TRUE,
         .FLASH = TRUE,
     } },
 
