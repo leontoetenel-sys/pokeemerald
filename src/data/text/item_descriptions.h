@@ -1313,9 +1313,9 @@ static const u8 sTM48Desc[] = _(
     "met de vijand.");
 
 static const u8 sTM49Desc[] = _(
-    "Steelt het effect\n"
-    "van de aanval van\n"
-    "de vijand.");
+    "Een enorme botsing.\n"
+    "Daarna een beurt\n"
+    "rust.");
 
 static const u8 sTM50Desc[] = _(
     "Heel sterke aanval,\n"
