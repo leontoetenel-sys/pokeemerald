@@ -2025,26 +2025,28 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HOOTHOOT] =
     {
-        .categoryName = _("OWL"),
-        .height = 7,
-        .weight = 212,
+        .categoryName = _("JUBILEE"),
+        .height = 15,
+        .weight = 380,
         .description = gHoothootPokedexText,
         .pokemonScale = 380,
         .pokemonOffset = -2,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_NOCTOWL] =
     {
-        .categoryName = _("OWL"),
-        .height = 16,
-        .weight = 408,
+        .categoryName = _("THUNDER"),
+        .height = 18,
+        .weight = 1386,
         .description = gNoctowlPokedexText,
         .pokemonScale = 278,
         .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_LEDYBA] =
