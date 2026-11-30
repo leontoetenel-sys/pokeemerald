@@ -538,14 +538,6 @@ const u16 gEggMoves[] = {
               MOVE_GIGA_DRAIN,
               MOVE_GRASS_WHISTLE),
 
-    egg_moves(HOOTHOOT,
-              MOVE_MIRROR_MOVE,
-              MOVE_SUPERSONIC,
-              MOVE_FAINT_ATTACK,
-              MOVE_WING_ATTACK,
-              MOVE_WHIRLWIND,
-              MOVE_SKY_ATTACK,
-              MOVE_FEATHER_DANCE),
 
     egg_moves(LEDYBA,
               MOVE_PSYBEAM,
