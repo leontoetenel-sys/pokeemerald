@@ -2007,6 +2007,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_WEAK,
     },
 
     [NATIONAL_DEX_FURRET] =
@@ -2019,6 +2020,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_MIGHTY,
     },
 
     [NATIONAL_DEX_HOOTHOOT] =
