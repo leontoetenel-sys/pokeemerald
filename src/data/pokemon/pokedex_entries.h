@@ -3074,6 +3074,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = 0,
+        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_TYRANITAR] =
