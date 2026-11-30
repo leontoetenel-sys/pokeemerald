@@ -4041,7 +4041,7 @@ const struct Item gItems[] =
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM_SNATCH] =
+    [ITEM_TM_GIGA_IMPACT] =
     {
         .name = _("TM49"),
         .itemId = ITEM_TM49,
