@@ -965,10 +965,10 @@ const u8 gFeraligatrPokedexText[] = _(
     "stormt hij razendsnel op ze af.");
 
 const u8 gSentretPokedexText[] = _(
-    "SENTRET houden om de beurt de\n"
-    "wacht. Bij gevaar wekt de wachter\n"
-    "de rest. Wie van de groep raakt\n"
-    "gescheiden, slaapt niet van angst.");
+    "In de winter sluit BUDEW zijn\n"
+    "knop. In de lente opent hij die\n"
+    "en verspreidt hij stuifmeel\n"
+    "dat niesbuien veroorzaakt.");
 
 const u8 gFurretPokedexText[] = _(
     "FURRET is slank. Bij een aanval\n"
