@@ -2664,6 +2664,24 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
             {
                 switch (gLastUsedAbility)
                 {
+                case ABILITY_MOTOR_DRIVE:
+                    if (moveType == TYPE_ELECTRIC)
+                    {
+                        if (gBattleMons[battler].statStages[STAT_SPEED] < MAX_STAT_STAGE)
+                        {
+                            gBattleMons[battler].statStages[STAT_SPEED]++;
+                            gBattleScripting.animArg1 = STAT_ANIM_PLUS1 + STAT_SPEED;
+                            gBattleScripting.animArg2 = 0;
+                            gBattleScripting.battler = battler;
+                            gBattlescriptCurrInstr = gProtectStructs[gBattlerAttacker].notFirstStrike
+                                ? BattleScript_MotorDrive : BattleScript_MotorDrive_PPLoss;
+                        }
+                        else
+                            gBattlescriptCurrInstr = gProtectStructs[gBattlerAttacker].notFirstStrike
+                                ? BattleScript_MonMadeMoveUseless : BattleScript_MonMadeMoveUseless_PPLoss;
+                        effect = 1;
+                    }
+                    break;
                 case ABILITY_VOLT_ABSORB:
                     if (moveType == TYPE_ELECTRIC && gBattleMoves[move].power != 0)
                     {
