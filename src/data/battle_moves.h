@@ -4650,6 +4650,18 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
         .priority = 0,
         .flags = FLAG_PROTECT_AFFECTED | FLAG_MIRROR_MOVE_AFFECTED,
     },
+    [MOVE_GIGA_IMPACT] =
+    {
+        .effect = EFFECT_RECHARGE,
+        .power = 150,
+        .type = TYPE_NORMAL,
+        .accuracy = 90,
+        .pp = 5,
+        .secondaryEffectChance = 0,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .flags = FLAG_MAKES_CONTACT | FLAG_PROTECT_AFFECTED | FLAG_MIRROR_MOVE_AFFECTED | FLAG_KINGS_ROCK_AFFECTED,
+    },
 };
 
 // Generation IV move categories, independent of elemental type.
@@ -5013,4 +5025,5 @@ const u8 gMoveCategories[MOVES_COUNT] =
     [MOVE_AIR_SLASH] = MOVE_CATEGORY_SPECIAL,
     [MOVE_AURA_SPHERE] = MOVE_CATEGORY_SPECIAL,
     [MOVE_DISCHARGE] = MOVE_CATEGORY_SPECIAL,
+    [MOVE_GIGA_IMPACT] = MOVE_CATEGORY_PHYSICAL,
 };
