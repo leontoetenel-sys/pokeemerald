@@ -2011,15 +2011,14 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FURRET] =
     {
-        .categoryName = _("LONG BODY"),
-        .height = 18,
-        .weight = 325,
+        .categoryName = _("BOEKET"),
+        .height = 9,
+        .weight = 145,
         .description = gFurretPokedexText,
-        .pokemonScale = 346,
-        .pokemonOffset = 11,
+        .pokemonScale = 338,
+        .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .smogonRating = SMOGON_RATING_NORMAL,
     },
 
     [NATIONAL_DEX_HOOTHOOT] =
