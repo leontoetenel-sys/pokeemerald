@@ -22,6 +22,7 @@ enum
 // deliberately not stored in a save file or on an individual Pokémon.
 enum SmogonRating
 {
+    SMOGON_RATING_UNKNOWN,
     SMOGON_RATING_WEAK,
     SMOGON_RATING_NORMAL,
     SMOGON_RATING_MIGHTY,
