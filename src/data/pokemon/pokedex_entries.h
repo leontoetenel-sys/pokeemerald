@@ -1999,12 +1999,12 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SENTRET] =
     {
-        .categoryName = _("SCOUT"),
-        .height = 8,
-        .weight = 60,
+        .categoryName = _("ROZENKNOP"),
+        .height = 2,
+        .weight = 12,
         .description = gSentretPokedexText,
-        .pokemonScale = 439,
-        .pokemonOffset = 12,
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
     },
