@@ -18,6 +18,7 @@ static void AnimThunderboltOrb_Step(struct Sprite *);
 static void AnimSparkElectricityFlashing(struct Sprite *);
 static void AnimSparkElectricityFlashing_Step(struct Sprite *);
 static void AnimElectricity(struct Sprite *);
+static void AnimDischargeElectricity(struct Sprite *);
 static void AnimTask_ElectricBolt_Step(u8 taskId);
 static void AnimElectricBoltSegment(struct Sprite *);
 static void AnimThunderWave(struct Sprite *);
@@ -217,6 +218,17 @@ const struct SpriteTemplate gElectricitySpriteTemplate =
     .images = NULL,
     .affineAnims = gDummySpriteAffineAnimTable,
     .callback = AnimElectricity,
+};
+
+const struct SpriteTemplate gDischargeElectricitySpriteTemplate =
+{
+    .tileTag = ANIM_TAG_SPARK_2,
+    .paletteTag = ANIM_TAG_SPARK_2,
+    .oam = &gOamData_AffineOff_ObjNormal_16x16,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = AnimDischargeElectricity,
 };
 
 const struct SpriteTemplate gElectricBoltSegmentSpriteTemplate =
@@ -679,6 +691,24 @@ static void AnimElectricity(struct Sprite *sprite)
     sprite->data[0] = gBattleAnimArgs[2];
     sprite->callback = WaitAnimForDuration;
     StoreSpriteCallbackInData6(sprite, DestroyAnimSprite);
+}
+
+static void AnimDischargeElectricity(struct Sprite *sprite)
+{
+    u8 battler = gBattleAnimTarget;
+    if (gBattleAnimArgs[4] == ANIM_DEF_PARTNER)
+        battler = gBattleAnimTarget ^ BIT_FLANK;
+    else if (gBattleAnimArgs[4] == ANIM_ATK_PARTNER)
+        battler = gBattleAnimAttacker ^ BIT_FLANK;
+
+    if (battler != gBattleAnimTarget && (IsContest() || !IsBattlerSpriteVisible(battler)))
+    {
+        DestroyAnimSprite(sprite);
+        return;
+    }
+    AnimElectricity(sprite);
+    sprite->x += GetBattlerSpriteCoord(battler, BATTLER_COORD_X) - GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_X);
+    sprite->y += GetBattlerSpriteCoord(battler, BATTLER_COORD_Y) - GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_Y);
 }
 
 // The vertical falling thunder bolt used in Thunder Wave/Shock/Bolt
