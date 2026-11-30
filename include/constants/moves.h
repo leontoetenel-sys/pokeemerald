@@ -363,7 +363,9 @@
 
 #define MOVE_DISCHARGE 357
 
-#define MOVES_COUNT 358
+#define MOVE_GIGA_IMPACT 358
+
+#define MOVES_COUNT 359
 
 // Used for checks for moves affected by Disable, Mimic, etc.
 #define MOVE_UNAVAILABLE 0xFFFF
