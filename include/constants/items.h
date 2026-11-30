@@ -447,6 +447,8 @@ enum {
 #define ITEM_TO_MAIL(itemId) ((itemId) - FIRST_MAIL_INDEX)
 #define MAIL_NONE 0xFF
 
+#define ITEM_TM_SNATCH ITEM_TM49 // Legacy map script alias for Giga Impact
+
 #define NUM_TECHNICAL_MACHINES 50
 #define NUM_HIDDEN_MACHINES     8
 
