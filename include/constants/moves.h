@@ -361,7 +361,9 @@
 
 #define MOVE_AURA_SPHERE 356
 
-#define MOVES_COUNT 357
+#define MOVE_DISCHARGE 357
+
+#define MOVES_COUNT 358
 
 // Used for checks for moves affected by Disable, Mimic, etc.
 #define MOVE_UNAVAILABLE 0xFFFF
