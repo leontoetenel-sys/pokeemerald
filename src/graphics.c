@@ -806,6 +806,13 @@ const u32 gBattleAnimSpritePal_GrayOrb[] = INCGFX_U32("graphics/battle_anims/spr
 const u32 gBattleAnimSpritePal_BlueOrb[] = INCGFX_U32("graphics/battle_anims/sprites/blue_orb.pal", ".gbapal.lz");
 const u32 gBattleAnimSpritePal_RedOrb2[] = INCGFX_U32("graphics/battle_anims/sprites/red_orb_2.pal", ".gbapal.lz");
 
+const u32 gBattleAnimBgImage_GigaImpact[] = INCGFX_U32("graphics/battle_anims/backgrounds/giga_impact.png", ".4bpp.lz");
+const u32 gBattleAnimBgImage_GigaImpactContests[] = INCGFX_U32("graphics/battle_anims/backgrounds/giga_impact_contest.png", ".4bpp.lz");
+const u32 gBattleAnimBgPalette_GigaImpact[] = INCGFX_U32("graphics/battle_anims/backgrounds/giga_impact.pal", ".gbapal.lz");
+const u32 gBattleAnimBgTilemap_GigaImpactOpponent[] = INCGFX_U32("graphics/battle_anims/backgrounds/giga_impact_opponent.bin", ".lz");
+const u32 gBattleAnimBgTilemap_GigaImpactPlayer[] = INCGFX_U32("graphics/battle_anims/backgrounds/giga_impact_player.bin", ".lz");
+const u32 gBattleAnimBgTilemap_GigaImpactContests[] = INCGFX_U32("graphics/battle_anims/backgrounds/giga_impact_contest.bin", ".lz");
+
 const u32 gBattleAnimBgImage_FocusBlast[] = INCGFX_U32("graphics/battle_anims/backgrounds/focus_blast.png", ".4bpp.lz");
 const u32 gBattleAnimBgPalette_AuraSphere[] = INCGFX_U32("graphics/battle_anims/backgrounds/aura_sphere.pal", ".gbapal.lz");
 const u32 gBattleAnimBgTilemap_FocusBlast[] = INCGFX_U32("graphics/battle_anims/backgrounds/focus_blast.bin", ".lz");
