@@ -1255,9 +1255,8 @@ static const u8 sTM36Desc[] = _(
     "kan maken.");
 
 static const u8 sTM37Desc[] = _(
-    "Een zandstorm die\n"
-    "meerdere beurten\n"
-    "schade doet.");
+    "Een golf van aura\n"
+    "die altijd raakt.");
 
 static const u8 sTM38Desc[] = _(
     "Sterke vuuraanval.\n"

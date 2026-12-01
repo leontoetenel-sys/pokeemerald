@@ -3909,7 +3909,7 @@ const struct Item gItems[] =
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM_SANDSTORM] =
+    [ITEM_TM_AURA_SPHERE] =
     {
         .name = _("TM37"),
         .itemId = ITEM_TM37,
