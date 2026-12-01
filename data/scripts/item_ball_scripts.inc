@@ -362,6 +362,10 @@ GraniteCave_B2F_EventScript_ItemRepel::
 	finditem ITEM_REPEL
 	end
 
+GraniteCave_B2F_EventScript_ItemMetalCoat::
+	finditem ITEM_METAL_COAT
+	end
+
 GraniteCave_B2F_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY
 	end
