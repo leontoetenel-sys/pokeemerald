@@ -19,8 +19,8 @@ static const struct WeightedWildPokemon sWeighted_ROUTE102_land_mons[] = {
     {{3, 3, SPECIES_SEEDOT}, 1},
     {{3, 4, SPECIES_PIDGEY}, 4},
     {{3, 4, SPECIES_SPEAROW}, 4},
-    {{3, 4, SPECIES_NIDORAN_F}, 4},
-    {{3, 4, SPECIES_NIDORAN_M}, 4},
+    {{2, 4, SPECIES_NIDORAN_F}, 4},
+    {{2, 4, SPECIES_NIDORAN_M}, 4},
 };
 static const struct WeightedWildPokemon sWeighted_ROUTE103_land_mons[] = {
     {{2, 4, SPECIES_POOCHYENA}, 44},
@@ -28,8 +28,8 @@ static const struct WeightedWildPokemon sWeighted_ROUTE103_land_mons[] = {
     {{3, 4, SPECIES_ZIGZAGOON}, 20},
     {{2, 4, SPECIES_PIDGEY}, 4},
     {{2, 4, SPECIES_SPEAROW}, 4},
-    {{2, 4, SPECIES_NIDORAN_F}, 4},
-    {{2, 4, SPECIES_NIDORAN_M}, 4},
+    {{3, 5, SPECIES_NIDORAN_F}, 4},
+    {{3, 5, SPECIES_NIDORAN_M}, 4},
 };
 static const struct WeightedWildPokemon sWeighted_ROUTE104_land_mons[] = {
     {{4, 5, SPECIES_POOCHYENA}, 24},
@@ -39,8 +39,8 @@ static const struct WeightedWildPokemon sWeighted_ROUTE104_land_mons[] = {
     {{3, 5, SPECIES_WINGULL}, 10},
     {{4, 5, SPECIES_PIDGEY}, 9},
     {{4, 5, SPECIES_SPEAROW}, 4},
-    {{4, 5, SPECIES_NIDORAN_F}, 4},
-    {{4, 5, SPECIES_NIDORAN_M}, 4},
+    {{4, 6, SPECIES_NIDORAN_F}, 4},
+    {{4, 6, SPECIES_NIDORAN_M}, 4},
     {{4, 5, SPECIES_WOOPER}, 10},
 };
 static const struct WeightedWildPokemon sWeighted_ROUTE110_land_mons[] = {
