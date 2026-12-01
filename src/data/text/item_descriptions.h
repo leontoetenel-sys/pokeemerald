@@ -776,9 +776,9 @@ static const u8 sScopeLensDesc[] = _(
     "critical hit.");
 
 static const u8 sMetalCoatDesc[] = _(
-    "Versterkt STEEL-\n"
-    "aanvallen van\n"
-    "de drager.");
+    "STEEL-aanvallen\n"
+    "sterker. Nodig bij\n"
+    "sommige evoluties.");
 
 static const u8 sLeftoversDesc[] = _(
     "De drager herstelt\n"
