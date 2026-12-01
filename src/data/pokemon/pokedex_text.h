@@ -6,207 +6,207 @@ const u8 gDummyPokedexText[] = _(
 
 const u8 gBulbasaurPokedexText[] = _(
     "BULBASAUR dut graag in de zon.\n"
-    "Op zijn rug groeit een zaadje.\n"
-    "Door het zonlicht wordt dat\n"
-    "zaadje steeds groter.");
+    "Op de rug groeit een zaadje.\n"
+    "Door het zonlicht wordt\n"
+    "dat zaadje steeds groter.");
 
 const u8 gIvysaurPokedexText[] = _(
-    "Zijn poten worden sterk genoeg\n"
-    "om de knop op zijn rug te dragen.\n"
-    "Ligt hij veel in de zon, dan bloeit\n"
-    "de knop snel tot een grote bloem.");
+    "De poten van IVYSAUR worden\n"
+    "sterk genoeg om de knop op de rug\n"
+    "te dragen. Veel zon laat de knop\n"
+    "snel uitgroeien tot een grote bloem.");
 
 const u8 gVenusaurPokedexText[] = _(
     "Met genoeg voeding en zonlicht\n"
-    "krijgt zijn bloem heldere kleuren.\n"
-    "De geur van de bloem brengt\n"
-    "mensen tot rust.");
+    "krijgt de bloem van VENUSAUR\n"
+    "heldere kleuren. De bloemengeur\n"
+    "brengt mensen tot rust.");
 
 const u8 gCharmanderPokedexText[] = _(
-    "De vlam op zijn staart laat zien\n"
-    "hoe hij zich voelt. Is hij blij,\n"
-    "danst de vlam. Als hij boos is,\n"
-    "brandt de vlam fel.");
+    "De staartvlam verraadt hoe\n"
+    "CHARMANDER zich voelt. Bij\n"
+    "blijdschap danst de vlam.\n"
+    "Bij woede brandt die fel.");
 
 const u8 gCharmeleonPokedexText[] = _(
-    "Met zijn scherpe klauwen verslaat\n"
-    "hij zijn vijanden zonder pardon.\n"
+    "CHARMELEON verslaat vijanden\n"
+    "zonder pardon met scherpe klauwen.\n"
     "Bij een sterke tegenstander wordt\n"
-    "zijn staartvlam blauwachtig wit.");
+    "de staartvlam blauwachtig wit.");
 
 const u8 gCharizardPokedexText[] = _(
-    "CHARIZARD vliegt rond op zoek naar\n"
-    "sterke vijanden. Zijn hete vuur\n"
+    "CHARIZARD zoekt vliegend naar\n"
+    "sterke vijanden. Het hete vuur\n"
     "kan alles smelten. Zwakke vijanden\n"
-    "verbrandt hij nooit.");
+    "laat CHARIZARD ongemoeid.");
 
 const u8 gSquirtlePokedexText[] = _(
-    "Zijn schild doet meer dan beschermen.\n"
-    "Door de ronde vorm en de groeven\n"
-    "glijdt hij makkelijk door water.\n"
-    "Zo kan SQUIRTLE heel snel zwemmen.");
+    "Het schild van SQUIRTLE biedt\n"
+    "meer dan bescherming. Dankzij\n"
+    "de ronde vorm en de groeven glijdt\n"
+    "SQUIRTLE snel door het water.");
 
 const u8 gWartortlePokedexText[] = _(
-    "Zijn grote staart heeft een dikke\n"
-    "vacht die met de tijd donkerder wordt.\n"
-    "Krassen op zijn schild laten zien\n"
-    "hoe sterk hij is in gevechten.");
+    "De dikke vacht op de grote staart\n"
+    "van WARTORTLE wordt met de tijd\n"
+    "donkerder. Krassen op het schild\n"
+    "verraden ervaring in gevechten.");
 
 const u8 gBlastoisePokedexText[] = _(
-    "De waterkanonnen op zijn schild\n"
-    "zijn heel precies. Hij kan blikjes\n"
-    "raken die meer dan 48 meter\n"
-    "verderop staan.");
+    "De waterkanonnen op het schild\n"
+    "van BLASTOISE zijn heel\n"
+    "precies. Ze raken zelfs blikjes\n"
+    "op meer dan 48 meter afstand.");
 
 const u8 gCaterpiePokedexText[] = _(
-    "Hij heeft honger en eet zelfs\n"
-    "bladeren groter dan hijzelf.\n"
-    "Uit zijn voelsprieten komt een\n"
-    "heel sterke geur.");
+    "CATERPIE heeft altijd honger en\n"
+    "eet zelfs bladeren groter dan het\n"
+    "eigen lichaam. De voelsprieten\n"
+    "geven een sterke geur af.");
 
 const u8 gMetapodPokedexText[] = _(
-    "Zijn schild is zo hard als ijzer.\n"
-    "METAPOD beweegt bijna niet. Binnen\n"
-    "in zijn schild bereidt zijn zachte\n"
-    "lichaam zich voor op evolutie.");
+    "METAPOD beweegt bijna niet.\n"
+    "Binnen het ijzerharde schild\n"
+    "bereidt het zachte lichaam\n"
+    "zich voor op evolutie.");
 
 const u8 gButterfreePokedexText[] = _(
-    "Hij is erg goed in het vinden van\n"
-    "lekkere bloemenhoning. Zelfs van\n"
-    "bloemen op bijna tien kilometer\n"
-    "afstand brengt hij honing mee.");
+    "BUTTERFREE vindt feilloos\n"
+    "lekkere bloemenhoning en neemt\n"
+    "die zelfs mee van bloemen\n"
+    "op bijna tien kilometer afstand.");
 
 const u8 gWeedlePokedexText[] = _(
-    "WEEDLE kan heel goed ruiken. Met\n"
-    "zijn grote rode neus ontdekt hij\n"
-    "welke bladeren hij lekker vindt\n"
-    "en welke hij niet lust.");
+    "WEEDLE ruikt erg goed.\n"
+    "Met de grote rode neus\n"
+    "vindt deze POKéMON\n"
+    "de lekkerste bladeren.");
 
 const u8 gKakunaPokedexText[] = _(
-    "Hij hangt bijna roerloos aan een\n"
-    "boom. Binnen in zijn schild bereidt\n"
-    "hij zich druk voor op evolutie.\n"
-    "Daardoor wordt zijn schild heet.");
+    "KAKUNA hangt bijna roerloos aan\n"
+    "een boom. De voorbereidingen\n"
+    "voor de evolutie maken\n"
+    "het schild vanbinnen heet.");
 
 const u8 gBeedrillPokedexText[] = _(
-    "BEEDRILL verdedigt zijn gebied fel.\n"
-    "Blijf voor je veiligheid uit de buurt\n"
-    "van zijn nest. Boze BEEDRILL vallen\n"
-    "namelijk samen in een zwerm aan.");
+    "BEEDRILL verdedigt het\n"
+    "leefgebied fel. Blijf uit de buurt\n"
+    "van het nest: boze BEEDRILL\n"
+    "vallen samen aan in een zwerm.");
 
 const u8 gPidgeyPokedexText[] = _(
-    "Hij heeft een uitstekend richtings-\n"
-    "gevoel. Hoe ver hij ook wegvliegt,\n"
-    "hij vindt altijd de weg terug\n"
-    "naar zijn eigen nest.");
+    "PIDGEY heeft een uitstekend\n"
+    "richtingsgevoel. Hoe ver\n"
+    "de vlucht ook gaat, de weg naar\n"
+    "het eigen nest is altijd bekend.");
 
 const u8 gPidgeottoPokedexText[] = _(
-    "Deze POKéMON bewaakt vliegend zijn\n"
-    "grote leefgebied. Komt een vijand\n"
-    "te dichtbij, dan valt hij zonder\n"
-    "genade aan met scherpe klauwen.");
+    "PIDGEOTTO bewaakt een groot\n"
+    "leefgebied vanuit de lucht. Vijanden\n"
+    "die te dichtbij komen, krijgen zonder\n"
+    "genade de scherpe klauwen te voelen.");
 
 const u8 gPidgeotPokedexText[] = _(
-    "Deze POKéMON heeft prachtige,\n"
-    "glanzende veren. Veel TRAINERS\n"
-    "kiezen hem om de mooie veren\n"
-    "op zijn kop zo bewonderen.");
+    "Veel TRAINERS kiezen\n"
+    "PIDGEOT vanwege\n"
+    "de prachtige, glanzende\n"
+    "veren op de kop.");
 
 const u8 gRattataPokedexText[] = _(
-    "RATTATA is heel voorzichtig. Zelfs\n"
-    "als hij slaapt, bewegen zijn oren\n"
-    "steeds om naar gevaar te luisteren.\n"
-    "Hij bouwt overal wel een nest.");
+    "Zelfs in de slaap bewegen de oren\n"
+    "van RATTATA om gevaar op te merken.\n"
+    "Deze voorzichtige POKéMON\n"
+    "bouwt bijna overal een nest.");
 
 const u8 gRaticatePokedexText[] = _(
     "De sterke tanden van RATICATE\n"
-    "blijven groeien. Om ze kort te\n"
-    "houden knaagt hij aan stenen, hout\n"
-    "en soms zelfs aan muren van huizen.");
+    "blijven groeien. Om ze kort\n"
+    "te houden knaagt deze POKéMON\n"
+    "aan stenen, hout en zelfs muren.");
 
 const u8 gSpearowPokedexText[] = _(
-    "Zijn luide roep is op bijna een\n"
-    "kilometer afstand te horen. Met die\n"
-    "hoge roep waarschuwen SPEAROW\n"
-    "elkaar voor gevaar.");
+    "De luide roep is op bijna\n"
+    "een kilometer afstand te horen.\n"
+    "Met die hoge roep waarschuwen\n"
+    "SPEAROW elkaar voor gevaar.");
 
 const u8 gFearowPokedexText[] = _(
-    "Zijn lange nek en snavel zijn goed\n"
-    "om prooien uit grond of water\n"
-    "te halen. Hij gebruikt zijn dunne\n"
-    "snavel heel behendig.");
+    "FEAROW haalt behendig\n"
+    "prooien uit grond of\n"
+    "water met de lange nek\n"
+    "en de dunne snavel.");
 
 const u8 gEkansPokedexText[] = _(
-    "Tijdens het rusten rolt EKANS zich\n"
-    "op als een spiraal. Zo kan hij snel\n"
-    "naar alle kanten reageren en met\n"
-    "zijn opgeheven kop dreigen.");
+    "EKANS rust opgerold als een\n"
+    "spiraal. Zo kan deze POKéMON\n"
+    "snel alle kanten op reageren\n"
+    "en dreigen met opgeheven kop.");
 
 const u8 gArbokPokedexText[] = _(
-    "Deze POKéMON kan ongelooflijk hard\n"
-    "knijpen. Hij drukt zelfs stalen\n"
-    "vaten plat. Houdt hij je eenmaal\n"
-    "vast, dan kun je niet ontsnappen.");
+    "ARBOK knijpt zelfs stalen\n"
+    "vaten plat. Zodra deze\n"
+    "POKéMON je vast heeft, kun\n"
+    "je niet meer ontsnappen.");
 
 const u8 gPikachuPokedexText[] = _(
-    "In zijn wangen bewaart hij stroom.\n"
-    "Als hij alle opgeslagen energie in\n"
-    "één keer loslaat, is die ontlading\n"
-    "zo krachtig als de bliksem.");
+    "PIKACHU slaat stroom op in de\n"
+    "wangen. Komt alle energie in één\n"
+    "keer vrij, dan is de ontlading\n"
+    "zo krachtig als bliksem.");
 
 const u8 gRaichuPokedexText[] = _(
-    "Slaat RAICHU te veel stroom op,\n"
-    "dan wordt hij agressief. Daarom\n"
-    "laat hij soms stroom ontsnappen.\n"
-    "Daar wordt hij weer rustig van.");
+    "Te veel opgeslagen stroom maakt\n"
+    "RAICHU agressief. Door af en\n"
+    "toe stroom te laten ontsnappen\n"
+    "wordt deze POKéMON weer rustig.");
 
 const u8 gSandshrewPokedexText[] = _(
-    "Hij rolt zich op tot een bal.\n"
-    "Aanvallen ketsen dan op hem af.\n"
-    "Door zijn leven in de woestijn\n"
-    "heeft hij een harde huid gekregen.");
+    "SANDSHREW rolt zich op tot een bal\n"
+    "waar aanvallen op afketsen.\n"
+    "Het leven in de woestijn\n"
+    "heeft de huid hard gemaakt.");
 
 const u8 gSandslashPokedexText[] = _(
-    "Hij rolt zich op tegen aanvallen.\n"
-    "Als het overdag ineens heet wordt,\n"
-    "rolt hij zich ook op. Zo voorkomt\n"
-    "hij een zonnesteek.");
+    "SANDSLASH rolt zich op bij\n"
+    "aanvallen en bij plotselinge\n"
+    "hitte. Zo voorkomt deze\n"
+    "POKéMON een zonnesteek.");
 
 const u8 gNidoranFPokedexText[] = _(
-    "Haar giftige stekels beschermen\n"
-    "deze kleine POKéMON. Als ze\n"
-    "woedend wordt, komt er sterk\n"
-    "gif uit haar hoorn.");
+    "Giftige stekels\n"
+    "beschermen NIDORAN.\n"
+    "Bij woede komt er\n"
+    "sterk gif uit de hoorn.");
 
 const u8 gNidorinaPokedexText[] = _(
-    "Bij familie en vrienden houdt ze\n"
-    "haar stekels ingetrokken. Zo doet\n"
-    "ze niemand pijn. Raakt ze hen\n"
-    "kwijt, dan wordt ze rusteloos.");
+    "Bij familie en vrienden houdt NIDORINA\n"
+    "de stekels ingetrokken om niemand\n"
+    "pijn te doen. Zonder familie en\n"
+    "vrienden wordt NIDORINA rusteloos.");
 
 const u8 gNidoqueenPokedexText[] = _(
-    "Met haar harde, geschubde lijf\n"
-    "beukt ze vijanden zo de lucht in.\n"
-    "Ze is op haar sterkst als ze\n"
-    "haar jongen beschermt.");
+    "NIDOQUEEN beukt vijanden de lucht\n"
+    "in met het harde, geschubde lijf.\n"
+    "Bij het beschermen van de jongen\n"
+    "is deze POKéMON op volle kracht.");
 
 const u8 gNidoranMPokedexText[] = _(
-    "Het mannetje van NIDORAN kan\n"
-    "zijn oren alle kanten op draaien.\n"
-    "Zelfs het zachtste geluid\n"
-    "ontgaat hem niet.");
+    "Het mannetje van NIDORAN\n"
+    "kan de oren alle kanten\n"
+    "op draaien en hoort zelfs\n"
+    "het zachtste geluid.");
 
 const u8 gNidorinoPokedexText[] = _(
-    "Zijn hoorn is harder dan diamant.\n"
-    "Bespeurt hij een vijand, dan gaan\n"
-    "zijn rugstekels overeind staan.\n"
-    "Hij valt dan uit alle macht aan.");
+    "De hoorn van NIDORINO is harder\n"
+    "dan diamant. Bij het zien van\n"
+    "een vijand gaan de rugstekels\n"
+    "overeind en volgt een felle aanval.");
 
 const u8 gNidokingPokedexText[] = _(
-    "Met zijn dikke staart kan NIDOKING\n"
-    "zelfs een stalen zendmast omgooien.\n"
-    "Als hij eenmaal tekeergaat,\n"
-    "kan niemand hem tegenhouden.");
+    "Met de dikke staart kan NIDOKING\n"
+    "zelfs een stalen zendmast\n"
+    "omgooien. Een razende NIDOKING\n"
+    "is niet tegen te houden.");
 
 const u8 gClefairyPokedexText[] = _(
     "Bij volle maan komen ze spelen.\n"
@@ -215,67 +215,67 @@ const u8 gClefairyPokedexText[] = _(
     "Ze slapen diep in de stille bergen.");
 
 const u8 gClefablePokedexText[] = _(
-    "Met zijn vleugels huppelt hij zo\n"
-    "licht dat hij lijkt te vliegen.\n"
-    "Hij kan zelfs op water lopen.\n"
-    "Op stille nachten loopt hij op meren.");
+    "CLEFABLE huppelt met de vleugels\n"
+    "zo licht dat het op vliegen\n"
+    "lijkt. Op stille nachten loopt\n"
+    "deze POKéMON zelfs over meren.");
 
 const u8 gVulpixPokedexText[] = _(
-    "VULPIX stuurt vuurbolletjes rond\n"
-    "die als dwaallichtjes zweven.\n"
-    "Vlak voor hij evolueert, worden\n"
-    "zijn zes staarten gloeiend heet.");
+    "VULPIX stuurt vuurbolletjes\n"
+    "rond als dwaallichtjes. Vlak\n"
+    "voor de evolutie worden de zes\n"
+    "staarten gloeiend heet.");
 
 const u8 gNinetalesPokedexText[] = _(
     "Volgens een oud verhaal heeft elk\n"
-    "van zijn negen staarten toverkracht.\n"
-    "De vacht van een oude NINETALES\n"
-    "glanst als goud.");
+    "van de negen staarten van NINETALES\n"
+    "toverkracht. De vacht van een\n"
+    "oude NINETALES glanst als goud.");
 
 const u8 gJigglypuffPokedexText[] = _(
     "Wie JIGGLYPUFF hoort zingen, valt\n"
-    "onvermijdelijk in slaap. Zijn lied\n"
-    "heeft dezelfde golven als de hersenen\n"
-    "van iemand die diep slaapt.");
+    "onvermijdelijk in slaap. Het lied\n"
+    "heeft dezelfde golven als de\n"
+    "hersenen van iemand die diep slaapt.");
 
 const u8 gWigglytuffPokedexText[] = _(
-    "Zijn vacht is heerlijk zacht.\n"
-    "Naast WIGGLYTUFF slaap je zalig.\n"
-    "Als hij inademt, lijkt zijn lijf\n"
-    "eindeloos op te zwellen.");
+    "De vacht is heerlijk zacht.\n"
+    "Naast WIGGLYTUFF slaap je\n"
+    "zalig. Als die inademt, lijkt\n"
+    "het lijf eindeloos op te zwellen.");
 
 const u8 gZubatPokedexText[] = _(
     "In pikdonkere grotten groeiden\n"
-    "zijn ogen langzaam dicht. Nu\n"
-    "merkt hij hindernissen op met\n"
-    "geluiden die wij niet horen.");
+    "de ogen langzaam dicht. Nu\n"
+    "merkt ZUBAT hindernissen\n"
+    "op met geluiden die wij niet horen.");
 
 const u8 gGolbatPokedexText[] = _(
-    "Zijn tanden prikken door dik leer.\n"
-    "Hij drinkt graag bloed van mensen\n"
-    "en POKéMON. Hij vliegt in het donker\n"
-    "en valt van achteren aan.");
+    "De tanden prikken door dik leer.\n"
+    "GOLBAT drinkt graag bloed van mensen\n"
+    "en POKéMON. Die vliegt in het\n"
+    "donker en valt van achteren aan.");
 
 const u8 gOddishPokedexText[] = _(
     "ODDISH groeit door maanlicht\n"
-    "op te nemen. Overdag graaft hij\n"
-    "zich in. Alleen zijn bladeren steken\n"
-    "uit, zodat vijanden hem niet zien.");
+    "op te nemen. Overdag graaft deze\n"
+    "POKéMON zich in. Alleen de bladeren\n"
+    "steken uit, als camouflage.");
 
 const u8 gGloomPokedexText[] = _(
-    "Uit zijn mond druipt stinkende\n"
-    "honing. Eén snuif en je kunt je\n"
-    "geheugen verliezen. Toch schijnen\n"
-    "sommige fans die stank fijn te vinden.");
+    "Uit de mond druipt stinkende honing.\n"
+    "Eén snuif en je kunt je geheugen\n"
+    "verliezen. Toch schijnen sommige\n"
+    "fans die stank fijn te vinden.");
 
 const u8 gVileplumePokedexText[] = _(
-    "Als hij veel stuifmeel maakt,\n"
-    "kleurt de lucht geel waar hij loopt.\n"
-    "Het stuifmeel is erg giftig en\n"
-    "kan je verlammen.");
+    "Waar VILEPLUME veel stuifmeel\n"
+    "verspreidt, kleurt de lucht\n"
+    "geel. Het stuifmeel is erg\n"
+    "giftig en kan je verlammen.");
 
 const u8 gParasPokedexText[] = _(
-    "Op zijn rug groeien paddenstoelen\n"
+    "Op de rug groeien paddenstoelen\n"
     "die tochukaso heten. Ze halen hun\n"
     "voeding uit PARAS. Als medicijn\n"
     "zouden ze je langer laten leven.");
@@ -287,22 +287,22 @@ const u8 gParasectPokedexText[] = _(
     "dan verhuizen ze samen naar een andere.");
 
 const u8 gVenonatPokedexText[] = _(
-    "Zijn hele lijf zit vol dunne,\n"
-    "stugge haren die hem beschermen.\n"
-    "Zijn grote ogen zien zelfs\n"
+    "Dunne, stugge haren beschermen\n"
+    "het hele lijf van VENONAT.\n"
+    "De grote ogen zien zelfs\n"
     "de allerkleinste prooien.");
 
 const u8 gVenomothPokedexText[] = _(
-    "VENOMOTH is 's nachts actief.\n"
-    "Hij jaagt het liefst op insecten\n"
-    "die rond straatlantaarns zwermen.\n"
+    "VENOMOTH is 's nachts actief. Die\n"
+    "jaagt het liefst op insecten die\n"
+    "rond straatlantaarns zwermen.\n"
     "Die komen op het licht af.");
 
 const u8 gDiglettPokedexText[] = _(
     "Op de meeste boerderijen houden\n"
-    "ze DIGLETT. Waar hij graaft, maakt\n"
-    "hij de aarde lekker los. Daarop\n"
-    "kunnen heerlijke gewassen groeien.");
+    "ze DIGLETT. Door het graven\n"
+    "wordt de aarde lekker los en\n"
+    "kunnen gewassen goed groeien.");
 
 const u8 gDugtrioPokedexText[] = _(
     "De drie kwamen uit één lichaam\n"
@@ -311,184 +311,184 @@ const u8 gDugtrioPokedexText[] = _(
     "eindeloos gangen onder de grond.");
 
 const u8 gMeowthPokedexText[] = _(
-    "MEOWTH trekt zijn scherpe klauwen\n"
+    "MEOWTH trekt de scherpe klauwen\n"
     "in om stil rond te sluipen.\n"
-    "Om de een of andere reden is hij\n"
-    "dol op glimmende munten.");
+    "Om de een of andere reden is\n"
+    "die dol op glimmende munten.");
 
 const u8 gPersianPokedexText[] = _(
-    "Met zijn zes snorharen voelt\n"
-    "PERSIAN lucht bewegen. Zo merkt\n"
-    "hij wat er om hem heen gebeurt.\n"
-    "Pak je ze vast, dan wordt hij mak.");
+    "PERSIAN voelt met zes snorharen\n"
+    "hoe de lucht beweegt. Zo merkt deze\n"
+    "POKéMON wat er rondom gebeurt. Pak\n"
+    "de snorharen vast en PERSIAN wordt mak.");
 
 const u8 gPsyduckPokedexText[] = _(
-    "Bij erge hoofdpijn gebruikt hij\n"
-    "vreemde krachten. Achteraf weet\n"
-    "hij daar niets meer van. Daarom\n"
-    "kijkt hij altijd zo verward.");
+    "Bij hevige hoofdpijn gebruikt\n"
+    "PSYDUCK vreemde krachten.\n"
+    "De herinnering daaraan verdwijnt,\n"
+    "waardoor PSYDUCK vaak verward kijkt.");
 
 const u8 gGolduckPokedexText[] = _(
-    "GOLDUCK zwemt zo goed dat hij\n"
-    "soms met wedstrijdzwemmers traint.\n"
-    "Als zijn voorhoofd oplicht, gebruikt\n"
-    "hij zijn psychische krachten.");
+    "GOLDUCK zwemt zo goed dat deze\n"
+    "POKéMON soms met wedstrijdzwemmers\n"
+    "traint. Een oplichtend voorhoofd\n"
+    "kondigt psychische krachten aan.");
 
 const u8 gMankeyPokedexText[] = _(
-    "Trilt hij en snuift hij hard?\n"
-    "Dan is hij boos. Dat gebeurt\n"
-    "zo plotseling dat je geen tijd\n"
-    "hebt om weg te rennen.");
+    "Heftig trillen en snuiven verraden\n"
+    "dat MANKEY boos is. Dat kan\n"
+    "zo plotseling gebeuren dat je\n"
+    "geen tijd hebt om weg te rennen.");
 
 const u8 gPrimeapePokedexText[] = _(
-    "Als hij woedend wordt, stroomt\n"
-    "zijn bloed sneller en worden\n"
-    "zijn spieren sterker. Hij kan\n"
-    "dan wel minder goed nadenken.");
+    "Bij een woedeaanval stroomt\n"
+    "het bloed van PRIMEAPE sneller en\n"
+    "worden de spieren sterker. Goed\n"
+    "nadenken wordt dan moeilijker.");
 
 const u8 gGrowlithePokedexText[] = _(
-    "GROWLITHE vergeet nooit een geur.\n"
-    "Hij heeft zo'n goede neus dat\n"
-    "hij zelfs kan ruiken hoe anderen\n"
-    "zich voelen.");
+    "GROWLITHE vergeet nooit\n"
+    "een geur. De neus is zo gevoelig\n"
+    "dat deze POKéMON zelfs ruikt\n"
+    "hoe anderen zich voelen.");
 
 const u8 gArcaninePokedexText[] = _(
-    "Men zegt dat ARCANINE in één\n"
-    "dag en nacht ruim 10.000 kilometer\n"
-    "kan rennen. Zijn kracht komt\n"
-    "van het vuur dat in hem brandt.");
+    "Men zegt dat ARCANINE in één dag\n"
+    "en nacht ruim 10.000 kilometer\n"
+    "kan rennen. De kracht komt\n"
+    "van vuur binnen in het lijf.");
 
 const u8 gPoliwagPokedexText[] = _(
-    "Door zijn dunne huid kun je de\n"
-    "spiraal van zijn darmen zien.\n"
-    "Zijn huid is zo soepel dat zelfs\n"
+    "Door de dunne huid van POLIWAG\n"
+    "zie je de spiraal van de darmen.\n"
+    "De huid is zo soepel dat zelfs\n"
     "scherpe tanden erop afketsen.");
 
 const u8 gPoliwhirlPokedexText[] = _(
-    "Zijn lijf is altijd nat en glad\n"
+    "Het lijf is altijd nat en glad\n"
     "door een laagje olie. Daardoor\n"
-    "glipt hij in een gevecht zo\n"
-    "uit de greep van zijn vijand.");
+    "glipt POLIWHIRL in een gevecht\n"
+    "zo uit de greep van de vijand.");
 
 const u8 gPoliwrathPokedexText[] = _(
-    "Zijn sterke spieren worden nooit\n"
-    "moe, hoe lang hij ook traint.\n"
-    "Hij zwemt zonder moeite heen en\n"
-    "terug over de Stille Oceaan.");
+    "De sterke spieren worden nooit\n"
+    "moe, hoe lang POLIWRATH ook traint.\n"
+    "Die zwemt zonder moeite heen\n"
+    "en terug over de Stille Oceaan.");
 
 const u8 gAbraPokedexText[] = _(
     "ABRA slaapt 18 uur per dag.\n"
-    "Toen onderzoekers hem volgden,\n"
-    "zagen ze dat hij elk uur met\n"
+    "Onderzoekers ontdekten\n"
+    "dat deze POKéMON elk uur met\n"
     "TELEPORT van plek verandert.");
 
 const u8 gKadabraPokedexText[] = _(
     "Volgens een gerucht veranderde\n"
-    "een jongen met psychische krachten\n"
-    "plotseling in KADABRA toen hij\n"
-    "hielp die krachten te onderzoeken.");
+    "een kind met psychische krachten\n"
+    "plotseling in KADABRA tijdens\n"
+    "een onderzoek naar die krachten.");
 
 const u8 gAlakazamPokedexText[] = _(
     "ALAKAZAM is slim en heeft sterke\n"
-    "psychische krachten. Zijn spieren\n"
-    "zijn erg zwak, dus hij gebruikt\n"
-    "die krachten om te bewegen.");
+    "psychische krachten. Door\n"
+    "de zwakke spieren is deze POKéMON\n"
+    "erop aangewezen om te bewegen.");
 
 const u8 gMachopPokedexText[] = _(
     "MACHOP traint hard om allerlei\n"
-    "vechtkunsten te leren. Hij is\n"
-    "zo sterk dat hij een sumoworstelaar\n"
-    "moeiteloos op zijn schouders tilt.");
+    "vechtkunsten te leren\n"
+    "en tilt moeiteloos een\n"
+    "sumoworstelaar op de schouders.");
 
 const u8 gMachokePokedexText[] = _(
-    "MACHOKE draagt een riem om zijn\n"
+    "MACHOKE draagt een riem om de\n"
     "enorme kracht in toom te houden.\n"
     "Het is zo gevaarlijk om de riem\n"
     "af te doen dat niemand dat doet.");
 
 const u8 gMachampPokedexText[] = _(
-    "De slagen van zijn vier armen\n"
-    "zijn onmogelijk af te weren.\n"
-    "Tegen een sterke tegenstander\n"
-    "krijgt hij extra veel vechtlust.");
+    "De slagen van de vier armen zijn\n"
+    "onmogelijk af te weren. Tegen\n"
+    "een sterke tegenstander krijgt\n"
+    "MACHAMP extra veel vechtlust.");
 
 const u8 gBellsproutPokedexText[] = _(
-    "Met zijn dunne, soepele lijf\n"
-    "ontwijkt hij zelfs de sterkste\n"
-    "aanvallen. Uit zijn mond drupt\n"
-    "een vloeistof die ijzer doet smelten.");
+    "Met het dunne, soepele lijf ontwijkt\n"
+    "BELLSPROUT zelfs de sterkste\n"
+    "aanvallen. Uit de mond drupt een\n"
+    "vloeistof die ijzer doet smelten.");
 
 const u8 gWeepinbellPokedexText[] = _(
-    "WEEPINBELL slaapt aan een tak,\n"
-    "waaraan hij zich met zijn haak\n"
-    "vasthoudt. Woelt hij in zijn slaap,\n"
-    "dan wordt hij soms wakker op de grond.");
+    "WEEPINBELL slaapt hangend aan\n"
+    "een tak, met de haak stevig om de tak\n"
+    "heen. Wiebelend in de slaap valt\n"
+    "deze POKéMON soms op de grond.");
 
 const u8 gVictreebelPokedexText[] = _(
-    "Hij zwaait met de lange rank op\n"
-    "zijn kop alsof die leeft. Zo lokt\n"
-    "hij zijn prooi. Komt die dichtbij,\n"
-    "dan slikt hij hem in één keer door.");
+    "VICTREEBEL lokt prooi door de lange\n"
+    "rank op de kop te bewegen alsof die\n"
+    "leeft. Komt een prooi dichtbij, dan slikt\n"
+    "VICTREEBEL die in één keer door.");
 
 const u8 gTentacoolPokedexText[] = _(
-    "Zijn lijf bestaat bijna helemaal\n"
-    "uit water. Hij grijpt zijn vijand\n"
-    "met twee lange tentakels en steekt\n"
-    "dan met de giftige punten.");
+    "Het lijf bestaat bijna helemaal\n"
+    "uit water. TENTACOOL grijpt de vijand\n"
+    "met twee lange tentakels en\n"
+    "steekt dan met de giftige punten.");
 
 const u8 gTentacruelPokedexText[] = _(
-    "Hij leeft tussen rotsen op de\n"
-    "zeebodem en vangt prooien met\n"
-    "zijn 80 tentakels. Zijn rode bollen\n"
-    "lichten op als hij opgewonden raakt.");
+    "TENTACRUEL vangt prooien\n"
+    "tussen rotsen op de zeebodem\n"
+    "met 80 tentakels. Bij opwinding\n"
+    "lichten de rode bollen op.");
 
 const u8 gGeodudePokedexText[] = _(
     "GEODUDE klimt over bergpaden\n"
-    "met alleen zijn armen. Hij lijkt\n"
-    "zo op een rotsblok dat wandelaars\n"
-    "soms ongemerkt op hem stappen.");
+    "met alleen de armen. Die lijkt zo\n"
+    "op een rotsblok dat wandelaars\n"
+    "soms ongemerkt op GEODUDE stappen.");
 
 const u8 gGravelerPokedexText[] = _(
-    "GRAVELER rolt steile hellingen af.\n"
-    "Staan er bomen of grote rotsblokken\n"
-    "in de weg, dan beukt hij die\n"
+    "GRAVELER rolt steile\n"
+    "hellingen af en beukt\n"
+    "bomen en grote rotsblokken\n"
     "met veel kabaal opzij.");
 
 const u8 gGolemPokedexText[] = _(
-    "GOLEM zou in vulkaankraters hoog\n"
-    "in de bergen leven. Eens per jaar\n"
-    "vervelt hij en groeit hij. Zijn\n"
-    "oude huid brokkelt af tot aarde.");
+    "GOLEM zou hoog in de bergen\n"
+    "in vulkaankraters leven. Elk jaar\n"
+    "groeit en vervelt deze POKéMON.\n"
+    "De oude huid brokkelt af tot aarde.");
 
 const u8 gPonytaPokedexText[] = _(
-    "Pas geboren kan PONYTA amper staan.\n"
-    "Hij struikelt en valt als hij zijn\n"
-    "ouder probeert bij te houden.\n"
-    "Zo worden zijn poten sterker.");
+    "Een pasgeboren PONYTA kan amper\n"
+    "staan. Door te struikelen en\n"
+    "te vallen bij het bijhouden van\n"
+    "de ouder worden de poten sterker.");
 
 const u8 gRapidashPokedexText[] = _(
-    "Meestal draaft RAPIDASH rustig\n"
-    "over velden en vlaktes. Zet hij\n"
-    "aan, dan laaien zijn manen op.\n"
-    "Hij haalt wel 240 km per uur.");
+    "RAPIDASH draaft meestal rustig\n"
+    "over vlaktes. Zodra de snelheid\n"
+    "oploopt, laaien de manen op.\n"
+    "De topsnelheid is wel 240 km per uur.");
 
 const u8 gSlowpokePokedexText[] = _(
-    "Aan de oever laat SLOWPOKE zijn\n"
-    "staart in het water zakken om\n"
-    "prooi te vangen. Vaak vergeet hij\n"
-    "dat en lummelt hij er dagenlang.");
+    "SLOWPOKE laat aan de oever de staart\n"
+    "in het water zakken om prooi te vangen.\n"
+    "Vaak raakt het vissen in de vergetelheid\n"
+    "en blijft SLOWPOKE dagenlang lummelen.");
 
 const u8 gSlowbroPokedexText[] = _(
     "Een SHELLDER bijt zich vast aan\n"
-    "zijn staart. Daarmee vissen gaat\n"
+    "de staart. Daarmee vissen gaat\n"
     "dus niet meer. Met tegenzin gaat\n"
     "SLOWBRO zwemmend op jacht.");
 
 const u8 gMagnemitePokedexText[] = _(
-    "Aan zijn zijkanten zitten twee\n"
-    "enorm sterke magneten. Ze trekken\n"
-    "ijzeren voorwerpen aan van meer\n"
-    "dan 90 meter afstand.");
+    "Aan weerszijden van MAGNEMITE\n"
+    "zitten twee enorm sterke magneten.\n"
+    "Ze trekken ijzeren voorwerpen aan\n"
+    "van meer dan 90 meter afstand.");
 
 const u8 gMagnetonPokedexText[] = _(
     "Drie MAGNEMITE kleven aan elkaar\n"
@@ -497,58 +497,58 @@ const u8 gMagnetonPokedexText[] = _(
     "kilometer met twee graden.");
 
 const u8 gFarfetchdPokedexText[] = _(
-    "Hij draagt altijd een stengel.\n"
-    "Er zijn goede en slechte stengels.\n"
-    "Soms vecht FARFETCH'D met anderen\n"
-    "om de beste stengels.");
+    "FARFETCH'D draagt altijd een\n"
+    "stengel. Er zijn goede en slechte\n"
+    "stengels. Soms vecht FARFETCH'D\n"
+    "met anderen om de beste stengels.");
 
 const u8 gDoduoPokedexText[] = _(
     "Ook bij het eten of slapen let\n"
     "één kop altijd op gevaar. Wordt\n"
-    "DODUO bedreigd, dan vlucht hij\n"
-    "met meer dan 95 km per uur.");
+    "DODUO bedreigd, dan vlucht\n"
+    "die met meer dan 95 km per uur.");
 
 const u8 gDodrioPokedexText[] = _(
     "DODRIO is een vreemde POKéMON\n"
     "met drie koppen. Zelfs in droge\n"
-    "tijden met weinig regen rent hij\n"
-    "vol vaart over grasvlaktes.");
+    "tijden met weinig regen rent\n"
+    "die vol vaart over grasvlaktes.");
 
 const u8 gSeelPokedexText[] = _(
     "SEEL jaagt in ijskoude zeeën\n"
     "die met ijs bedekt zijn. Om adem\n"
-    "te halen, stoot hij met zijn spitse\n"
-    "kop een gat in het ijs.");
+    "te halen, stoot die met de\n"
+    "spitse kop een gat in het ijs.");
 
 const u8 gDewgongPokedexText[] = _(
     "DEWGONG dut graag op ijskoud ijs.\n"
-    "Lang geleden zag een zeeman er\n"
-    "een op een gletsjer slapen. Hij\n"
-    "dacht dat het een zeemeermin was.");
+    "Lang geleden zag een zeeman een\n"
+    "slapende DEWGONG op een gletsjer\n"
+    "en dacht een zeemeermin te zien.");
 
 const u8 gGrimerPokedexText[] = _(
-    "GRIMER ontstaat uit vervuild slib\n"
-    "in zee. Hij lust alles wat vies\n"
-    "is en voedt zich met afvalwater\n"
-    "dat fabrieken lozen.");
+    "GRIMER ontstaat uit vervuild\n"
+    "slib in zee. Die lust alles\n"
+    "wat vies is en voedt zich met\n"
+    "afvalwater dat fabrieken lozen.");
 
 const u8 gMukPokedexText[] = _(
     "MUK houdt van warme, vochtige\n"
-    "plekken. In de zomer wordt het\n"
-    "gif in zijn lijf sterker en\n"
-    "stinkt hij naar rottend keukenafval.");
+    "plekken. In de zomer wordt het gif\n"
+    "in het lijf sterker en stinkt\n"
+    "die naar rottend keukenafval.");
 
 const u8 gShellderPokedexText[] = _(
-    "'s Nachts graaft SHELLDER met zijn\n"
-    "brede tong een slaapkuil in de\n"
-    "zeebodem. Hij slaapt met zijn\n"
-    "schelp dicht en zijn tong eruit.");
+    "'s Nachts graaft SHELLDER\n"
+    "met de brede tong een slaapkuil\n"
+    "in de zeebodem. Die slaapt met\n"
+    "de schelp dicht en de tong eruit.");
 
 const u8 gCloysterPokedexText[] = _(
     "CLOYSTER slikt zeewater in en\n"
     "spuit het naar achteren om te\n"
     "zwemmen. Op dezelfde manier\n"
-    "schiet hij stekels uit zijn schelp.");
+    "schiet die stekels uit de schelp.");
 
 const u8 gGastlyPokedexText[] = _(
     "Bij harde wind waait het gaslijf\n"
@@ -557,34 +557,34 @@ const u8 gGastlyPokedexText[] = _(
     "onder dakranden van huizen.");
 
 const u8 gHaunterPokedexText[] = _(
-    "Als HAUNTER je in het donker wenkt,\n"
-    "blijf dan uit de buurt. Hij probeert\n"
-    "je te likken om je levenskracht\n"
-    "af te pakken.");
+    "Als HAUNTER je in het donker\n"
+    "wenkt, blijf dan uit de buurt.\n"
+    "Die probeert je te likken om je\n"
+    "levenskracht af te pakken.");
 
 const u8 gGengarPokedexText[] = _(
     "Haalt je schaduw je 's nachts\n"
     "ineens in onder een straatlamp?\n"
-    "Dan rent er een GENGAR voorbij\n"
-    "die doet alsof hij je schaduw is.");
+    "Dan doet een GENGAR die je\n"
+    "voorbijrent zich voor als je schaduw.");
 
 const u8 gOnixPokedexText[] = _(
-    "Een magneet in zijn hersenen helpt\n"
+    "Een magneet in de hersenen helpt\n"
     "ONIX de weg te vinden bij het\n"
-    "graven. Naarmate hij ouder wordt,\n"
-    "wordt zijn lijf ronder en gladder.");
+    "graven. Naarmate die ouder wordt,\n"
+    "wordt het lijf ronder en gladder.");
 
 const u8 gDrowzeePokedexText[] = _(
     "Jeukt je neus terwijl je slaapt?\n"
     "Dan staat er een DROWZEE bij je\n"
-    "kussen. Hij probeert je droom\n"
+    "kussen. Die probeert je droom\n"
     "door je neusgaten op te eten.");
 
 const u8 gHypnoPokedexText[] = _(
-    "HYPNO brengt zijn prooi in diepe\n"
+    "HYPNO brengt de prooi in diepe\n"
     "hypnose met de glans en de zwaai\n"
-    "van zijn slinger. Tijdens de jacht\n"
-    "poetst hij de slinger op.");
+    "van de slinger. Tijdens de jacht\n"
+    "poetst die de slinger op.");
 
 const u8 gKrabbyPokedexText[] = _(
     "KRABBY graaft holen op het strand.\n"
@@ -593,14 +593,14 @@ const u8 gKrabbyPokedexText[] = _(
     "over hun eigen stukje strand.");
 
 const u8 gKinglerPokedexText[] = _(
-    "KINGLER zwaait met zijn enorme\n"
-    "schaar om iets aan soortgenoten\n"
-    "duidelijk te maken. Die schaar\n"
-    "is zo zwaar dat hij snel moe wordt.");
+    "KINGLER zwaait met de enorme\n"
+    "schaar om met soortgenoten te\n"
+    "communiceren. Dankzij het gewicht\n"
+    "van de schaar kost dat veel energie.");
 
 const u8 gVoltorbPokedexText[] = _(
     "Niemand weet waarom VOLTORB zo\n"
-    "op een POKé BALL lijkt. Hij ontploft\n"
+    "op een POKé BALL lijkt. Die ontploft\n"
     "al bij het kleinste schokje. Zelfs\n"
     "ervaren TRAINERS zijn voorzichtig.");
 
@@ -618,63 +618,63 @@ const u8 gExeggcutePokedexText[] = _(
 
 const u8 gExeggutorPokedexText[] = _(
     "EXEGGUTOR komt uit de tropen.\n"
-    "In felle zon groeien zijn koppen.\n"
+    "In felle zon groeien de koppen.\n"
     "Men zegt dat afgevallen koppen\n"
     "samen een EXEGGCUTE vormen.");
 
 const u8 gCubonePokedexText[] = _(
-    "CUBONE mist zijn moeder. In de\n"
-    "volle maan ziet hij iets van haar\n"
-    "terug en begint hij te huilen.\n"
-    "Zijn tranen bevlekken zijn schedel.");
+    "CUBONE mist de eigen moeder.\n"
+    "De volle maan roept herinneringen\n"
+    "aan de moeder op. Dan bevlekken\n"
+    "tranen de schedel die CUBONE draagt.");
 
 const u8 gMarowakPokedexText[] = _(
-    "CUBONE wordt sterker als hij het\n"
-    "verdriet om zijn moeder verwerkt.\n"
-    "Zo evolueert hij tot MAROWAK.\n"
-    "Zijn wil is bijna onbreekbaar.");
+    "CUBONE wordt sterker na het\n"
+    "verwerken van het verdriet om de\n"
+    "moeder en evolueert tot MAROWAK,\n"
+    "met een haast onbreekbare wil.");
 
 const u8 gHitmonleePokedexText[] = _(
-    "Zijn benen rekken uit en veren\n"
-    "terug. Zo trapt hij tegenstanders\n"
-    "met enorme kracht omver. Na een\n"
-    "gevecht masseert hij zijn benen.");
+    "De benen rekken uit en veren terug.\n"
+    "Zo trapt HITMONLEE tegenstanders\n"
+    "met enorme kracht omver. Na\n"
+    "een gevecht masseert die de benen.");
 
 const u8 gHitmonchanPokedexText[] = _(
-    "Men zegt dat in HITMONCHAN de\n"
-    "geest leeft van een bokser die\n"
-    "wereldkampioen wilde worden.\n"
-    "Zijn wil is sterk. Hij geeft nooit op.");
+    "Volgens verhalen leeft in HITMONCHAN de\n"
+    "geest van een bokser die wereldkampioen\n"
+    "wilde worden. Deze POKéMON heeft\n"
+    "een sterke wil en geeft nooit op.");
 
 const u8 gLickitungPokedexText[] = _(
-    "LICKITUNG likt aan alles wat\n"
-    "nieuw voor hem is. Zo onthoudt hij\n"
-    "hoe dingen voelen en smaken.\n"
-    "Van zure dingen houdt hij niet.");
+    "LICKITUNG likt aan onbekende\n"
+    "dingen om te onthouden hoe\n"
+    "ze voelen en smaken. Zure\n"
+    "dingen vallen niet in de smaak.");
 
 const u8 gKoffingPokedexText[] = _(
     "Door de dunne huid van KOFFING\n"
-    "zie je giftige gassen rondwervelen.\n"
-    "Bij de kleinste prikkel kan\n"
-    "hij al ontploffen.");
+    "zie je giftige gassen\n"
+    "rondwervelen. Bij de kleinste\n"
+    "prikkel kan die al ontploffen.");
 
 const u8 gWeezingPokedexText[] = _(
-    "Als je zijn giftige gassen op een\n"
+    "Als je de giftige gassen op een\n"
     "speciale manier verdunt, krijg je\n"
     "het fijnste parfum. WEEZING smult\n"
     "van gassen die uit afval opstijgen.");
 
 const u8 gRhyhornPokedexText[] = _(
-    "Als RHYHORN begint te rennen,\n"
-    "stopt hij niet meer. Zijn hersenen\n"
-    "zijn zo klein dat hij vergeet\n"
-    "waarom hij begon te rennen.");
+    "Een rennende RHYHORN stopt\n"
+    "niet meer. Met zulke kleine\n"
+    "hersenen vergeet deze POKéMON\n"
+    "waarom het rennen begon.");
 
 const u8 gRhydonPokedexText[] = _(
-    "Zijn hoorn draait als een boor.\n"
-    "Met één stoot sloopt hij hoge\n"
-    "gebouwen. RHYDON staat rechtop\n"
-    "en heeft goed ontwikkelde hersenen.");
+    "De hoorn draait als een boor.\n"
+    "Met één stoot sloopt RHYDON hoge\n"
+    "gebouwen. RHYDON staat rechtop en\n"
+    "heeft goed ontwikkelde hersenen.");
 
 const u8 gChanseyPokedexText[] = _(
     "CHANSEY legt elke dag voedzame\n"
@@ -683,40 +683,40 @@ const u8 gChanseyPokedexText[] = _(
     "graag opeten.");
 
 const u8 gTangelaPokedexText[] = _(
-    "Als iemand zijn ranken grijpt,\n"
+    "Als iemand de ranken grijpt,\n"
     "breken ze makkelijk en pijnloos\n"
     "af. Zo kan TANGELA ontsnappen.\n"
     "De volgende dag groeien ze terug.");
 
 const u8 gKangaskhanPokedexText[] = _(
-    "Probeer nooit een jonge KANGASKHAN\n"
-    "te vangen die alleen speelt.\n"
-    "Zijn ouder is vast in de buurt\n"
-    "en wordt dan razend.");
+    "Probeer nooit een jonge\n"
+    "KANGASKHAN te vangen die\n"
+    "alleen speelt. De ouder is vast\n"
+    "in de buurt en wordt dan razend.");
 
 const u8 gHorseaPokedexText[] = _(
-    "Door zijn rugvinnen heen en weer\n"
+    "Door de rugvinnen heen en weer\n"
     "te bewegen, zwemt HORSEA alle\n"
     "kanten op zonder te draaien. Bij\n"
-    "gevaar spuit hij inkt en vlucht.");
+    "gevaar spuit die inkt en vlucht.");
 
 const u8 gSeadraPokedexText[] = _(
     "De giftige stekels van SEADRA\n"
     "zijn gewild voor traditionele\n"
-    "kruidenmedicijnen. Hij valt alles\n"
-    "aan wat bij zijn nest komt.");
+    "kruidenmedicijnen. SEADRA valt\n"
+    "alles aan wat bij het nest komt.");
 
 const u8 gGoldeenPokedexText[] = _(
     "In de lente zwemmen scholen\n"
     "GOLDEEN rivieren en watervallen\n"
-    "op. Met zijn ene hoorn kan hij\n"
+    "op. Met de ene hoorn kan die\n"
     "flinke schade aanrichten.");
 
 const u8 gSeakingPokedexText[] = _(
-    "SEAKING maakt gaten in rotsen op\n"
-    "de bodem van beken. Zo zijn zijn\n"
-    "eieren veilig voor aanvallen en\n"
-    "spoelen ze niet met de stroom weg.");
+    "SEAKING maakt gaten in rotsen\n"
+    "op de bodem van beken. Daar\n"
+    "zijn de eieren veilig voor\n"
+    "aanvallen en spoelen ze niet weg.");
 
 const u8 gStaryuPokedexText[] = _(
     "'s Nachts komen STARYU samen.\n"
@@ -732,111 +732,111 @@ const u8 gStarmiePokedexText[] = _(
 
 const u8 gMrMimePokedexText[] = _(
     "MR. MIME is een meester in mime.\n"
-    "Hij laat je geloven dat iets\n"
+    "Die laat je geloven dat iets\n"
     "onzichtbaars bestaat. Geloof je\n"
     "het eenmaal, dan wordt het echt.");
 
 const u8 gScytherPokedexText[] = _(
     "Hoe sneller SCYTHER beweegt,\n"
-    "hoe beter de zeisen aan zijn\n"
-    "armen snijden. Met één haal\n"
-    "snijdt hij door dikke boomstammen.");
+    "hoe beter de zeisen aan de armen\n"
+    "snijden. Met één haal snijdt\n"
+    "die door dikke boomstammen.");
 
 const u8 gJynxPokedexText[] = _(
-    "JYNX wiegt in het rond alsof ze\n"
-    "danst. Haar ritme werkt zo\n"
+    "JYNX wiegt heen en weer als\n"
+    "in een dans. Het ritme werkt zo\n"
     "aanstekelijk dat je ongemerkt\n"
     "met je heupen meebeweegt.");
 
 const u8 gElectabuzzPokedexText[] = _(
     "Bij onweer haast ELECTABUZZ zich\n"
     "met anderen naar hoge plekken\n"
-    "waar de bliksem kan inslaan.\n"
-    "Soms dient hij als bliksemafleider.");
+    "waar de bliksem kan inslaan. Soms\n"
+    "dient die als bliksemafleider.");
 
 const u8 gMagmarPokedexText[] = _(
-    "Tijdens een gevecht schieten er\n"
-    "overal vlammen uit zijn lijf.\n"
-    "De hitte jaagt zijn vijand schrik\n"
+    "Tijdens een gevecht schieten\n"
+    "er overal vlammen uit het lijf.\n"
+    "De hitte jaagt de vijand schrik\n"
     "aan en zet gras en bomen in brand.");
 
 const u8 gPinsirPokedexText[] = _(
-    "Met zijn tang breekt PINSIR zelfs\n"
-    "dikke boomstammen. Hij houdt niet\n"
-    "van kou. Op koude nachten graaft\n"
-    "hij zich in om te slapen.");
+    "PINSIR breekt met de tang zelfs\n"
+    "dikke boomstammen. Van kou houdt\n"
+    "deze POKéMON niet: op koude nachten\n"
+    "graaft PINSIR zich in om te slapen.");
 
 const u8 gTaurosPokedexText[] = _(
     "TAUROS wil het liefst altijd\n"
-    "razen. Vindt hij geen tegenstander,\n"
-    "dan beukt hij dikke bomen om.\n"
-    "Daar wordt hij weer rustig van.");
+    "razen. Zonder tegenstander\n"
+    "beukt deze POKéMON dikke bomen\n"
+    "om tot de rust terugkeert.");
 
 const u8 gMagikarpPokedexText[] = _(
-    "MAGIKARP zwemt zo zwak dat de\n"
-    "stroom hem makkelijk meesleurt.\n"
-    "Waar het water zich verzamelt,\n"
-    "spoelen er vaak veel aan.");
+    "MAGIKARP zwemt zo zwak dat\n"
+    "de stroom MAGIKARP makkelijk\n"
+    "meesleurt. Waar het water zich\n"
+    "verzamelt, spoelen er vaak veel aan.");
 
 const u8 gGyaradosPokedexText[] = _(
     "GYARADOS is woest en gewelddadig.\n"
     "Als mensen met elkaar vechten,\n"
-    "duikt hij op en brandt hij alles\n"
-    "plat met zijn hete vlammen.");
+    "duikt die op en brandt alles\n"
+    "plat met de hete vlammen.");
 
 const u8 gLaprasPokedexText[] = _(
     "Door mensen is LAPRAS bijna\n"
     "uitgestorven. Naar verluidt zingt\n"
-    "hij 's avonds droevig op zoek\n"
+    "die 's avonds droevig op zoek\n"
     "naar de weinige soortgenoten.");
 
 const u8 gDittoPokedexText[] = _(
     "DITTO verandert van vorm door\n"
-    "zijn cellen anders te schikken.\n"
-    "Doet hij iemand uit zijn hoofd na,\n"
+    "de cellen anders te schikken.\n"
+    "Doet die iemand uit het hoofd na,\n"
     "dan kloppen de details soms niet.");
 
 const u8 gEeveePokedexText[] = _(
     "Het erfelijk materiaal van EEVEE\n"
-    "kan plots veranderen door zijn\n"
+    "kan plots veranderen door de\n"
     "omgeving. De straling van diverse\n"
-    "stenen laat hem evolueren.");
+    "stenen laat EEVEE evolueren.");
 
 const u8 gVaporeonPokedexText[] = _(
-    "Door een plotselinge verandering\n"
-    "kreeg VAPOREON vinnen en kieuwen.\n"
-    "Zo kan hij onder water leven.\n"
-    "Hij kan water naar wens sturen.");
+    "Een plotselinge verandering\n"
+    "gaf VAPOREON vinnen en kieuwen.\n"
+    "Deze POKéMON leeft onder water\n"
+    "en kan water naar wens sturen.");
 
 const u8 gJolteonPokedexText[] = _(
-    "Zijn cellen maken wat stroom. Zijn\n"
-    "statische vacht versterkt die tot\n"
-    "bliksemschichten. De haren staan\n"
-    "rechtop als geladen naalden.");
+    "De cellen maken wat stroom.\n"
+    "De statische vacht versterkt die\n"
+    "tot bliksemschichten. De haren\n"
+    "staan rechtop als geladen naalden.");
 
 const u8 gFlareonPokedexText[] = _(
-    "Zijn pluizige vacht geeft warmte\n"
+    "De pluizige vacht geeft warmte\n"
     "af, zodat FLAREON niet te heet\n"
-    "wordt. Zijn lichaam kan wel\n"
+    "wordt. Het lichaam kan wel\n"
     "900 graden Celsius bereiken.");
 
 const u8 gPorygonPokedexText[] = _(
     "PORYGON zet zichzelf om in\n"
     "programmagegevens en gaat zo\n"
     "de digitale wereld in. Een slot\n"
-    "voorkomt dat je hem kopieert.");
+    "voorkomt dat je PORYGON kopieert.");
 
 const u8 gOmanytePokedexText[] = _(
     "Mensen brachten deze oeroude,\n"
-    "uitgestorven POKéMON terug uit\n"
-    "een fossiel. Bij gevaar kruipt\n"
-    "OMANYTE in zijn harde schelp.");
+    "uitgestorven POKéMON terug\n"
+    "uit een fossiel. Bij gevaar kruipt\n"
+    "OMANYTE in de harde schelp.");
 
 const u8 gOmastarPokedexText[] = _(
-    "OMASTAR vangt prooien met zijn\n"
-    "tentakels. Onderzoekers denken\n"
-    "dat hij uitstierf doordat zijn\n"
-    "grote schelp hem te traag maakte.");
+    "OMASTAR vangt prooien met de tentakels.\n"
+    "Volgens onderzoekers stierf deze\n"
+    "soort uit doordat de grote schelp\n"
+    "het bewegen te traag maakte.");
 
 const u8 gKabutoPokedexText[] = _(
     "KABUTO werd uit een fossiel\n"
@@ -846,69 +846,69 @@ const u8 gKabutoPokedexText[] = _(
 
 const u8 gKabutopsPokedexText[] = _(
     "KABUTOPS joeg vroeger onder\n"
-    "water. Veranderingen aan zijn\n"
-    "kieuwen en poten wijzen erop\n"
-    "dat hij zich aan land aanpaste.");
+    "water. Veranderingen aan\n"
+    "de kieuwen en poten wijzen erop\n"
+    "dat die zich aan land aanpaste.");
 
 const u8 gAerodactylPokedexText[] = _(
-    "AERODACTYL leefde in de tijd\n"
-    "van de dinosaurussen. Hij is\n"
-    "teruggebracht uit DNA in barnsteen.\n"
-    "Hij was vast de koning van de lucht.");
+    "AERODACTYL is teruggebracht\n"
+    "uit DNA in barnsteen.\n"
+    "Waarschijnlijk heerste deze\n"
+    "POKéMON over het luchtruim.");
 
 const u8 gSnorlaxPokedexText[] = _(
     "SNORLAX eet en slaapt de hele\n"
-    "dag. Hij is zo zachtaardig dat\n"
-    "sommige kinderen op zijn grote\n"
-    "buik spelen.");
+    "dag. Die is zo zachtaardig\n"
+    "dat sommige kinderen\n"
+    "op de grote buik spelen.");
 
 const u8 gArticunoPokedexText[] = _(
     "De legendarische vogel ARTICUNO\n"
-    "kan ijs sturen. Zijn vleugels\n"
+    "kan ijs sturen. De vleugels\n"
     "koelen de lucht bij elke slag.\n"
-    "Het zou sneeuwen als hij vliegt.");
+    "Het zou sneeuwen als die vliegt.");
 
 const u8 gZapdosPokedexText[] = _(
-    "De legendarische vogel ZAPDOS\n"
-    "kan elektriciteit sturen. Hij\n"
-    "leeft meestal in onweerswolken.\n"
-    "Een blikseminslag maakt hem sterker.");
+    "De legendarische vogel ZAPDOS kan\n"
+    "elektriciteit sturen. Die leeft\n"
+    "meestal in onweerswolken. Een\n"
+    "blikseminslag maakt ZAPDOS sterker.");
 
 const u8 gMoltresPokedexText[] = _(
     "De legendarische vogel MOLTRES\n"
-    "kan vuur sturen. Is hij gewond,\n"
-    "dan duikt hij naar verluidt in\n"
-    "vulkanisch magma om te genezen.");
+    "kan vuur sturen. Bij verwondingen\n"
+    "duikt MOLTRES volgens verhalen\n"
+    "in vulkanisch magma om te genezen.");
 
 const u8 gDratiniPokedexText[] = _(
     "DRATINI vervelt steeds opnieuw.\n"
-    "De levensenergie in zijn lijf\n"
-    "hoopt zich op tot hij die niet\n"
-    "meer onder controle kan houden.");
+    "Zodra er te veel levensenergie\n"
+    "in het lijf ophoopt, wordt die\n"
+    "energie oncontroleerbaar.");
 
 const u8 gDragonairPokedexText[] = _(
     "DRAGONAIR slaat enorm veel\n"
-    "energie op. Men zegt dat hij\n"
+    "energie op. Men zegt dat die\n"
     "het weer verandert met energie\n"
-    "uit zijn hals- en staartkristallen.");
+    "uit de hals- en staartkristallen.");
 
 const u8 gDragonitePokedexText[] = _(
-    "DRAGONITE vliegt in 16 uur de\n"
-    "wereld rond. Bij storm helpt\n"
-    "hij verdwaalde schepen in nood\n"
+    "DRAGONITE vliegt in 16 uur\n"
+    "de wereld rond. Bij storm helpt\n"
+    "die verdwaalde schepen in nood\n"
     "om veilig land te bereiken.");
 
 const u8 gMewtwoPokedexText[] = _(
     "Wetenschappers schiepen MEWTWO\n"
-    "door zijn genen te veranderen.\n"
-    "Ze konden zijn lichaam maken,\n"
-    "maar gaven hem geen warm hart.");
+    "door genen te veranderen. Ze\n"
+    "konden een lichaam maken, maar\n"
+    "MEWTWO geen warm hart geven.");
 
 const u8 gMewPokedexText[] = _(
-    "Volgens verhalen draagt MEW de\n"
-    "genen van alle POKéMON. Hij kan\n"
+    "Volgens verhalen draagt MEW\n"
+    "de genen van alle POKéMON. Die kan\n"
     "zich onzichtbaar maken, zodat\n"
-    "zelfs mensen dichtbij hem niet zien.");
+    "zelfs mensen dichtbij MEW niet zien.");
 
 const u8 gChikoritaPokedexText[] = _(
     "CHIKORITA zwaait met haar blad\n"
@@ -923,70 +923,70 @@ const u8 gBayleefPokedexText[] = _(
     "De geur maakt mensen opgewekt.");
 
 const u8 gMeganiumPokedexText[] = _(
-    "De bloem van MEGANIUM geeft\n"
-    "een geur af die je rustig maakt.\n"
-    "In een gevecht geurt ze sterker.\n"
-    "Zijn vijand verliest de vechtlust.");
+    "De bloem van MEGANIUM verspreidt\n"
+    "een kalmerende geur. In gevechten\n"
+    "wordt die geur sterker, waardoor\n"
+    "de tegenstander de vechtlust verliest.");
 
 const u8 gCyndaquilPokedexText[] = _(
-    "CYNDAQUIL verdedigt zich met\n"
-    "vlammen op zijn rug. Als hij\n"
-    "boos is, laait het vuur op.\n"
-    "Is hij moe, dan sputtert het.");
+    "CYNDAQUIL verdedigt zich\n"
+    "met vlammen op de rug. Bij\n"
+    "woede laait het vuur op, bij\n"
+    "vermoeidheid sputtert het.");
 
 const u8 gQuilavaPokedexText[] = _(
-    "QUILAVA schrikt vijanden af met\n"
-    "vlammen en gloeiend hete lucht.\n"
-    "Hij is zo snel dat hij aanvallen\n"
-    "ontwijkt terwijl hij vuur uitstoot.");
+    "QUILAVA schrikt vijanden af\n"
+    "met vlammen en gloeiend hete lucht.\n"
+    "Deze POKéMON ontwijkt razendsnel\n"
+    "aanvallen terwijl het vuur blijft komen.");
 
 const u8 gTyphlosionPokedexText[] = _(
-    "TYPHLOSION maakt de lucht zo\n"
-    "heet dat die trilt. Daarin kan\n"
-    "hij zich verbergen. Zijn vurige\n"
+    "TYPHLOSION verhit de lucht\n"
+    "tot die trilt en houdt zich\n"
+    "daarin schuil. De vurige\n"
     "ontploffingen leggen alles in as.");
 
 const u8 gTotodilePokedexText[] = _(
-    "TOTODILE is klein, maar heeft\n"
-    "erg sterke kaken. Voor hem is\n"
-    "een beet soms maar een spelletje.\n"
-    "Toch kun je er zwaar door gewond raken.");
+    "TOTODILE is klein, maar heeft erg\n"
+    "sterke kaken. Voor TOTODILE is\n"
+    "een beet soms maar een spelletje. Toch\n"
+    "kun je er zwaar door gewond raken.");
 
 const u8 gCroconawPokedexText[] = _(
-    "CROCONAW laat zijn vijand nooit\n"
-    "meer los als hij hem vastbijt.\n"
-    "Zijn tanden haken als vishaken\n"
-    "in zijn prooi en blijven vastzitten.");
+    "Bij een beet haken de tanden\n"
+    "van CROCONAW als vishaken\n"
+    "vast in de prooi. De prooi\n"
+    "komt dan niet meer los.");
 
 const u8 gFeraligatrPokedexText[] = _(
-    "FERALIGATR spert zijn bek open\n"
-    "om vijanden bang te maken. Met\n"
-    "zijn dikke, sterke achterpoten\n"
-    "stormt hij razendsnel op ze af.");
+    "FERALIGATR spert de bek open\n"
+    "om vijanden bang te maken.\n"
+    "Met de dikke, sterke achterpoten\n"
+    "stormt die razendsnel op ze af.");
 
 const u8 gSentretPokedexText[] = _(
-    "In de winter sluit BUDEW zijn\n"
-    "knop. In de lente opent hij die\n"
-    "en verspreidt hij stuifmeel\n"
+    "In de winter sluit BUDEW de knop.\n"
+    "In de lente gaat de knop open\n"
+    "en verspreidt BUDEW stuifmeel\n"
     "dat niesbuien veroorzaakt.");
 
 const u8 gFurretPokedexText[] = _(
-    "Met een zoete geur lokt ROSERADE\n"
-    "zijn prooi. Hij beweegt als een\n"
-    "danser en slaat met zwepen die\n"
-    "vol giftige doornen zitten.");
+    "ROSERADE lokt prooi met een zoete\n"
+    "geur en beweegt sierlijk als\n"
+    "in een dans. Dan haalt ROSERADE\n"
+    "uit met zwepen vol giftige doornen.");
 
 const u8 gHoothootPokedexText[] = _(
     "TOGEKISS verschijnt op plekken\n"
     "waar vrede en vreugde heersen.\n"
-    "Hij brengt geluk aan mensen\n"
-    "die goed voor elkaar zorgen." );
+    "Die brengt geluk aan mensen\n"
+    "die goed voor elkaar zorgen.");
 
 const u8 gNoctowlPokedexText[] = _(
-    "ELECTIVIRE raakt zijn vijand\n"
-    "met zijn twee staarten.\n"
-    "Hij kan enorme hoeveelheden\n"
-    "elektriciteit opwekken." );
+    "ELECTIVIRE raakt de vijand\n"
+    "met twee staarten en\n"
+    "kan enorme hoeveelheden\n"
+    "elektriciteit opwekken.");
 
 const u8 gLedybaPokedexText[] = _(
     "Bij de aanzet van hun poten\n"
@@ -1003,38 +1003,38 @@ const u8 gLedianPokedexText[] = _(
 const u8 gSpinarakPokedexText[] = _(
     "Het web is haast een tweede\n"
     "zenuwstelsel voor SPINARAK.\n"
-    "Men zegt dat hij aan de kleinste\n"
+    "Men zegt dat die aan de kleinste\n"
     "trillingen merkt welke prooi het is.");
 
 const u8 gAriadosPokedexText[] = _(
-    "Met haakjes aan zijn poten loopt\n"
+    "Met haakjes aan de poten loopt\n"
     "ARIADOS over muren en plafonds.\n"
-    "Hij bindt zijn vijand vast met\n"
+    "Die bindt de vijand vast met\n"
     "dunne, sterke zijden draden.");
 
 const u8 gCrobatPokedexText[] = _(
     "Tijdens de evolutie van CROBAT\n"
-    "werden zijn achterpoten vleugels.\n"
-    "Hij laat elk paar om de beurt\n"
+    "werden de achterpoten vleugels.\n"
+    "Die laat elk paar om de beurt\n"
     "rusten en vliegt zo de hele dag.");
 
 const u8 gChinchouPokedexText[] = _(
     "Bij gevaar geeft CHINCHOU met\n"
-    "zijn twee voelsprieten positieve\n"
+    "de twee voelsprieten positieve\n"
     "en negatieve stroomstoten af.\n"
-    "Hij leeft waar zonlicht niet komt.");
+    "Die leeft waar zonlicht niet komt.");
 
 const u8 gLanturnPokedexText[] = _(
-    "Uit een deel van zijn rugvin\n"
+    "Uit een deel van de rugvin\n"
     "groeien fel lichtgevende bollen.\n"
     "Daarmee brengt LANTURN licht\n"
     "in het diepe donker van de zee.");
 
 const u8 gPichuPokedexText[] = _(
     "PICHU kan stroom nog niet goed\n"
-    "vasthouden. Als hij schrikt,\n"
-    "ontsnapt er per ongeluk stroom.\n"
-    "Als hij ouder wordt, lukt het beter.");
+    "vasthouden. Bij schrik ontsnapt\n"
+    "er stroom. Met de jaren krijgt\n"
+    "PICHU daar meer controle over.");
 
 const u8 gCleffaPokedexText[] = _(
     "Bij veel vallende sterren dansen\n"
@@ -1045,43 +1045,43 @@ const u8 gCleffaPokedexText[] = _(
 const u8 gIgglybuffPokedexText[] = _(
     "Het zachte, soepele lijf van\n"
     "IGGLYBUFF stuitert makkelijk.\n"
-    "Als hij lang uit volle borst\n"
-    "zingt, wordt zijn lijf steeds rozer.");
+    "Als die lang uit volle borst zingt,\n"
+    "wordt het lijf steeds rozer.");
 
 const u8 gTogepiPokedexText[] = _(
-    "TOGEPI haalt energie uit de\n"
-    "liefde en blijdschap van mensen\n"
-    "en POKéMON. Hij bewaart fijne\n"
-    "gevoelens in zijn schaal en deelt ze uit.");
+    "TOGEPI haalt energie uit de liefde\n"
+    "en blijdschap van mensen en POKéMON.\n"
+    "Die bewaart fijne gevoelens\n"
+    "in de schaal en deelt ze uit.");
 
 const u8 gTogeticPokedexText[] = _(
     "TOGETIC zou geluk brengen.\n"
-    "Ziet hij iemand met een goed\n"
-    "hart, dan verschijnt hij om\n"
-    "zijn blijdschap te delen.");
+    "Deze POKéMON verschijnt\n"
+    "bij mensen met een goed\n"
+    "hart om blijdschap te delen.");
 
 const u8 gNatuPokedexText[] = _(
     "Op de savanne rent NATU tegen\n"
-    "lage bomen op. Hij pikt er\n"
-    "jonge scheuten uit. Zijn ogen\n"
+    "lage bomen op. Die pikt er\n"
+    "jonge scheuten uit. De ogen\n"
     "lijken altijd iets te volgen.");
 
 const u8 gXatuPokedexText[] = _(
     "XATU kan de toekomst zien.\n"
-    "In sommige landen gelooft men\n"
-    "al lang dat hij een boodschapper\n"
+    "In sommige landen gelooft men al\n"
+    "lang dat die een boodschapper\n"
     "uit een andere wereld is.");
 
 const u8 gMareepPokedexText[] = _(
     "Als de wol van MAREEP langs\n"
     "elkaar wrijft, bouwt die stroom\n"
     "op. Hoe meer stroom, hoe feller\n"
-    "het lampje aan zijn staart schijnt.");
+    "het lampje aan de staart schijnt.");
 
 const u8 gFlaaffyPokedexText[] = _(
-    "De wol van FLAAFFY wekt met\n"
-    "een klein plukje al veel\n"
-    "statische stroom op. Zijn kale,\n"
+    "De wol van FLAAFFY wekt\n"
+    "met een klein plukje al veel\n"
+    "statische stroom op. De kale,\n"
     "gladde huid is ertegen beschermd.");
 
 const u8 gAmpharosPokedexText[] = _(
@@ -1091,117 +1091,117 @@ const u8 gAmpharosPokedexText[] = _(
     "er signalen mee over grote afstand.");
 
 const u8 gBellossomPokedexText[] = _(
-    "In de zon krijgen de bloemen van\n"
-    "BELLOSSOM een diepere kleur. Blijft\n"
-    "het bewolkt, dan danst hij. Men\n"
-    "denkt dat hij zo de zon oproept.");
+    "In de zon krijgen de bloemen\n"
+    "van BELLOSSOM een diepere kleur.\n"
+    "Bij bewolking danst deze POKéMON,\n"
+    "naar verluidt om de zon op te roepen.");
 
 const u8 gMarillPokedexText[] = _(
-    "De vacht van MARILL stoot water\n"
-    "af. Daardoor remt het water hem\n"
-    "bijna niet af en kan hij heel\n"
-    "snel zwemmen.");
+    "De vacht van MARILL stoot\n"
+    "water af. Daardoor remt\n"
+    "het water MARILL bijna niet af\n"
+    "en kan die heel snel zwemmen.");
 
 const u8 gAzumarillPokedexText[] = _(
     "AZUMARILL zit bijna de hele dag\n"
-    "in het water. Door zijn kleur en\n"
-    "patroon valt hij daar bijna niet\n"
-    "op bij zijn vijanden.");
+    "in het water. De kleuren en het\n"
+    "patroon maken deze POKéMON\n"
+    "daar lastig te zien voor vijanden.");
 
 const u8 gSudowoodoPokedexText[] = _(
-    "SUDOWOODO doet alsof hij een boom\n"
-    "is, zodat vijanden hem met rust\n"
-    "laten. In de winter valt hij op\n"
-    "omdat zijn voorpoten groen blijven.");
+    "SUDOWOODO doet zich voor als\n"
+    "boom, zodat vijanden deze POKéMON\n"
+    "met rust laten. In de winter verraden\n"
+    "de groene voorpoten de vermomming.");
 
 const u8 gPolitoedPokedexText[] = _(
-    "De krul op het hoofd van POLITOED\n"
-    "laat zien dat hij koning is.\n"
-    "Hoe langer en krulleriger zijn haar,\n"
-    "hoe meer respect hij zou krijgen.");
+    "De krul op de kop verraadt de hoge\n"
+    "rang van POLITOED. Hoe langer\n"
+    "en krulleriger het haar, hoe meer\n"
+    "respect deze POKéMON krijgt.");
 
 const u8 gHoppipPokedexText[] = _(
     "HOPPIP zweeft mee met de wind.\n"
-    "Voelt hij harde wind aankomen,\n"
-    "dan haakt hij zijn bladeren in\n"
-    "die van andere HOPPIP.");
+    "Bij naderende harde wind haakt\n"
+    "deze POKéMON de bladeren\n"
+    "in die van soortgenoten.");
 
 const u8 gSkiploomPokedexText[] = _(
     "De bloem van SKIPLOOM gaat open\n"
     "als het warmer wordt dan 18 graden.\n"
     "Omdat de bloem op warmte reageert,\n"
-    "dient hij soms als thermometer.");
+    "dient die soms als thermometer.");
 
 const u8 gJumpluffPokedexText[] = _(
-    "JUMPLUFF drijft op warme wind\n"
-    "uit het zuiden. Zo steekt hij de\n"
-    "zee over naar verre landen. Komt\n"
-    "hij in koude lucht, dan landt hij.");
+    "JUMPLUFF steekt op warme\n"
+    "zuidenwind de zee over\n"
+    "naar verre landen. In koude\n"
+    "lucht landt deze POKéMON.");
 
 const u8 gAipomPokedexText[] = _(
-    "Zijn staart eindigt in een soort\n"
-    "hand. AIPOM kan daar veel mee.\n"
-    "gebruikt die zo vaak dat zijn\n"
-    "echte handen onhandig zijn geworden.");
+    "De staart van AIPOM eindigt\n"
+    "in een soort hand. Die is zo handig\n"
+    "dat de echte handen door gebrek aan\n"
+    "oefening onhandig zijn geworden.");
 
 const u8 gSunkernPokedexText[] = _(
-    "SUNKERN beweegt zo min mogelijk.\n"
-    "Zo spaart hij zijn voeding voor\n"
-    "de evolutie. Hij eet niets en\n"
-    "leeft alleen van ochtenddauw.");
+    "SUNKERN beweegt zo min mogelijk\n"
+    "om energie te sparen voor\n"
+    "de evolutie. Deze POKéMON eet\n"
+    "niets en leeft van ochtenddauw.");
 
 const u8 gSunfloraPokedexText[] = _(
     "SUNFLORA haalt voeding uit\n"
-    "zonlicht. Op warme dagen is\n"
-    "hij erg actief. Zodra de zon\n"
-    "ondergaat, staat hij stil.");
+    "zonlicht. Op warme dagen is deze\n"
+    "POKéMON erg actief. Zodra de zon\n"
+    "ondergaat, stopt alle beweging.");
 
 const u8 gYanmaPokedexText[] = _(
     "YANMA ziet alles om zich heen\n"
-    "zonder zijn ogen te bewegen.\n"
-    "In de lucht kan hij abrupt stoppen\n"
+    "zonder de ogen te bewegen.\n"
+    "In de lucht kan die abrupt stoppen\n"
     "of draaien om prooien te vangen.");
 
 const u8 gWooperPokedexText[] = _(
     "WOOPER leeft meestal in het water.\n"
-    "Soms gaat hij aan land om eten\n"
-    "te zoeken. Daar bedekt hij zijn\n"
-    "lijf met een laag giftig slijm.");
+    "Soms gaat die aan land om eten\n"
+    "te zoeken. Daar bedekt die\n"
+    "het lijf met een laag giftig slijm.");
 
 const u8 gQuagsirePokedexText[] = _(
-    "QUAGSIRE ligt in het water met\n"
-    "zijn bek wijd open tot er een\n"
-    "prooi in zwemt. Hij beweegt zo\n"
-    "weinig dat hij amper honger krijgt.");
+    "QUAGSIRE wacht met open bek\n"
+    "in het water tot er een prooi\n"
+    "in zwemt. Door zo weinig te bewegen\n"
+    "heeft deze POKéMON amper honger.");
 
 const u8 gEspeonPokedexText[] = _(
-    "ESPEON blijft trouw aan een\n"
-    "TRAINER die hij waardig vindt.\n"
-    "Hij zou de toekomst leren zien\n"
-    "om zijn TRAINER te beschermen.");
+    "ESPEON blijft trouw aan een waardige\n"
+    "TRAINER. Naar verluidt leert\n"
+    "deze POKéMON de toekomst zien\n"
+    "om die TRAINER te beschermen.");
 
 const u8 gUmbreonPokedexText[] = _(
     "UMBREON evolueerde door energie\n"
-    "van de maan. In het donker wacht\n"
-    "hij tot zijn vijand beweegt. Zijn\n"
-    "ringen gloeien als hij toespringt.");
+    "van de maan. Deze POKéMON wacht\n"
+    "in het donker op beweging. Bij de sprong\n"
+    "naar de vijand gloeien de ringen.");
 
 const u8 gMurkrowPokedexText[] = _(
-    "Men vreesde dat MURKROW ongeluk\n"
-    "bracht. Alles wat glimt trekt hem\n"
-    "aan. Hij probeert zelfs ringen\n"
-    "van vrouwen te stelen.");
+    "Alles wat glimt trekt\n"
+    "MURKROW aan. Zelfs\n"
+    "glimmende ringen probeert\n"
+    "deze POKéMON te stelen.");
 
 const u8 gSlowkingPokedexText[] = _(
     "SLOWKING doet elke dag onderzoek\n"
     "naar de raadsels van de wereld.\n"
-    "Valt de SHELLDER van zijn kop,\n"
-    "dan zou hij alles weer vergeten.");
+    "Valt de SHELLDER van de kop,\n"
+    "dan zou die alles weer vergeten.");
 
 const u8 gMisdreavusPokedexText[] = _(
-    "MISDREAVUS jaagt mensen schrik\n"
-    "aan met zijn enge gesnik. Met\n"
-    "zijn rode bollen zou hij angst\n"
+    "MISDREAVUS jaagt mensen\n"
+    "schrik aan met het enge gesnik.\n"
+    "Met de rode bollen zou die angst\n"
     "opzuigen om zich ermee te voeden.");
 
 const u8 gUnownPokedexText[] = _(
@@ -1211,160 +1211,160 @@ const u8 gUnownPokedexText[] = _(
     "of de oude tekens.");
 
 const u8 gWobbuffetPokedexText[] = _(
-    "WOBBUFFET is meestal rustig.\n"
-    "Raakt iemand zijn zwarte staart\n"
-    "met een aanval, dan slaat hij fel\n"
-    "terug. Hij wacht in een grot op de nacht.");
+    "WOBBUFFET wacht meestal\n"
+    "rustig in een grot op de nacht.\n"
+    "Een aanval op de zwarte staart\n"
+    "lokt een felle tegenaanval uit.");
 
 const u8 gGirafarigPokedexText[] = _(
     "GIRAFARIG eet gras en jonge\n"
-    "scheuten. Terwijl hij eet, maakt\n"
-    "zijn staart kauw- en slikbewegingen\n"
-    "alsof die ook aan het eten is.");
+    "scheuten. Tijdens het eten maakt\n"
+    "de staart kauw- en slikbewegingen,\n"
+    "alsof er twee monden eten.");
 
 const u8 gPinecoPokedexText[] = _(
-    "PINECO hangt aan een tak en wacht\n"
-    "op prooi. Schudt iemand aan de\n"
-    "boom terwijl hij eet, dan valt\n"
-    "hij op de grond en ontploft.");
+    "PINECO hangt aan een tak en\n"
+    "wacht op prooi. Schudden aan\n"
+    "de boom tijdens het eten laat\n"
+    "PINECO vallen en ontploffen.");
 
 const u8 gForretressPokedexText[] = _(
     "FORRETRESS zit in een stalen\n"
     "pantser. Om prooi te vangen doet\n"
-    "hij het even open. Dat gaat zo\n"
-    "snel dat je de binnenkant nooit ziet.");
+    "die het even open. Dat gaat zo snel\n"
+    "dat je de binnenkant nooit ziet.");
 
 const u8 gDunsparcePokedexText[] = _(
-    "DUNSPARCE graaft achteruit met\n"
-    "de boor aan zijn staart. Diep\n"
-    "onder de grond maakt hij zijn\n"
-    "nest in een doolhof van gangen.");
+    "DUNSPARCE graaft achteruit\n"
+    "met de boor aan de staart. Diep\n"
+    "onder de grond maakt die het nest\n"
+    "in een doolhof van gangen.");
 
 const u8 gGligarPokedexText[] = _(
     "GLIGAR zweeft zonder geluid.\n"
-    "Met zijn achterpoten en grote\n"
-    "klauwen grijpt hij de kop van zijn\n"
-    "vijand. Dan steekt hij met gif.");
+    "Met de achterpoten en grote\n"
+    "klauwen grijpt die de kop van de\n"
+    "vijand. Dan steekt die met gif.");
 
 const u8 gSteelixPokedexText[] = _(
-    "STEELIX leeft dieper onder de\n"
-    "grond dan ONIX. Hij graaft in\n"
-    "de richting van het middelpunt\n"
+    "STEELIX leeft dieper onder\n"
+    "de grond dan ONIX. Die graaft\n"
+    "in de richting van het middelpunt\n"
     "van de aarde, ruim een kilometer diep.");
 
 const u8 gSnubbullPokedexText[] = _(
     "SNUBBULL trekt een eng gezicht\n"
-    "en laat zijn tanden zien. Kleine\n"
+    "en laat de tanden zien. Kleine\n"
     "POKéMON vluchten dan bang weg.\n"
-    "Daar lijkt hij zelf verdrietig om.");
+    "Daar lijkt die zelf verdrietig om.");
 
 const u8 gGranbullPokedexText[] = _(
     "GRANBULL heeft een sterke\n"
-    "onderkaak. Zijn grote tanden\n"
-    "zijn zo zwaar dat zijn kop scheef\n"
-    "hangt. Hij bijt alleen als hij schrikt.");
+    "onderkaak. De zware tanden\n"
+    "trekken de kop scheef. Deze\n"
+    "POKéMON bijt alleen uit schrik.");
 
 const u8 gQwilfishPokedexText[] = _(
-    "QWILFISH slikt water in. Met\n"
-    "de waterdruk schiet hij overal\n"
-    "tegelijk gifstekels uit zijn lijf.\n"
-    "Zwemmen gaat hem wat lastig af.");
+    "QWILFISH schiet met waterdruk\n"
+    "overal tegelijk gifstekels\n"
+    "uit het lijf. Zwemmen gaat deze\n"
+    "POKéMON niet makkelijk af.");
 
 const u8 gScizorPokedexText[] = _(
     "SCIZOR heeft een lijf zo hard\n"
-    "als staal. Gewone aanvallen\n"
-    "doen hem weinig. Met zijn vleugels\n"
-    "houdt hij zijn lijf op temperatuur.");
+    "als staal. Gewone aanvallen doen\n"
+    "SCIZOR weinig. Met de vleugels\n"
+    "houdt die het lijf op temperatuur.");
 
 const u8 gShucklePokedexText[] = _(
-    "SHUCKLE schuilt onder stenen.\n"
-    "In zijn schild eet hij bessen\n"
-    "die hij heeft bewaard. De bessen\n"
-    "worden met zijn lichaamsvocht sap.");
+    "SHUCKLE schuilt onder stenen\n"
+    "en eet bessen die in het schild\n"
+    "zijn bewaard. Met lichaamsvocht\n"
+    "worden die bessen sap.");
 
 const u8 gHeracrossPokedexText[] = _(
     "HERACROSS zoekt in bossen naar\n"
-    "zoet boomsap. Zijn hele lijf zit\n"
+    "zoet boomsap. Het hele lijf zit\n"
     "in een pantser zo hard als staal.\n"
-    "Met zijn hoorn slingert hij vijanden weg.");
+    "Met de hoorn slingert die vijanden weg.");
 
 const u8 gSneaselPokedexText[] = _(
     "SNEASEL klimt in bomen door\n"
-    "zijn klauwen in de schors te\n"
-    "slaan. Als de ouders weg zijn,\n"
-    "steelt hij eieren uit hun nesten.");
+    "de klauwen in de schors te slaan.\n"
+    "Als de ouders weg zijn, steelt\n"
+    "die eieren uit hun nesten.");
 
 const u8 gTeddiursaPokedexText[] = _(
-    "TEDDIURSA likt de zoete honing\n"
-    "van zijn poten. Hij maakt die\n"
-    "zelf van fruit en stuifmeel\n"
-    "dat BEEDRILL heeft verzameld.");
+    "TEDDIURSA likt zoete honing\n"
+    "van de poten. Deze POKéMON\n"
+    "maakt de honing zelf van fruit en\n"
+    "stuifmeel dat BEEDRILL verzamelde.");
 
 const u8 gUrsaringPokedexText[] = _(
     "In bossen met hoge bomen en\n"
-    "veel beekjes zou URSARING zijn\n"
-    "voedsel vinden. Hij trekt er\n"
+    "veel beekjes zou URSARING\n"
+    "het voedsel vinden. Die trekt er\n"
     "elke dag op uit om eten te zoeken.");
 
 const u8 gSlugmaPokedexText[] = _(
     "SLUGMA leeft bij vulkanen en\n"
     "slaapt dicht bij magma. Koelt\n"
-    "zijn lijf af, dan wordt zijn huid\n"
-    "hard en kan hij zich niet bewegen.");
+    "het lijf af, dan wordt de huid\n"
+    "hard en kan die zich niet bewegen.");
 
 const u8 gMagcargoPokedexText[] = _(
     "Het schild van MAGCARGO bestaat\n"
     "uit gestold magma. Na duizenden\n"
     "jaren in vulkaankraters is ook\n"
-    "zijn lijf in magma veranderd.");
+    "het lijf in magma veranderd.");
 
 const u8 gSwinubPokedexText[] = _(
     "SWINUB snuffelt over de grond\n"
-    "naar eten. Hij is dol op een soort\n"
+    "naar eten. Die is dol op een soort\n"
     "paddenstoel onder droog gras.\n"
-    "Soms ontdekt hij zo een warme bron.");
+    "Soms ontdekt die zo een warme bron.");
 
 const u8 gPiloswinePokedexText[] = _(
-    "Met zijn dikke, lange vacht kan\n"
+    "Met de dikke, lange vacht kan\n"
     "PILOSWINE tegen strenge kou.\n"
-    "Met zijn slagtanden graaft hij\n"
+    "Met de slagtanden graaft die\n"
     "voedsel op dat onder ijs ligt.");
 
 const u8 gCorsolaPokedexText[] = _(
     "CORSOLA leeft in warme zeeën\n"
     "in het zuiden. Raakt het water\n"
-    "vervuild, dan verkleuren zijn\n"
-    "mooie koraaltakken en brokkelen af.");
+    "vervuild, dan verkleuren de mooie\n"
+    "koraaltakken en brokkelen af.");
 
 const u8 gRemoraidPokedexText[] = _(
-    "Met zijn buikspieren spuit\n"
-    "REMORAID water uit zijn bek om\n"
-    "vliegende prooien te raken. Als\n"
-    "hij bijna evolueert, volgt hij de rivier.");
+    "Met de buikspieren spuit REMORAID\n"
+    "water uit de bek om vliegende\n"
+    "prooien te raken. Als die bijna\n"
+    "evolueert, volgt die de rivier.");
 
 const u8 gOctilleryPokedexText[] = _(
-    "OCTILLERY grijpt zijn vijand met\n"
-    "de zuignappen aan zijn tentakels\n"
-    "en deelt de genadeklap uit. Is\n"
-    "die te sterk, dan vlucht hij met inkt.");
+    "OCTILLERY grijpt vijanden met de\n"
+    "zuignappen aan de tentakels en deelt\n"
+    "de genadeklap uit. Bij een te sterke\n"
+    "vijand vlucht OCTILLERY met inkt.");
 
 const u8 gDelibirdPokedexText[] = _(
-    "DELIBIRD draagt eten in zijn\n"
-    "staart. Een beroemde reiziger\n"
-    "haalde ooit de top van de Everest\n"
-    "dankzij het eten van een DELIBIRD.");
+    "DELIBIRD draagt eten in de staart.\n"
+    "Een beroemde reiziger haalde ooit\n"
+    "de top van de Everest dankzij\n"
+    "het eten van een DELIBIRD.");
 
 const u8 gMantinePokedexText[] = _(
     "Op zonnige dagen springen\n"
     "scholen MANTINE sierlijk over\n"
     "de golven. Soms lift REMORAID\n"
-    "mee. Dat vindt hij prima.");
+    "mee. Dat vindt die prima.");
 
 const u8 gSkarmoryPokedexText[] = _(
-    "Zijn lijf en vleugels zijn van\n"
-    "staal. Vroeger maakten mensen\n"
-    "zwaarden en messen van veren\n"
-    "die SKARMORY had verloren.");
+    "Het lijf en de vleugels van\n"
+    "SKARMORY zijn van staal. Vroeger\n"
+    "maakten mensen zwaarden en\n"
+    "messen van de afgevallen veren.");
 
 const u8 gHoundourPokedexText[] = _(
     "HOUNDOUR roepen op allerlei\n"
@@ -1375,74 +1375,74 @@ const u8 gHoundourPokedexText[] = _(
 const u8 gHoundoomPokedexText[] = _(
     "In een roedel HOUNDOOM heeft\n"
     "de leider hoorns die ver naar\n"
-    "achteren wijzen. Ze vechten\n"
-    "onderling om te bepalen wie leidt.");
+    "achteren wijzen. De roedelleden\n"
+    "vechten om te bepalen wie leidt.");
 
 const u8 gKingdraPokedexText[] = _(
-    "KINGDRA slaapt rustig diep op\n"
-    "de zeebodem. Als hij bovenkomt,\n"
+    "KINGDRA slaapt rustig diep\n"
+    "op de zeebodem. Als die bovenkomt,\n"
     "ontstaat er een draaikolk die\n"
     "zelfs schepen kan opslokken.");
 
 const u8 gPhanpyPokedexText[] = _(
-    "PHANPY gebruikt zijn grote oren\n"
-    "als waaiers. Als hij het warm\n"
-    "heeft, wappert hij ermee. Zelfs\n"
-    "jonge PHANPY zijn al erg sterk.");
+    "PHANPY wappert\n"
+    "met de grote oren als\n"
+    "het warm is. Zelfs jonge\n"
+    "PHANPY zijn al erg sterk.");
 
 const u8 gDonphanPokedexText[] = _(
-    "DONPHAN trekt met gemak een\n"
-    "vrachtwagen. Zijn huid is zo\n"
-    "hard als steen. Een gewone\n"
+    "DONPHAN trekt met gemak\n"
+    "een vrachtwagen. De huid is\n"
+    "zo hard als steen. Een gewone\n"
     "aanval laat geen krasje achter.");
 
 const u8 gPorygon2PokedexText[] = _(
     "Wetenschappers hebben PORYGON2\n"
-    "gemaakt. Met zijn kunstmatige\n"
-    "intelligentie leert hij zelf\n"
+    "gemaakt. Met de kunstmatige\n"
+    "intelligentie leert die zelf\n"
     "nieuwe gebaren en gevoelens.");
 
 const u8 gStantlerPokedexText[] = _(
     "De mooie geweien van STANTLER\n"
     "waren ooit dure kunstwerken.\n"
-    "Daarom werd er zo veel op hem\n"
-    "gejaagd dat hij bijna uitstierf.");
+    "Daarom werd er zo veel op STANTLER\n"
+    "gejaagd dat die bijna uitstierf.");
 
 const u8 gSmearglePokedexText[] = _(
-    "SMEARGLE markeert zijn gebied\n"
-    "met vloeistof uit zijn staart.\n"
-    "Er zijn ongeveer 5000 verschillende\n"
-    "tekens van hem gevonden.");
+    "SMEARGLE markeert het leefgebied\n"
+    "met vloeistof uit de staart.\n"
+    "Onderzoekers vonden ongeveer\n"
+    "5000 verschillende tekens.");
 
 const u8 gTyroguePokedexText[] = _(
-    "TYROGUE raakt gestrest als hij\n"
-    "een dag niet traint. Zijn\n"
-    "TRAINER moet daarom op vaste\n"
-    "tijden met hem oefenen.");
+    "TYROGUE raakt gestrest na\n"
+    "een dag zonder training. Daarom\n"
+    "moet de TRAINER op vaste tijden\n"
+    "met deze POKéMON oefenen.");
 
 const u8 gHitmontopPokedexText[] = _(
-    "HITMONTOP schopt terwijl hij\n"
-    "draait. Zo valt hij tegelijk aan\n"
-    "en verdedigt hij zich. Draaiend\n"
-    "gaat hij sneller dan lopend.");
+    "HITMONTOP valt aan en verdedigt\n"
+    "zich tegelijk door draaiend\n"
+    "te schoppen. Deze POKéMON beweegt\n"
+    "sneller draaiend dan lopend.");
 
 const u8 gSmoochumPokedexText[] = _(
-    "SMOOCHUM rent veel rond en\n"
-    "valt vaak. Na elke val kijkt ze\n"
-    "in het water of haar gezicht\n"
-    "vies is geworden.");
+    "SMOOCHUM rent veel rond en valt\n"
+    "vaak. Na elke val gebruikt deze\n"
+    "POKéMON het water als spiegel\n"
+    "om te zien of het gezicht vies is.");
 
 const u8 gElekidPokedexText[] = _(
-    "Raakt ELEKID metaal aan, dan\n"
-    "kan hij zijn stroom kwijtraken.\n"
-    "Daarna draait hij rondjes met\n"
-    "zijn armen om weer op te laden.");
+    "Bij aanraking met metaal kan\n"
+    "ELEKID stroom verliezen. Deze\n"
+    "POKéMON draait dan rondjes\n"
+    "met de armen om weer op te laden.");
 
 const u8 gMagbyPokedexText[] = _(
-    "Als MAGBY gele vlammen spuwt,\n"
-    "is hij gezond. Als hij moe is,\n"
-    "komt er ook zwarte rook\n"
-    "tussen de vlammen uit.");
+    "Gele vlammen zijn een teken\n"
+    "dat MAGBY gezond is. Bij\n"
+    "vermoeidheid komt er zwarte\n"
+    "rook tussen de vlammen uit.");
 
 const u8 gMiltankPokedexText[] = _(
     "MILTANK geeft per dag meer dan\n"
@@ -1451,124 +1451,124 @@ const u8 gMiltankPokedexText[] = _(
     "kan drinken, maakt er yoghurt van.");
 
 const u8 gBlisseyPokedexText[] = _(
-    "Met haar zachte vacht voelt\n"
-    "BLISSEY verdriet. Ze snelt naar\n"
-    "wie verdrietig is, hoe ver ook.\n"
-    "Haar geluksei laat iedereen lachen.");
+    "BLISSEY voelt met de zachte\n"
+    "vacht of iemand verdrietig is en\n"
+    "snelt te hulp, hoe ver weg ook.\n"
+    "Het geluksei laat iedereen lachen.");
 
 const u8 gRaikouPokedexText[] = _(
-    "RAIKOU is zo snel als de\n"
-    "bliksem. Zijn gebrul stuurt\n"
-    "schokgolven door lucht en grond,\n"
-    "alsof de bliksem inslaat.");
+    "RAIKOU is zo snel als\n"
+    "de bliksem. Het gebrul stuurt\n"
+    "schokgolven door lucht en\n"
+    "grond, alsof de bliksem inslaat.");
 
 const u8 gEnteiPokedexText[] = _(
     "ENTEI heeft de vurige kracht\n"
-    "van magma. Hij zou bij een\n"
+    "van magma. Die zou bij een\n"
     "vulkaanuitbarsting zijn geboren.\n"
-    "Zijn vuur verteert alles wat het raakt.");
+    "Het vuur verteert alles wat het raakt.");
 
 const u8 gSuicunePokedexText[] = _(
-    "SUICUNE is zo kalm als een\n"
-    "heldere bron. Hij lijkt over\n"
-    "het land te zweven als hij rent.\n"
-    "Hij kan vuil water zuiveren.");
+    "SUICUNE is zo kalm als een heldere\n"
+    "bron en lijkt bij het rennen\n"
+    "over het land te zweven. Deze\n"
+    "POKéMON kan vuil water zuiveren.");
 
 const u8 gLarvitarPokedexText[] = _(
-    "LARVITAR wordt diep onder de\n"
-    "grond geboren. Hij moet zich\n"
-    "een weg naar boven eten voordat\n"
-    "hij zijn ouders kan zien.");
+    "LARVITAR wordt diep onder\n"
+    "de grond geboren en moet\n"
+    "zich een weg naar boven\n"
+    "eten om de ouders te zien.");
 
 const u8 gPupitarPokedexText[] = _(
-    "PUPITAR bouwt gas op in zijn\n"
-    "lijf en stoot het uit. Zo schiet\n"
-    "hij vooruit. Hij kan zelfs een\n"
+    "PUPITAR schiet vooruit door\n"
+    "opgebouwd gas uit te stoten.\n"
+    "Deze POKéMON kan zelfs een\n"
     "botsing met massief staal aan.");
 
 const u8 gTyranitarPokedexText[] = _(
     "TYRANITAR kan een hele berg\n"
     "platmaken om een nest te bouwen.\n"
-    "Hij zwerft door de bergen op\n"
-    "zoek naar nieuwe tegenstanders.");
+    "Die zwerft door de bergen op zoek\n"
+    "naar nieuwe tegenstanders.");
 
 const u8 gLugiaPokedexText[] = _(
-    "LUGIA kan met één lichte slag\n"
-    "van zijn vleugels huizen uit\n"
-    "elkaar blazen. Daarom houdt hij\n"
-    "zich schuil diep in zee.");
+    "LUGIA kan met één lichte\n"
+    "slag van de vleugels huizen\n"
+    "uit elkaar blazen. Daarom houdt\n"
+    "die zich schuil diep in zee.");
 
 const u8 gHoOhPokedexText[] = _(
-    "De veren van HO-OH lichten op\n"
-    "in zeven kleuren en zouden\n"
-    "vreugde brengen. Hij zou aan\n"
+    "De veren van HO-OH lichten\n"
+    "op in zeven kleuren en zouden\n"
+    "vreugde brengen. Die zou aan\n"
     "de voet van een regenboog wonen.");
 
 const u8 gCelebiPokedexText[] = _(
-    "CELEBI reisde door de tijd uit\n"
-    "de toekomst naar ons toe.\n"
-    "Zolang hij verschijnt, zou\n"
-    "ons een mooie toekomst wachten.");
+    "CELEBI reisde door de tijd\n"
+    "uit de toekomst naar ons toe.\n"
+    "Zolang die verschijnt, zou ons\n"
+    "een mooie toekomst wachten.");
 
 const u8 gTreeckoPokedexText[] = _(
     "TREECKO nestelt in een reusachtige\n"
-    "boom. Hij verjaagt alles wat\n"
-    "in de buurt van zijn gebied komt.\n"
-    "Hij zou de bomen beschermen.");
+    "boom en verjaagt alles wat\n"
+    "in de buurt komt. Daarmee zou deze\n"
+    "POKéMON de bomen beschermen.");
 
 const u8 gGrovylePokedexText[] = _(
-    "Uit het lijf van GROVYLE\n"
-    "groeien bladeren. In een dicht\n"
-    "begroeid bos gaat hij erin op.\n"
-    "Zijn vijanden zien hem daar amper.");
+    "Uit het lijf van GROVYLE groeien\n"
+    "bladeren. In een dicht begroeid\n"
+    "bos gaat die erin op. De vijanden\n"
+    "zien GROVYLE daar amper.");
 
 const u8 gSceptilePokedexText[] = _(
     "In de jungle is SCEPTILE\n"
-    "ongeëvenaard. Hij zorgt goed voor\n"
+    "ongeëvenaard. Die zorgt goed voor\n"
     "bomen en planten en ligt in de zon\n"
     "om op temperatuur te blijven.");
 
 const u8 gTorchicPokedexText[] = _(
-    "Bij een aanval spuwt TORCHIC\n"
-    "vuurballen die hij in zijn maag\n"
-    "vormt. Hij houdt niet van het\n"
-    "donker, want dan ziet hij niets.");
+    "TORCHIC vormt vuurballen in de maag\n"
+    "en spuugt ze uit bij een aanval. Deze\n"
+    "POKéMON houdt niet van het donker\n"
+    "omdat er dan niets te zien is.");
 
 const u8 gCombuskenPokedexText[] = _(
     "COMBUSKEN kan tien keer per\n"
-    "seconde schoppen. Hij vecht\n"
-    "zo graag dat hij blijft aanvallen\n"
-    "tot zijn tegenstander opgeeft.");
+    "seconde schoppen en vecht zo\n"
+    "graag dat deze POKéMON doorgaat\n"
+    "tot de tegenstander opgeeft.");
 
 const u8 gBlazikenPokedexText[] = _(
     "BLAZIKEN leert vechtkunsten\n"
-    "waarbij hij slaat en schopt.\n"
-    "Om de paar jaar verbranden zijn\n"
-    "oude veren. Er groeien nieuwe.");
+    "waarbij die slaat en schopt.\n"
+    "Om de paar jaar verbranden\n"
+    "de oude veren. Er groeien nieuwe.");
 
 const u8 gMudkipPokedexText[] = _(
-    "MUDKIP zet zijn vier poten\n"
+    "MUDKIP zet de vier poten\n"
     "stevig neer om grote rotsen\n"
-    "op te tillen. Hij slaapt\n"
+    "op te tillen. Die slaapt\n"
     "ingegraven in de grond bij water.");
 
 const u8 gMarshtompPokedexText[] = _(
-    "Op zijn sterke achterpoten kan\n"
-    "MARSHTOMP rechtop staan. Met\n"
-    "een droge huid wordt hij zwak.\n"
-    "In de modder houdt hij die vochtig.");
+    "MARSHTOMP kan met de sterke\n"
+    "achterpoten rechtop staan.\n"
+    "Een droge huid maakt deze POKéMON\n"
+    "zwak. Modder houdt de huid vochtig.");
 
 const u8 gSwampertPokedexText[] = _(
     "Bij storm en hoge golven stapelt\n"
-    "SWAMPERT rotsen om zijn nest bij\n"
-    "zee te beschermen. Hij zwemt\n"
+    "SWAMPERT rotsen om het nest bij\n"
+    "zee te beschermen. Die zwemt\n"
     "zo snel als een waterscooter.");
 
 const u8 gPoochyenaPokedexText[] = _(
-    "POOCHYENA laat dreigend zijn\n"
-    "tanden zien. Hij blijft een\n"
-    "vluchtende prooi achtervolgen.\n"
-    "Slaat die terug, dan rent hij weg.");
+    "POOCHYENA ontbloot dreigend\n"
+    "de tanden en volgt een vluchtende\n"
+    "prooi op de voet. Als de prooi\n"
+    "terugslaat, rent POOCHYENA weg.");
 
 const u8 gMightyenaPokedexText[] = _(
     "Wilde MIGHTYENA leven in een\n"
@@ -1577,124 +1577,124 @@ const u8 gMightyenaPokedexText[] = _(
     "werken verslaan ze hun vijanden.");
 
 const u8 gZigzagoonPokedexText[] = _(
-    "ZIGZAGOON zoekt van alles met\n"
-    "zijn neus tegen de grond. Hij\n"
-    "loopt steeds heen en weer. Zijn\n"
-    "sporen vormen een zigzaglijn.");
+    "ZIGZAGOON zoekt van alles\n"
+    "met de neus tegen de grond.\n"
+    "Die loopt steeds heen en weer.\n"
+    "De sporen vormen een zigzaglijn.");
 
 const u8 gLinoonePokedexText[] = _(
-    "LINOONE rent razendsnel in een\n"
-    "rechte lijn. Ziet hij een prooi\n"
-    "in een vijver, dan springt hij\n"
-    "erin en grijpt die met zijn klauwen.");
+    "LINOONE rent razendsnel in een rechte\n"
+    "lijn. Bij het zien van een prooi\n"
+    "in een vijver springt LINOONE erin\n"
+    "en grijpt de prooi met de klauwen.");
 
 const u8 gWurmplePokedexText[] = _(
     "WURMPLE klemt zich aan takken\n"
-    "vast en eet bladeren. Hij spuugt\n"
-    "draden die kleverig worden in\n"
-    "de lucht. Die remmen zijn vijanden af.");
+    "vast en eet bladeren. Die spuugt\n"
+    "draden die kleverig worden in de\n"
+    "lucht. Die remmen de vijanden af.");
 
 const u8 gSilcoonPokedexText[] = _(
-    "SILCOON bewaart energie uit\n"
-    "zijn tijd als WURMPLE voor de\n"
-    "evolutie. Met zijn twee ogen\n"
-    "houdt hij de omgeving in de gaten.");
+    "SILCOON bewaart energie\n"
+    "uit de tijd als WURMPLE voor\n"
+    "de evolutie. Met de twee ogen\n"
+    "houdt die de omgeving in de gaten.");
 
 const u8 gBeautiflyPokedexText[] = _(
-    "De bonte vleugels van BEAUTIFLY\n"
-    "vallen meteen op. Hij vliegt van\n"
-    "bloem naar bloem voor stuifmeel.\n"
-    "Als hij boos wordt, valt hij fel aan.");
+    "BEAUTIFLY valt op door de bonte\n"
+    "vleugels en vliegt van bloem\n"
+    "naar bloem voor stuifmeel. Bij\n"
+    "woede valt deze POKéMON fel aan.");
 
 const u8 gCascoonPokedexText[] = _(
     "CASCOON houdt zich stil onder\n"
     "grote bladeren of tussen takken.\n"
-    "Hij plakt dode bladeren op zijn\n"
-    "lijf zodat vijanden hem niet zien.");
+    "Die plakt dode bladeren op het lijf\n"
+    "zodat vijanden CASCOON niet zien.");
 
 const u8 gDustoxPokedexText[] = _(
     "DUSTOX vliegt 's nachts van\n"
     "velden en bergen naar het licht\n"
-    "van straatlantaarns. Van zijn\n"
+    "van straatlantaarns. Van de\n"
     "vleugels komt giftig poeder.");
 
 const u8 gLotadPokedexText[] = _(
     "LOTAD leeft in schone vijvers.\n"
-    "Op het brede blad op zijn kop\n"
-    "draagt hij soms kleine POKéMON\n"
+    "Op het brede blad op de kop\n"
+    "draagt die soms kleine POKéMON\n"
     "naar de overkant van de vijver.");
 
 const u8 gLombrePokedexText[] = _(
     "LOMBRE springt 's avonds graag\n"
     "uit de rivier om mensen te laten\n"
-    "schrikken. Hij eet mos dat op\n"
+    "schrikken. Die eet mos dat op\n"
     "stenen op de rivierbodem groeit.");
 
 const u8 gLudicoloPokedexText[] = _(
-    "Hoort LUDICOLO feestmuziek, dan\n"
-    "danst hij met zijn hele lijf op\n"
-    "de maat. Zelfs tegenover een\n"
-    "sterke vijand blijft hij dapper.");
+    "Hoort LUDICOLO feestmuziek,\n"
+    "dan danst die met het hele lijf\n"
+    "op de maat. Zelfs tegenover\n"
+    "een sterke vijand blijft die dapper.");
 
 const u8 gSeedotPokedexText[] = _(
-    "SEEDOT hangt aan takken en\n"
-    "neemt voeding op. Als hij\n"
-    "klaar is, is hij zo zwaar dat\n"
-    "hij met een plof op de grond valt.");
+    "SEEDOT hangt aan een tak en\n"
+    "neemt voeding op. Na het eten is\n"
+    "deze POKéMON zo zwaar dat SEEDOT\n"
+    "met een plof op de grond valt.");
 
 const u8 gNuzleafPokedexText[] = _(
-    "NUZLEAF leeft in het bos en kan\n"
-    "goed in bomen klimmen. Zijn\n"
-    "lange, spitse neus is zijn zwakke\n"
-    "plek. Pak die vast en hij wordt slap.");
+    "NUZLEAF leeft in het bos en\n"
+    "klimt goed. De lange, spitse neus\n"
+    "is de zwakke plek: als je die\n"
+    "vastpakt, wordt NUZLEAF slap.");
 
 const u8 gShiftryPokedexText[] = _(
-    "SHIFTRY zou met koude winterwind\n"
-    "meekomen. Mensen vrezen hem al\n"
-    "lang als boswachter. Hij woont\n"
-    "diep in het bos, waar niemand komt.");
+    "Mensen vrezen SHIFTRY\n"
+    "al lang als boswachter.\n"
+    "Deze POKéMON woont diep\n"
+    "in het bos, waar niemand komt.");
 
 const u8 gTaillowPokedexText[] = _(
-    "TAILLOW is klein, maar erg dapper.\n"
-    "Hij durft zelfs tegen een grotere\n"
-    "SKARMORY te vechten. Als hij\n"
-    "honger krijgt, zakt de moed hem.");
+    "TAILLOW durft zelfs\n"
+    "tegen een grotere\n"
+    "SKARMORY te vechten.\n"
+    "Bij honger zakt de moed.");
 
 const u8 gSwellowPokedexText[] = _(
     "SWELLOW duikt van grote hoogte\n"
-    "op zijn prooi af. Hij mist nooit.\n"
-    "Hij vliegt naar warme streken\n"
-    "om daar te leven.");
+    "op prooien af en mist nooit.\n"
+    "Deze POKéMON trekt naar warme\n"
+    "streken om daar te leven.");
 
 const u8 gWingullPokedexText[] = _(
-    "WINGULL bouwt zijn nest op een\n"
-    "steile rots aan zee. Lang met\n"
-    "zijn vleugels slaan valt hem zwaar.\n"
-    "Hij zweeft op stijgende lucht.");
+    "WINGULL nestelt op een steile\n"
+    "rots aan zee. Lang met de vleugels\n"
+    "slaan is zwaar, dus zweeft deze\n"
+    "POKéMON op stijgende lucht.");
 
 const u8 gPelipperPokedexText[] = _(
-    "PELIPPER vliegt vlak boven de\n"
-    "golven. Met zijn grote snavel\n"
-    "schept hij prooien met water op.\n"
-    "Hij beschermt zijn eieren in zijn bek.");
+    "PELIPPER vliegt vlak boven de golven\n"
+    "en schept met de grote snavel\n"
+    "prooien met water op. De eieren\n"
+    "worden in de bek beschermd.");
 
 const u8 gRaltsPokedexText[] = _(
-    "Met de hoorns op zijn kop voelt\n"
+    "Met de hoorns op de kop voelt\n"
     "RALTS wat mensen en POKéMON\n"
-    "voelen. Merkt hij dat iemand\n"
-    "vijandig is, dan verstopt hij zich.");
+    "voelen. Bij vijandigheid\n"
+    "verstopt RALTS zich.");
 
 const u8 gKirliaPokedexText[] = _(
-    "KIRLIA kan met zijn krachten\n"
+    "KIRLIA kan met de krachten\n"
     "een opening maken tussen werelden\n"
-    "en de toekomst zien. Hij zou\n"
+    "en de toekomst zien. Die zou\n"
     "dansen op zonnige ochtenden.");
 
 const u8 gGardevoirPokedexText[] = _(
-    "Met geestkracht houdt\n"
-    "GARDEVOIR zichzelf in de lucht.\n"
-    "Hij lijkt geen zwaartekracht te voelen.\n"
-    "Hij zou sterven voor zijn TRAINER.");
+    "GARDEVOIR houdt zichzelf\n"
+    "met geestkracht in de lucht alsof\n"
+    "zwaartekracht niet bestaat. Deze\n"
+    "POKéMON zou sterven voor de TRAINER.");
 
 const u8 gSurskitPokedexText[] = _(
     "Na een avondbui glijden SURSKIT\n"
@@ -1703,10 +1703,10 @@ const u8 gSurskitPokedexText[] = _(
     "honing die zoet ruikt.");
 
 const u8 gMasquerainPokedexText[] = _(
-    "De oogvlekken op zijn voelsprieten\n"
+    "De oogvlekken op de voelsprieten\n"
     "schrikken vijanden af. Met natte\n"
-    "vleugels kan hij niet vliegen.\n"
-    "Bij regen schuilt hij onder een afdak.");
+    "vleugels kan MASQUERAIN niet vliegen.\n"
+    "Bij regen schuilt die onder een afdak.");
 
 const u8 gShroomishPokedexText[] = _(
     "SHROOMISH eet graag vochtige\n"
@@ -1715,22 +1715,22 @@ const u8 gShroomishPokedexText[] = _(
     "tegelijk van die grond smullen.");
 
 const u8 gBreloomPokedexText[] = _(
-    "Uit gaatjes in zijn hoed strooit\n"
-    "BRELOOM sporen. Hij houdt van\n"
-    "warm, vochtig weer en eet van\n"
-    "bomen en planten in veld en bos.");
+    "Uit gaatjes in de hoed strooit\n"
+    "BRELOOM sporen. Die houdt\n"
+    "van warm, vochtig weer en eet\n"
+    "van bomen en planten in veld en bos.");
 
 const u8 gSlakothPokedexText[] = _(
-    "SLAKOTH slaapt bijna dag en nacht.\n"
-    "Hij houdt zijn hele leven hetzelfde\n"
-    "nest. Toch zwemt hij soms grote\n"
-    "afstanden door rivieren.");
+    "SLAKOTH slaapt bijna dag en\n"
+    "nacht en houdt het hele leven\n"
+    "hetzelfde nest. Toch zwemt deze\n"
+    "POKéMON soms ver door rivieren.");
 
 const u8 gVigorothPokedexText[] = _(
-    "VIGOROTH zit vol energie en kan\n"
-    "niet stilzitten. Hij rent de hele\n"
-    "dag door velden en bergen om\n"
-    "rustig te worden. Anders slaapt hij niet.");
+    "VIGOROTH zit vol energie en\n"
+    "rent de hele dag door velden\n"
+    "en bergen om rustig te worden.\n"
+    "Anders lukt slapen niet.");
 
 const u8 gSlakingPokedexText[] = _(
     "Als er fruit aan de bomen groeit,\n"
@@ -1741,92 +1741,92 @@ const u8 gSlakingPokedexText[] = _(
 const u8 gNincadaPokedexText[] = _(
     "NINCADA nestelt tussen de wortels\n"
     "van een grote boom. Diep in de\n"
-    "donkere grond tast hij rond met\n"
+    "donkere grond tast die rond met\n"
     "voelsprieten die op snorharen lijken.");
 
 const u8 gNinjaskPokedexText[] = _(
     "NINJASK schiet zo snel heen en\n"
-    "weer dat je hem haast niet ziet.\n"
-    "Hoor je zijn kenmerkende roep te\n"
-    "lang, dan krijg je hoofdpijn.");
+    "weer dat je NINJASK haast niet\n"
+    "ziet. Hoor je de kenmerkende roep\n"
+    "te lang, dan krijg je hoofdpijn.");
 
 const u8 gShedinjaPokedexText[] = _(
-    "SHEDINJA zweeft met zijn vleugels\n"
-    "helemaal stil. Zijn lijf is hol\n"
-    "en vanbinnen is het\n"
-    "aardedonker.");
+    "SHEDINJA zweeft met de\n"
+    "vleugels helemaal stil.\n"
+    "Het lijf is hol en vanbinnen\n"
+    "is het aardedonker.");
 
 const u8 gWhismurPokedexText[] = _(
-    "WHISMUR roept zo hard als een\n"
-    "straalvliegtuig. Hij ademt in\n"
-    "via zijn oren. Zo kan hij blijven\n"
-    "roepen zonder naar adem te happen.");
+    "WHISMUR roept zo hard als\n"
+    "een straalvliegtuig. Door via\n"
+    "de oren in te ademen kan het\n"
+    "roepen ononderbroken doorgaan.");
 
 const u8 gLoudredPokedexText[] = _(
     "LOUDRED richt de ronde speakers\n"
-    "op zijn kop op vijanden. Hij\n"
-    "bestookt ze met hard, hoog geluid.\n"
-    "Door te stampen bouwt hij kracht op.");
+    "op de kop op vijanden en bestookt\n"
+    "ze met hard, hoog geluid. Door\n"
+    "te stampen bouwt LOUDRED kracht op.");
 
 const u8 gExploudPokedexText[] = _(
     "EXPLOUD maakt geluid met organen\n"
-    "over zijn hele lijf. Hij praat\n"
+    "over het hele lijf. Die praat\n"
     "met soortgenoten door hoger,\n"
     "lager, harder of zachter te roepen.");
 
 const u8 gMakuhitaPokedexText[] = _(
     "MAKUHITA wil vooral sterker\n"
     "worden. Hoor je in een grot\n"
-    "een dreunend gerommel, dan\n"
-    "is hij waarschijnlijk hard aan het trainen.");
+    "een dreunend gerommel, dan is die\n"
+    "waarschijnlijk hard aan het trainen.");
 
 const u8 gHariyamaPokedexText[] = _(
     "HARIYAMA daagt anderen graag\n"
-    "uit om te zien wie sterker is.\n"
-    "Soms gaat hij op het spoor staan\n"
-    "en stopt hij een trein met zijn armen.");
+    "uit om te zien wie sterker is. Soms\n"
+    "gaat die op het spoor staan en\n"
+    "stopt die een trein met de armen.");
 
 const u8 gAzurillPokedexText[] = _(
-    "Zijn staart zit vol voeding en\n"
+    "De staart zit vol voeding en\n"
     "stuitert als een rubberen bal.\n"
     "Op zonnige dagen spetteren\n"
     "AZURILL samen aan de waterkant.");
 
 const u8 gNosepassPokedexText[] = _(
-    "NOSEPASS trekt prooien aan met\n"
-    "zijn sterke magneetkracht.\n"
-    "In koude maanden is die kracht\n"
-    "nog sterker.");
+    "NOSEPASS trekt prooien aan\n"
+    "met de sterke magneetkracht.\n"
+    "In koude maanden is\n"
+    "die kracht nog sterker.");
 
 const u8 gSkittyPokedexText[] = _(
-    "Met haar schattige gedrag is\n"
-    "SKITTY erg populair. In een\n"
-    "gevecht zet ze haar staart op\n"
-    "en gromt ze fel naar haar vijand.");
+    "SKITTY is populair door het schattige\n"
+    "gedrag. Tijdens een gevecht zet\n"
+    "deze POKéMON de staart op en\n"
+    "gromt fel naar de tegenstander.");
 
 const u8 gDelcattyPokedexText[] = _(
-    "DELCATTY zoekt telkens een\n"
-    "fijne plek om te slapen en\n"
-    "heeft geen vast nest. Zodra\n"
-    "het schemert, wordt ze actief.");
+    "DELCATTY zoekt telkens een fijne\n"
+    "plek om te slapen en heeft geen\n"
+    "vast nest. Zodra het schemert,\n"
+    "wordt deze POKéMON actief.");
 
 const u8 gSableyePokedexText[] = _(
-    "Met zijn scherpe klauwen graaft\n"
-    "SABLEYE gangen in grotten om\n"
-    "edelstenen te eten. Hij schuilt\n"
+    "Met de scherpe klauwen graaft\n"
+    "SABLEYE gangen in grotten\n"
+    "om edelstenen te eten. Die schuilt\n"
     "in het donker en laat zich zelden zien.");
 
 const u8 gMawilePokedexText[] = _(
     "De grote kaken van MAWILE waren\n"
-    "ooit stalen hoorns. Met schattige\n"
-    "gebaren stelt ze vijanden gerust.\n"
-    "Dan hapt ze met haar grote kaken.");
+    "ooit stalen hoorns. Schattige\n"
+    "gebaren stellen vijanden\n"
+    "gerust, waarna MAWILE toehapt.");
 
 const u8 gAronPokedexText[] = _(
     "ARON draagt een stalen pantser.\n"
-    "Bij evolutie krijgt hij een\n"
-    "nieuw pantser. Van het oude\n"
-    "metaal maken mensen ijzeren spullen.");
+    "Bij evolutie krijgt die een nieuw\n"
+    "pantser. Van het oude metaal\n"
+    "maken mensen ijzeren spullen.");
 
 const u8 gLaironPokedexText[] = _(
     "Komen twee LAIRON elkaar tegen,\n"
@@ -1835,40 +1835,40 @@ const u8 gLaironPokedexText[] = _(
     "Die klap hoor je kilometers ver.");
 
 const u8 gAggronPokedexText[] = _(
-    "De ijzeren hoorns van AGGRON\n"
-    "groeien langzaam. Aan hun lengte\n"
-    "zie je hoe oud hij is. Krassen\n"
-    "in zijn pantser draagt hij met trots.");
+    "De ijzeren hoorns van AGGRON groeien\n"
+    "langzaam. Hun lengte verraadt\n"
+    "de leeftijd. Krassen op het pantser\n"
+    "worden met trots gedragen.");
 
 const u8 gMedititePokedexText[] = _(
     "MEDITITE mediteert elke dag\n"
     "urenlang. Door hard te oefenen\n"
-    "met yoga werd zijn geestkracht\n"
-    "zo sterk dat hij kan vliegen.");
+    "met yoga werd de geestkracht\n"
+    "zo sterk dat die kan vliegen.");
 
 const u8 gMedichamPokedexText[] = _(
-    "Door zware yoga-oefeningen\n"
-    "leerde MEDICHAM voorspellen\n"
-    "wat zijn vijand gaat doen.\n"
-    "In gevechten beweegt hij als een danser.");
+    "Door zware yoga-oefeningen leerde\n"
+    "MEDICHAM voorspellen wat de vijand\n"
+    "gaat doen. In gevechten beweegt\n"
+    "deze POKéMON als in een dans.");
 
 const u8 gElectrikePokedexText[] = _(
     "ELECTRIKE wekt stroom op door\n"
-    "wrijving met de lucht. Als de\n"
-    "lucht erg droog is, vliegen\n"
-    "de vonken van zijn hele lijf.");
+    "wrijving met de lucht. Als\n"
+    "de lucht erg droog is, vliegen\n"
+    "de vonken van het hele lijf.");
 
 const u8 gManectricPokedexText[] = _(
-    "Bij MANECTRIC slaat vaak de\n"
-    "bliksem in. Daarom dacht men\n"
-    "dat hij uit bliksem was geboren.\n"
-    "In de strijd maakt hij onweerswolken.");
+    "Bij MANECTRIC slaat vaak de bliksem\n"
+    "in. Daarom dacht men dat die\n"
+    "uit bliksem was geboren. In de\n"
+    "strijd maakt die onweerswolken.");
 
 const u8 gPluslePokedexText[] = _(
     "PLUSLE moedigt andere POKéMON\n"
-    "graag aan. Hij maakt kortsluiting\n"
-    "met de stroom uit zijn poten.\n"
-    "Zo krijgt hij pompons om te juichen.");
+    "graag aan. Die maakt kortsluiting\n"
+    "met de stroom uit de poten. Zo\n"
+    "krijgt die pompons om te juichen.");
 
 const u8 gMinunPokedexText[] = _(
     "Volgens onderzoekers helpt stroom\n"
@@ -1884,27 +1884,27 @@ const u8 gVolbeatPokedexText[] = _(
 
 const u8 gIllumisePokedexText[] = _(
     "ILLUMISE wordt actief zodra\n"
-    "het donker wordt. Ze leidt\n"
-    "VOLBEAT die figuren tekenen.\n"
-    "Er zijn meer dan 200 patronen bekend.");
+    "het donker wordt en leidt VOLBEAT\n"
+    "bij het tekenen van figuren. Er\n"
+    "zijn meer dan 200 patronen bekend.");
 
 const u8 gRoseliaPokedexText[] = _(
-    "Drinkt ROSELIA bronwater vol\n"
-    "voedingsstoffen, dan krijgt ze\n"
-    "mooie bloemen. Hun geur zorgt\n"
-    "dat vijanden minder goed opletten.");
+    "ROSELIA krijgt mooie bloemen\n"
+    "van bronwater vol voedingsstoffen.\n"
+    "De bloemengeur zorgt dat\n"
+    "vijanden minder goed opletten.");
 
 const u8 gGulpinPokedexText[] = _(
-    "Het maagsap van GULPIN kan\n"
-    "zelfs oud ijzer verteren. In\n"
-    "één hap slikt hij iets door\n"
-    "dat net zo groot is als hijzelf.");
+    "Het maagsap van GULPIN verteert\n"
+    "zelfs oud ijzer. Deze POKéMON\n"
+    "slikt in één hap iets ter\n"
+    "grootte van het eigen lijf door.");
 
 const u8 gSwalotPokedexText[] = _(
-    "Het sterke maagzuur van SWALOT\n"
-    "verteert bijna alles. Zijn\n"
-    "eigen maag is het enige wat\n"
-    "hij niet kan verteren.");
+    "Het sterke maagzuur van\n"
+    "SWALOT verteert bijna alles.\n"
+    "De eigen maag is het enige\n"
+    "wat die niet kan verteren.");
 
 const u8 gCarvanhaPokedexText[] = _(
     "CARVANHA vallen in groepen\n"
@@ -1914,87 +1914,87 @@ const u8 gCarvanhaPokedexText[] = _(
 
 const u8 gSharpedoPokedexText[] = _(
     "SHARPEDO is een sluwe, gemene\n"
-    "boef van de zee. Dankzij zijn\n"
-    "huid glijdt hij makkelijk door\n"
+    "boef van de zee. Dankzij de huid\n"
+    "glijdt die makkelijk door\n"
     "water, met ruim 120 km per uur.");
 
 const u8 gWailmerPokedexText[] = _(
     "WAILMER leeft meestal in zee.\n"
-    "Hij kan even op het land blijven.\n"
-    "Als zijn lijf uitdroogt,\n"
-    "verliest hij zijn kracht.");
+    "Die kan even op het land\n"
+    "blijven. Als het lijf uitdroogt,\n"
+    "verliest die de kracht.");
 
 const u8 gWailordPokedexText[] = _(
-    "WAILORD steekt zijn neusgaten\n"
+    "WAILORD steekt de neusgaten\n"
     "boven water om adem te halen.\n"
-    "Haalt hij diep adem, dan kan\n"
-    "hij bijna 3000 meter diep duiken.");
+    "Haalt die diep adem, dan kan die\n"
+    "bijna 3000 meter diep duiken.");
 
 const u8 gNumelPokedexText[] = _(
-    "In zijn bult bewaart NUMEL\n"
-    "kokend magma. Hij is taai en\n"
-    "kan wel 100 kilo dragen. Hij\n"
-    "helpt mensen al lang met hun werk.");
+    "In de bult bewaart NUMEL\n"
+    "kokend magma. Die is taai en kan\n"
+    "wel 100 kilo dragen. Die helpt\n"
+    "mensen al lang met hun werk.");
 
 const u8 gCameruptPokedexText[] = _(
     "CAMERUPT leeft in vulkaankraters.\n"
-    "Om de tien jaar barsten de\n"
-    "vulkanen op zijn rug uit.\n"
+    "Om de tien jaar barsten\n"
+    "de vulkanen op de rug uit.\n"
     "Onderzoekers zoeken uit waarom.");
 
 const u8 gTorkoalPokedexText[] = _(
     "TORKOAL verbrandt steenkool\n"
     "voor energie om te vechten.\n"
-    "Blaast hij rook uit zijn neus,\n"
-    "dan klinkt hij als een stoomtrein.");
+    "Blaast die rook uit de neus,\n"
+    "dan klinkt die als een stoomtrein.");
 
 const u8 gSpoinkPokedexText[] = _(
     "SPOINK gebruikt geestkracht\n"
-    "wanneer hij wil. Zelfs in zijn\n"
-    "slaap blijft hij stuiteren.\n"
-    "Hij lust paddenstoelen uit de grond.");
+    "wanneer die wil. Zelfs in de slaap\n"
+    "blijft die stuiteren. Die lust\n"
+    "paddenstoelen uit de grond.");
 
 const u8 gGrumpigPokedexText[] = _(
     "GRUMPIG bewaart kracht in de\n"
-    "zwarte parels op zijn voorhoofd.\n"
-    "Bij geestkracht danst hij vreemd.\n"
+    "zwarte parels op het voorhoofd.\n"
+    "Bij geestkracht danst die vreemd.\n"
     "Die dans werd elders een rage.");
 
 const u8 gSpindaPokedexText[] = _(
     "Elke SPINDA heeft andere vlekken.\n"
-    "Hij wankelt als hij loopt. Dat\n"
-    "brengt zijn vijand in de war,\n"
-    "waardoor die moeilijk kan mikken.");
+    "Het wankelende loopje brengt\n"
+    "vijanden in de war, waardoor\n"
+    "ze moeilijk kunnen mikken.");
 
 const u8 gTrapinchPokedexText[] = _(
-    "Met zijn grote kaken kraakt\n"
-    "TRAPINCH rotsblokken. Valt hij\n"
-    "op zijn rug, dan komt hij door\n"
-    "zijn grote kop moeilijk overeind.");
+    "Met de grote kaken kraakt\n"
+    "TRAPINCH rotsblokken. Valt die\n"
+    "op de rug, dan komt die door\n"
+    "de grote kop moeilijk overeind.");
 
 const u8 gVibravaPokedexText[] = _(
-    "VIBRAVA wrijft zijn vleugels\n"
+    "VIBRAVA wrijft de vleugels\n"
     "tegen elkaar om hoge tonen\n"
-    "te maken. Zijn vleugels groeien\n"
-    "nog, dus hij vliegt nooit ver.");
+    "te maken. De vleugels groeien\n"
+    "nog, dus die vliegt nooit ver.");
 
 const u8 gFlygonPokedexText[] = _(
-    "FLYGON klinkt alsof hij zingt\n"
-    "als hij met zijn vleugels slaat.\n"
-    "Daarmee doet hij zand opwaaien\n"
-    "om zich voor vijanden te verbergen.");
+    "De vleugelslagen van FLYGON\n"
+    "klinken als gezang en doen zand\n"
+    "opwaaien. In dat zand houdt\n"
+    "FLYGON zich schuil voor vijanden.");
 
 const u8 gCacneaPokedexText[] = _(
-    "CACNEA leeft waar het bijna\n"
-    "nooit regent. Hij vecht met\n"
-    "zijn dikke armen vol stekels.\n"
-    "Eens per jaar bloeit een gele bloem.");
+    "CACNEA leeft waar het bijna nooit\n"
+    "regent. Die vecht met de dikke\n"
+    "armen vol stekels. Eens per\n"
+    "jaar bloeit een gele bloem.");
 
 const u8 gCacturnePokedexText[] = _(
     "Na duizenden jaren in de\n"
-    "woestijn lijkt het bloed van\n"
-    "CACTURNE op zand. Hij jaagt\n"
-    "alleen als het donker is.");
+    "woestijn lijkt het bloed\n"
+    "van CACTURNE op zand. Die\n"
+    "jaagt alleen als het donker is.");
 
 const u8 gSwabluPokedexText[] = _(
     "SWABLU heeft vleugels als\n"
@@ -2004,27 +2004,27 @@ const u8 gSwabluPokedexText[] = _(
 
 const u8 gAltariaPokedexText[] = _(
     "ALTARIA neuriet met een mooie,\n"
-    "hoge stem. Hij vliegt tussen\n"
-    "witte wolken in de blauwe lucht.\n"
-    "Hij spuwt gloeiend hete vuurballen.");
+    "hoge stem. Die vliegt tussen witte\n"
+    "wolken in de blauwe lucht. Die\n"
+    "spuwt gloeiend hete vuurballen.");
 
 const u8 gZangoosePokedexText[] = _(
     "ZANGOOSE staat in gevechten\n"
-    "op zijn achterpoten. Hij haalt\n"
-    "uit met zijn scherpe klauwen.\n"
-    "Bij SEVIPER rijst zijn vacht.");
+    "op de achterpoten. Die haalt\n"
+    "uit met de scherpe klauwen.\n"
+    "Bij SEVIPER rijst de vacht.");
 
 const u8 gSeviperPokedexText[] = _(
     "SEVIPER en ZANGOOSE zijn\n"
-    "eeuwige rivalen. SEVIPER houdt\n"
-    "zijn snelle rivaal op afstand\n"
-    "met zijn giftige zwaardstaart.");
+    "eeuwige rivalen. Met de giftige\n"
+    "zwaardstaart houdt SEVIPER\n"
+    "de snelle rivaal op afstand.");
 
 const u8 gLunatonePokedexText[] = _(
-    "Bij volle maan is LUNATONE\n"
-    "erg actief. Hij werd 40 jaar\n"
-    "geleden voor het eerst ontdekt\n"
-    "op de plek van een meteorietinslag.");
+    "Bij volle maan is LUNATONE erg\n"
+    "actief. Die werd 40 jaar geleden\n"
+    "voor het eerst ontdekt op de\n"
+    "plek van een meteorietinslag.");
 
 const u8 gSolrockPokedexText[] = _(
     "SOLROCK haalt kracht uit zonlicht.\n"
@@ -2036,102 +2036,102 @@ const u8 gBarboachPokedexText[] = _(
     "Een laag slijm bedekt het lijf\n"
     "van BARBOACH. Die laag houdt\n"
     "ziektekiemen uit modderig\n"
-    "water buiten zijn lichaam.");
+    "water buiten het lichaam.");
 
 const u8 gWhiscashPokedexText[] = _(
     "WHISCASH voelt bevingen aankomen.\n"
-    "Overdag slaapt hij in de modder\n"
+    "Overdag slaapt die in de modder\n"
     "op de bodem van de vijver.\n"
-    "Hij eet de hele nacht door.");
+    "Die eet de hele nacht door.");
 
 const u8 gCorphishPokedexText[] = _(
-    "Als CORPHISH een prooi met\n"
-    "zijn grote scharen grijpt,\n"
-    "laat hij die nooit meer los.\n"
-    "Hij houdt het bijna overal uit.");
+    "De grote scharen van CORPHISH\n"
+    "laten een gegrepen prooi\n"
+    "nooit los. Deze POKéMON\n"
+    "houdt het bijna overal uit.");
 
 const u8 gCrawdauntPokedexText[] = _(
     "CRAWDAUNT is woest en vecht\n"
     "graag. Na honderden gewonnen\n"
-    "gevechten zitten zijn grote\n"
+    "gevechten zitten de grote\n"
     "scharen vol littekens.");
 
 const u8 gBaltoyPokedexText[] = _(
-    "BALTOY draait op zijn ene\n"
-    "voet om vooruit te komen.\n"
-    "Hij staat op muurschilderingen\n"
+    "BALTOY draait op de ene voet\n"
+    "om vooruit te komen. Die\n"
+    "staat op muurschilderingen\n"
     "in een ooit drukke, oude stad.");
 
 const u8 gClaydolPokedexText[] = _(
-    "CLAYDOL zweeft zelfs als hij\n"
-    "slaapt. Zijn armen zitten los\n"
-    "van zijn lijf. Hij houdt ze\n"
-    "met geestkracht in de lucht.");
+    "CLAYDOL zweeft zelfs tijdens\n"
+    "de slaap. De armen zitten los\n"
+    "van het lijf en worden met\n"
+    "geestkracht in de lucht gehouden.");
 
 const u8 gLileepPokedexText[] = _(
     "LILEEP wiegt als zeewier en\n"
     "slikt prooien die dichtbij komen\n"
-    "in één keer door. Hij stierf\n"
+    "in één keer door. Die stierf\n"
     "100 miljoen jaar geleden uit.");
 
 const u8 gCradilyPokedexText[] = _(
-    "CRADILY sleept zijn zware lijf\n"
-    "over de zeebodem. Hij nestelt\n"
-    "in ondiepe, warme zeeën. Bij\n"
-    "eb zie je hem soms op het strand.");
+    "CRADILY sleept het zware lijf\n"
+    "over de zeebodem. Die nestelt\n"
+    "in ondiepe, warme zeeën. Bij eb zie\n"
+    "je CRADILY soms op het strand.");
 
 const u8 gAnorithPokedexText[] = _(
-    "Uit een fossiel werd ANORITH\n"
-    "tot leven gewekt. Hij zwemt\n"
-    "met acht vleugels aan zijn zij.\n"
-    "Dat waren vroeger zijn poten.");
+    "ANORITH werd uit een fossiel\n"
+    "tot leven gewekt. De acht\n"
+    "zijvleugels waarmee deze POKéMON\n"
+    "zwemt, waren vroeger poten.");
 
 const u8 gArmaldoPokedexText[] = _(
     "ARMALDO leeft meestal op land.\n"
-    "Om te jagen duikt hij de zee\n"
-    "in. Met zijn twee grote vleugels\n"
-    "zwemt hij onder water rond.");
+    "Om te jagen duikt die de zee\n"
+    "in. Met de twee grote vleugels\n"
+    "zwemt die onder water rond.");
 
 const u8 gFeebasPokedexText[] = _(
     "FEEBAS leeft in vijvers vol\n"
-    "waterplanten. Hij ziet er zo\n"
-    "sjofel uit dat maar weinig\n"
-    "TRAINERS hem lijken op te voeden.");
+    "waterplanten. Die ziet er zo sjofel\n"
+    "uit dat maar weinig TRAINERS\n"
+    "FEEBAS lijken op te voeden.");
 
 const u8 gMiloticPokedexText[] = _(
-    "MILOTIC zou op de bodem van\n"
-    "grote meren leven. Velen vinden\n"
-    "hem de mooiste POKéMON. Je ziet\n"
-    "hem op schilderijen en beelden.");
+    "Veel mensen vinden MILOTIC\n"
+    "de mooiste POKéMON. Daarom\n"
+    "duikt MILOTIC vaak op in\n"
+    "schilderijen en beelden.");
 
 const u8 gCastformPokedexText[] = _(
     "CASTFORM verandert van vorm\n"
     "met het weer. Warmte en de\n"
     "hoeveelheid vocht in de lucht\n"
-    "lijken zijn cellen te veranderen.");
+    "lijken de cellen te veranderen.");
 
 const u8 gKecleonPokedexText[] = _(
-    "KECLEON kan de kleuren van\n"
-    "zijn omgeving aannemen.\n"
-    "Als hij schrikt, krijgt hij\n"
-    "zijn eigen kleuren terug.");
+    "KECLEON neemt de kleuren\n"
+    "van de omgeving aan.\n"
+    "Bij schrik komen\n"
+    "de eigen kleuren terug.");
 
 const u8 gShuppetPokedexText[] = _(
-    "SHUPPET zoekt diep in de nacht\n"
-    "naar wrok en jaloezie. Zodra\n"
-    "de zon opkomt, trekt hij zich\n"
-    "terug in zijn nest.");
+    "SHUPPET zoekt diep in de\n"
+    "nacht naar wrok en jaloezie.\n"
+    "Zodra de zon opkomt, trekt\n"
+    "die zich terug in het nest.");
 
 const u8 gBanettePokedexText[] = _(
-    "Een afgedankte knuffel werd\n"
-    "een BANETTE. Hij zou op\n"
-    "vuilnisbelten wonen en zoeken\n"
-    "naar het kind dat hem weggooide.");
+    "Een afgedankte knuffel werd een\n"
+    "BANETTE. Die zou op vuilnisbelten\n"
+    "wonen en zoeken naar het kind\n"
+    "dat BANETTE weggooide.");
 
 const u8 gDuskullPokedexText[] = _(
-    "Met zijn ene rode oog laat\n"
-    "DUSKULL zelfs stoere volwassenen\n"
-    "verstijven van angst. Hij\n"
+    "Met het ene rode oog laat DUSKULL\n"
+    "zelfs stoere volwassenen\n"
+    "verstijven van angst. Die\n"
     "zwerft rond in het donker.");
 
 const u8 gDusclopsPokedexText[] = _(
@@ -2141,10 +2141,10 @@ const u8 gDusclopsPokedexText[] = _(
     "Niemand heeft dat kunnen bewijzen.");
 
 const u8 gTropiusPokedexText[] = _(
-    "TROPIUS vliegt door met zijn\n"
-    "brede bladeren te slaan. De\n"
-    "vruchten aan zijn nek zijn zoet.\n"
-    "In de lente strooit hij stuifmeel rond.");
+    "TROPIUS vliegt door met de brede\n"
+    "bladeren te slaan. De vruchten\n"
+    "aan de nek zijn zoet. In de lente\n"
+    "strooit die stuifmeel rond.");
 
 const u8 gChimechoPokedexText[] = _(
     "In het warme seizoen vliegen\n"
@@ -2155,14 +2155,14 @@ const u8 gChimechoPokedexText[] = _(
 const u8 gAbsolPokedexText[] = _(
     "ABSOL merkt kleine veranderingen\n"
     "in lucht en land op. Zo voelt\n"
-    "hij natuurrampen aankomen.\n"
-    "Hij kan wel 100 jaar oud worden.");
+    "die natuurrampen aankomen.\n"
+    "Die kan wel 100 jaar oud worden.");
 
 const u8 gWynautPokedexText[] = _(
-    "WYNAUT is dol op zoet fruit.\n"
-    "Met zijn armen, die op oren\n"
-    "lijken, plukt hij vruchten.\n"
-    "De geur lokt ze naar boomgaarden.");
+    "WYNAUT is dol op zoet fruit\n"
+    "en plukt het met armen die\n"
+    "op oren lijken. De zoete geur\n"
+    "lokt WYNAUT naar boomgaarden.");
 
 const u8 gSnoruntPokedexText[] = _(
     "SNORUNT trekken rond in groepjes\n"
@@ -2172,51 +2172,51 @@ const u8 gSnoruntPokedexText[] = _(
 
 const u8 gGlaliePokedexText[] = _(
     "GLALIE bevriest vocht in de\n"
-    "lucht in een oogwenk. Rond zijn\n"
-    "lijf fonkelen ijskristallen\n"
+    "lucht in een oogwenk. Rond\n"
+    "het lijf fonkelen ijskristallen\n"
     "als kleine diamanten.");
 
 const u8 gSphealPokedexText[] = _(
-    "De zachte, dikke vacht van\n"
-    "SPHEAL houdt hem warm. Hij\n"
-    "voelt geen kou als hij over\n"
-    "ijsschotsen rolt of in zee duikt.");
+    "De dikke, zachte vacht\n"
+    "houdt SPHEAL warm, ook\n"
+    "tijdens het rollen over\n"
+    "ijsschotsen of een duik in zee.");
 
 const u8 gSealeoPokedexText[] = _(
-    "SEALEO leven in groepen op\n"
-    "ijsschotsen. Met zijn sterke\n"
-    "vinnen breekt hij ijs. Vijf\n"
-    "keer per dag duikt hij op prooi.");
+    "SEALEO leven in groepen\n"
+    "op ijsschotsen. Met hun sterke\n"
+    "vinnen breken ze ijs. Vijf keer\n"
+    "per dag duiken ze op prooi.");
 
 const u8 gWalreinPokedexText[] = _(
-    "De leider van WALREIN waagt\n"
-    "zijn leven om zijn groep tegen\n"
-    "indringers te beschermen. Zijn\n"
-    "slagtanden breken soms in de strijd.");
+    "De leider van een groep WALREIN\n"
+    "waagt het eigen leven om de groep\n"
+    "tegen indringers te beschermen.\n"
+    "Daarbij breken soms slagtanden.");
 
 const u8 gClamperlPokedexText[] = _(
-    "CLAMPERL sluit zijn schelp om\n"
-    "prooi vast te houden. Bij zijn\n"
-    "evolutie ontstaat een parel met\n"
-    "naar verluidt een vreemde kracht.");
+    "CLAMPERL sluit de schelp om prooi\n"
+    "vast te houden. Bij de evolutie\n"
+    "ontstaat een parel met naar\n"
+    "verluidt een vreemde kracht.");
 
 const u8 gHuntailPokedexText[] = _(
     "HUNTAIL heeft een dikke rug\n"
     "tegen de druk diep in zee.\n"
-    "Zijn staart lijkt op een visje\n"
+    "De staart lijkt op een visje\n"
     "waarvan de ogen oplichten.");
 
 const u8 gGorebyssPokedexText[] = _(
-    "GOREBYSS zuigt vocht uit\n"
-    "zijn prooi met zijn dunne,\n"
-    "buisvormige bek. Na het eten\n"
-    "kleurt zijn lichtroze lijf felroze.");
+    "GOREBYSS zuigt vocht uit de prooi\n"
+    "met de dunne, buisvormige\n"
+    "bek. Na het eten kleurt\n"
+    "het lichtroze lijf felroze.");
 
 const u8 gRelicanthPokedexText[] = _(
-    "Men dacht dat RELICANTH was\n"
-    "uitgestorven. Hij ziet er al\n"
-    "100 miljoen jaar hetzelfde uit.\n"
-    "Hij loopt op zijn borstvinnen.");
+    "Men dacht dat RELICANTH\n"
+    "uitgestorven was. Deze POKéMON\n"
+    "ziet er al 100 miljoen jaar hetzelfde\n"
+    "uit en loopt op de borstvinnen.");
 
 const u8 gLuvdiscPokedexText[] = _(
     "LUVDISC nestelt tussen takken\n"
@@ -2225,22 +2225,22 @@ const u8 gLuvdiscPokedexText[] = _(
     "teken van hun liefde.");
 
 const u8 gBagonPokedexText[] = _(
-    "BAGON is klein, maar zijn\n"
-    "lijf zit vol spieren. Met\n"
-    "zijn harde schedel deelt hij\n"
-    "stevige kopstoten uit.");
+    "BAGON is klein, maar\n"
+    "het lijf zit vol spieren.\n"
+    "Met de harde schedel deelt\n"
+    "die stevige kopstoten uit.");
 
 const u8 gShelgonPokedexText[] = _(
     "SHELGON eet bijna niets tot\n"
-    "hij evolueert. Door de honger\n"
-    "te verdragen wordt hij sterker.\n"
-    "Zijn schild valt af bij evolutie.");
+    "die evolueert. Door de honger\n"
+    "te verdragen wordt die sterker.\n"
+    "Het schild valt af bij evolutie.");
 
 const u8 gSalamencePokedexText[] = _(
-    "Na jaren veranderden zijn cellen\n"
-    "plots en kreeg SALAMENCE vleugels.\n"
-    "Is hij woedend, dan denkt hij\n"
-    "niet meer na en raast hij rond.");
+    "Na jaren veranderden de cellen\n"
+    "en kreeg SALAMENCE vleugels.\n"
+    "Bij woede raast deze POKéMON\n"
+    "rond zonder nog na te denken.");
 
 const u8 gBeldumPokedexText[] = _(
     "Een groep BELDUM beweegt\n"
@@ -2249,10 +2249,10 @@ const u8 gBeldumPokedexText[] = _(
     "praten via hersengolven.");
 
 const u8 gMetangPokedexText[] = _(
-    "METANG scheurt met zijn klauwen\n"
+    "METANG scheurt met de klauwen\n"
     "door dikke ijzeren platen alsof\n"
-    "het zijde is. Hij vliegt met\n"
-    "meer dan 95 kilometer per uur.");
+    "het zijde is. Die vliegt met meer\n"
+    "dan 95 kilometer per uur.");
 
 const u8 gMetagrossPokedexText[] = _(
     "METAGROSS heeft vier breinen.\n"
@@ -2261,10 +2261,10 @@ const u8 gMetagrossPokedexText[] = _(
     "ze slimmer dan een supercomputer.");
 
 const u8 gRegirockPokedexText[] = _(
-    "REGIROCK bestaat uit stenen\n"
-    "en rotsblokken. Breken er in\n"
-    "een gevecht stukken af, dan zet\n"
-    "hij er nieuwe stenen voor terug.");
+    "REGIROCK bestaat uit stenen en\n"
+    "rotsblokken. Breken er in een\n"
+    "gevecht stukken af, dan zet die\n"
+    "er nieuwe stenen voor terug.");
 
 const u8 gRegicePokedexText[] = _(
     "REGICE bestaat uit ijs van\n"
@@ -2273,10 +2273,10 @@ const u8 gRegicePokedexText[] = _(
     "ijs tijdens een ijstijd ontstond.");
 
 const u8 gRegisteelPokedexText[] = _(
-    "Zijn lijf is harder dan elk\n"
-    "ander metaal. Het bestaat uit\n"
-    "een mysterieuze stof die toch\n"
-    "makkelijk krimpt en uitrekt.");
+    "Het lijf is harder dan elk\n"
+    "ander metaal. Het bestaat\n"
+    "uit een mysterieuze stof die\n"
+    "toch makkelijk krimpt en uitrekt.");
 
 const u8 gLatiasPokedexText[] = _(
     "LATIAS leven in kleine groepen.\n"
@@ -2287,35 +2287,35 @@ const u8 gLatiasPokedexText[] = _(
 const u8 gLatiosPokedexText[] = _(
     "Met telepathie merkt LATIOS waar\n"
     "anderen zijn en wat ze voelen,\n"
-    "zelfs vanuit zijn schuilplaats.\n"
-    "Hij is slim en begrijpt mensentaal.");
+    "zelfs vanuit de schuilplaats. Die\n"
+    "is slim en begrijpt mensentaal.");
 
 const u8 gKyogrePokedexText[] = _(
     "Volgens oude verhalen schiep\n"
     "KYOGRE de zee. Na jaren strijd\n"
-    "met GROUDON viel hij op de\n"
-    "zeebodem in slaap.");
+    "met GROUDON viel KYOGRE\n"
+    "op de zeebodem in slaap.");
 
 const u8 gGroudonPokedexText[] = _(
     "Volgens oude verhalen maakte\n"
-    "GROUDON het land. Hij slaapt\n"
-    "in magma. Wordt hij wakker,\n"
-    "dan zouden vulkanen uitbarsten.");
+    "GROUDON het land. Deze POKéMON\n"
+    "slaapt in magma. Bij het ontwaken\n"
+    "zouden vulkanen uitbarsten.");
 
 const u8 gRayquazaPokedexText[] = _(
     "RAYQUAZA blijft maar vliegen\n"
-    "in de ozonlaag. Men zegt dat\n"
-    "hij naar de aarde afdaalt als\n"
+    "in de ozonlaag. Men zegt dat die\n"
+    "naar de aarde afdaalt als\n"
     "KYOGRE en GROUDON gaan vechten.");
 
 const u8 gJirachiPokedexText[] = _(
     "JIRACHI zou wensen laten\n"
-    "uitkomen. Als hij slaapt,\n"
-    "beschermt een harde laag\n"
-    "kristal hem tegen zijn vijanden.");
+    "uitkomen. Tijdens de slaap\n"
+    "beschermt een harde laag kristal\n"
+    "deze POKéMON tegen vijanden.");
 
 const u8 gDeoxysPokedexText[] = _(
     "DEOXYS ontstond toen een laser\n"
-    "een virus uit de ruimte trof.\n"
-    "Door die verandering kreeg hij\n"
+    "een virus uit de ruimte trof. Door\n"
+    "die verandering kreeg DEOXYS\n"
     "een snel en wendbaar lichaam.");
