@@ -29,6 +29,7 @@
 #include "party_menu.h"
 #include "pokeblock.h"
 #include "pokemon.h"
+#include "pokedex.h"
 #include "pokemon_storage_system.h"
 #include "random.h"
 #include "rayquaza_scene.h"
@@ -4267,4 +4268,79 @@ void SetPlayerGotFirstFans(void)
 u8 Script_TryGainNewFanFromCounter(void)
 {
     return TryGainNewFanFromCounter(gSpecialVar_0x8004);
+}
+
+/* Littleroot: Mom exchanges Birch's unchosen starter for a Nidoran. */
+static u16 MomQuestRewardSpecies(void)
+{
+    switch (VarGet(VAR_STARTER_MON))
+    {
+    case 0: return SPECIES_MUDKIP;
+    case 1: return SPECIES_TREECKO;
+    case 2: return SPECIES_TORCHIC;
+    default: return SPECIES_NONE;
+    }
+}
+
+void MomQuestConfigurePet(void)
+{
+    u16 gfx;
+    if (FlagGet(FLAG_MOM_QUEST_DONE))
+        gfx = FlagGet(FLAG_MOM_QUEST_NIDORAN_F) ? OBJ_EVENT_GFX_MOM_NIDORAN_F : OBJ_EVENT_GFX_MOM_NIDORAN_M;
+    else
+    {
+        switch (MomQuestRewardSpecies())
+        {
+        case SPECIES_TREECKO: gfx = OBJ_EVENT_GFX_TREECKO_DOLL; break;
+        case SPECIES_TORCHIC: gfx = OBJ_EVENT_GFX_TORCHIC_DOLL; break;
+        default: gfx = OBJ_EVENT_GFX_MUDKIP_DOLL; break;
+        }
+    }
+    VarSet(VAR_OBJ_GFX_ID_F, gfx);
+}
+
+static bool8 MomQuestIsNidoran(struct Pokemon *mon)
+{
+    u16 species = GetMonData(mon, MON_DATA_SPECIES);
+    return !GetMonData(mon, MON_DATA_IS_EGG)
+        && !GetMonData(mon, MON_DATA_SANITY_IS_BAD_EGG)
+        && (species == SPECIES_NIDORAN_F || species == SPECIES_NIDORAN_M);
+}
+
+u16 MomQuestHasNidoran(void)
+{
+    u8 i;
+    for (i = 0; i < PARTY_SIZE; i++)
+        if (MomQuestIsNidoran(&gPlayerParty[i]))
+            return TRUE;
+    return FALSE;
+}
+
+/* Return 1 on success, 2 if the selected Nidoran has a held item. */
+u16 MomQuestTrade(void)
+{
+    u16 slot = gSpecialVar_0x8004;
+    u16 reward = MomQuestRewardSpecies();
+    u16 offered;
+    struct Pokemon *mon;
+
+    if (!FlagGet(FLAG_BADGE05_GET) || FlagGet(FLAG_MOM_QUEST_DONE)
+        || slot >= PARTY_SIZE || reward == SPECIES_NONE)
+        return FALSE;
+    mon = &gPlayerParty[slot];
+    if (!MomQuestIsNidoran(mon))
+        return FALSE;
+    if (GetMonData(mon, MON_DATA_HELD_ITEM) != ITEM_NONE)
+        return 2;
+
+    offered = GetMonData(mon, MON_DATA_SPECIES);
+    CreateMon(mon, reward, 15, USE_RANDOM_IVS, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    HandleSetPokedexFlag(SpeciesToNationalPokedexNum(reward), FLAG_SET_SEEN, GetMonData(mon, MON_DATA_PERSONALITY));
+    HandleSetPokedexFlag(SpeciesToNationalPokedexNum(reward), FLAG_SET_CAUGHT, GetMonData(mon, MON_DATA_PERSONALITY));
+    if (offered == SPECIES_NIDORAN_F)
+        FlagSet(FLAG_MOM_QUEST_NIDORAN_F);
+    else
+        FlagClear(FLAG_MOM_QUEST_NIDORAN_F);
+    FlagSet(FLAG_MOM_QUEST_DONE);
+    return TRUE;
 }

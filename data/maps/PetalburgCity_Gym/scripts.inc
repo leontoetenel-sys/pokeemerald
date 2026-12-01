@@ -379,6 +379,7 @@ PetalburgCity_Gym_EventScript_NormanBattle::
 	call PetalburgCity_Gym_EventScript_GiveFacade
 	delay 30
 	msgbox PetalburgCity_Gym_Text_DadHappyAndSad, MSGBOX_DEFAULT
+	msgbox PetalburgCity_Gym_Text_MomQuestHint, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	playse SE_DOOR
@@ -1290,6 +1291,8 @@ PetalburgCity_Gym_Text_LetMeBorrowPlayer:
 PetalburgCity_Gym_Text_DadGoingToKeepTraining:
 	.string "PAPA: {PLAYER}, ga af en toe\n"
 	.string "even bij mama langs.\p"
+	.string "BIRCH gaf haar een Pokémon.\n"
+	.string "Ze kan je hulp goed gebruiken.\p"
 	.string "Ik blijf hier extra hard trainen.\p"
 	.string "Als trainer wil ik natuurlijk\n"
 	.string "ooit meer van je verliezen!$"
@@ -1555,3 +1558,8 @@ PetalburgCity_Gym_Text_NormanRematchNeedTwoMons:
 	.string "Sorry, kom terug met minstens\n"
 	.string "twee Pokémon die kunnen vechten.$"
 
+
+PetalburgCity_Gym_Text_MomQuestHint:
+	.string "O ja, ga even bij mama langs.\p"
+	.string "BIRCH gaf haar een Pokémon.\n"
+	.string "Volgens mij is het erg eigenwijs.$"

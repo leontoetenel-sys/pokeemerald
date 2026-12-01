@@ -275,6 +275,7 @@ PlayersHouse_1F_Movement_MomReturnToSeatFemale:
 PlayersHouse_1F_EventScript_Mom::
 	lock
 	faceplayer
+	goto_if_set FLAG_BADGE05_GET, PlayersHouse_1F_EventScript_MomQuestAfterBadge
 	goto_if_eq VAR_LITTLEROOT_HOUSES_STATE_MAY, 4, PlayersHouse_1F_EventScript_DontPushYourselfTooHard
 	goto_if_eq VAR_LITTLEROOT_HOUSES_STATE_BRENDAN, 4, PlayersHouse_1F_EventScript_DontPushYourselfTooHard
 	goto_if_set FLAG_HAS_MATCH_CALL, PlayersHouse_1F_EventScript_TryRegisterMom
@@ -315,8 +316,7 @@ PlayersHouse_1F_EventScript_TryGiveAmuletCoin::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox PlayersHouse_1F_Text_DontPushYourselfTooHard, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_AMULET_COIN
-	release
-	end
+	goto PlayersHouse_1F_EventScript_MomQuest
 
 PlayersHouse_1F_EventScript_MomHealsParty::
 	msgbox PlayersHouse_1F_Text_YouShouldRestABit, MSGBOX_DEFAULT
@@ -622,3 +622,122 @@ PlayersHouse_1F_Movement_PlayerApproachTVForLatiFemale:
 EventScript_RunningShoesManual::
 	msgbox PlayersHouse_1F_Text_RunningShoesManual, MSGBOX_SIGN
 	end
+
+@ Mom's Nidoran quest. The original Match Call and Amulet Coin take priority.
+PlayersHouse_1F_EventScript_MomQuestAfterBadge::
+	goto_if_unset FLAG_ENABLE_MOM_MATCH_CALL, PlayersHouse_1F_EventScript_TryRegisterMom
+	goto_if_unset FLAG_RECEIVED_AMULET_COIN, PlayersHouse_1F_EventScript_TryGiveAmuletCoin
+	goto PlayersHouse_1F_EventScript_MomQuest
+
+PlayersHouse_1F_EventScript_MomQuest::
+	goto_if_set FLAG_MOM_QUEST_DONE, PlayersHouse_1F_EventScript_MomQuestComplete
+	call_if_unset FLAG_MOM_QUEST_INTRO, PlayersHouse_1F_EventScript_MomQuestIntro
+	specialvar VAR_RESULT, MomQuestHasNidoran
+	goto_if_eq VAR_RESULT, FALSE, PlayersHouse_1F_EventScript_MomQuestReminder
+	msgbox MomQuest_Text_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PlayersHouse_1F_EventScript_MomHealsParty
+	closemessage
+	special ChoosePartyMon
+	waitstate
+	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, PlayersHouse_1F_EventScript_MomHealsParty
+	specialvar VAR_RESULT, MomQuestTrade
+	goto_if_eq VAR_RESULT, 2, PlayersHouse_1F_EventScript_MomQuestHeldItem
+	goto_if_eq VAR_RESULT, FALSE, PlayersHouse_1F_EventScript_MomQuestWrongMon
+	removeobject 8
+	clearflag FLAG_HIDE_MOM_QUEST_PET
+	special MomQuestConfigurePet
+	addobject 8
+	msgbox MomQuest_Text_Thanks, MSGBOX_DEFAULT
+	goto PlayersHouse_1F_EventScript_MomHealsParty
+
+PlayersHouse_1F_EventScript_MomQuestIntro::
+	msgbox MomQuest_Text_Intro, MSGBOX_DEFAULT
+	setflag FLAG_MOM_QUEST_INTRO
+	return
+
+PlayersHouse_1F_EventScript_MomQuestReminder::
+	msgbox MomQuest_Text_Reminder, MSGBOX_DEFAULT
+	goto PlayersHouse_1F_EventScript_MomHealsParty
+
+PlayersHouse_1F_EventScript_MomQuestWrongMon::
+	msgbox MomQuest_Text_WrongMon, MSGBOX_DEFAULT
+	goto PlayersHouse_1F_EventScript_MomHealsParty
+
+PlayersHouse_1F_EventScript_MomQuestHeldItem::
+	msgbox MomQuest_Text_HeldItem, MSGBOX_DEFAULT
+	goto PlayersHouse_1F_EventScript_MomHealsParty
+
+PlayersHouse_1F_EventScript_MomQuestComplete::
+	msgbox MomQuest_Text_Complete, MSGBOX_DEFAULT
+	goto PlayersHouse_1F_EventScript_MomHealsParty
+
+PlayersHouse_1F_EventScript_MomQuestPet::
+	goto_if_set FLAG_MOM_QUEST_DONE, PlayersHouse_1F_EventScript_MomQuestNidoran
+	msgbox MomQuest_Text_Bratal, MSGBOX_NPC
+	end
+
+PlayersHouse_1F_EventScript_MomQuestNidoran::
+	msgbox MomQuest_Text_Content, MSGBOX_NPC
+	end
+
+PlayersHouse_1F_EventScript_MomQuestShowPet::
+	goto_if_unset FLAG_BADGE05_GET, PlayersHouse_1F_EventScript_MomQuestHidePet
+	clearflag FLAG_HIDE_MOM_QUEST_PET
+	special MomQuestConfigurePet
+	return
+
+PlayersHouse_1F_EventScript_MomQuestHidePet::
+	setflag FLAG_HIDE_MOM_QUEST_PET
+	return
+
+MomQuest_Text_Intro:
+	.string "MAMA: Lieverd! Wat fijn dat\n"
+	.string "je er bent!\p"
+	.string "Professor BIRCH gaf me deze\n"
+	.string "Pokémon als huisdier.\p"
+	.string "Maar wat een eigenwijs beestje!\n"
+	.string "Luisteren doet het voor geen meter.\p"
+	.string "Ik ben altijd al dol geweest op\n"
+	.string "NIDORAN. Wat een lief huisdier!\p"
+	.string "Wil jij er eentje voor me vangen?\n"
+	.string "Een mannetje of vrouwtje mag.\p"
+	.string "BIRCH zag ze op ROUTE 102.\n"
+	.string "Ze zijn nogal zeldzaam.\p"
+	.string "Dan mag jij deze ondeugende\n"
+	.string "Pokémon meenemen!$"
+
+MomQuest_Text_Reminder:
+	.string "Heb je al een NIDORAN gevonden?\n"
+	.string "Ik kijk er zo naar uit!$"
+
+MomQuest_Text_Offer:
+	.string "Ooooh! Een NIDORAN!\n"
+	.string "Wat een schatje!\p"
+	.string "Mag ik er eentje uit je team?\n"
+	.string "Dan krijg jij mijn Pokémon.$"
+
+MomQuest_Text_WrongMon:
+	.string "Mama wil graag een NIDORAN,\n"
+	.string "geen andere Pokémon.$"
+
+MomQuest_Text_HeldItem:
+	.string "Haal eerst het voorwerp van\n"
+	.string "NIDORAN af, lieverd.$"
+
+MomQuest_Text_Thanks:
+	.string "Dank je wel, lieverd!\p"
+	.string "Zorg goed voor je nieuwe Pokémon.\n"
+	.string "Ik zorg goed voor NIDORAN!$"
+
+MomQuest_Text_Complete:
+	.string "Wat ben ik toch blij met\n"
+	.string "mijn NIDORAN!\p"
+	.string "Maar natuurlijk ben ik nog\n"
+	.string "veel trotser op jou!$"
+
+MomQuest_Text_Bratal:
+	.string "De Pokémon kijkt een beetje\n"
+	.string "brutaal naar je.$"
+
+MomQuest_Text_Content:
+	.string "NIDORAN kijkt tevreden naar je.$"
