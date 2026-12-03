@@ -222,8 +222,27 @@ LavaridgeTown_EventScript_EggWoman::
 	lock
 	faceplayer
 	goto_if_set FLAG_RECEIVED_LAVARIDGE_EGG, LavaridgeTown_EventScript_ReceivedEgg
-	msgbox LavaridgeTown_Text_HaveEggWillYouTakeIt, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, LavaridgeTown_EventScript_DeclineEgg
+	msgbox LavaridgeTown_Text_HaveEggWillYouTakeIt, MSGBOX_DEFAULT
+	multichoice 0, 0, MULTI_LAVARIDGE_EGGS, FALSE
+	goto_if_eq VAR_RESULT, 0, LavaridgeTown_EventScript_TogepiEgg
+	goto_if_eq VAR_RESULT, 1, LavaridgeTown_EventScript_BudewEgg
+	goto_if_eq VAR_RESULT, 2, LavaridgeTown_EventScript_ElekidEgg
+	goto LavaridgeTown_EventScript_DeclineEgg
+	end
+
+LavaridgeTown_EventScript_TogepiEgg::
+	setvar VAR_0x8004, SPECIES_TOGEPI
+	goto LavaridgeTown_EventScript_GiveChosenEgg
+
+LavaridgeTown_EventScript_BudewEgg::
+	setvar VAR_0x8004, SPECIES_SENTRET
+	goto LavaridgeTown_EventScript_GiveChosenEgg
+
+LavaridgeTown_EventScript_ElekidEgg::
+	setvar VAR_0x8004, SPECIES_ELEKID
+	goto LavaridgeTown_EventScript_GiveChosenEgg
+
+LavaridgeTown_EventScript_GiveChosenEgg::
 	getpartysize
 	goto_if_eq VAR_RESULT, PARTY_SIZE, LavaridgeTown_EventScript_NoRoomForEgg
 	msgbox LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg, MSGBOX_DEFAULT
@@ -231,7 +250,7 @@ LavaridgeTown_EventScript_EggWoman::
 	playfanfare MUS_OBTAIN_ITEM
 	message LavaridgeTown_Text_ReceivedTheEgg
 	waitfanfare
-	giveegg SPECIES_WYNAUT
+	giveegg VAR_0x8004
 	release
 	end
 
@@ -308,17 +327,14 @@ LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
 	.string "Tot ziens!$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
-	.string "Ik heb hier een EGG.\p"
-	.string "Ik hoopte dat het zou uitkomen\n"
-	.string "in het warme zand bij de bron.\p"
-	.string "Maar dat lijkt niet genoeg.\p"
-	.string "Ik hoorde dat je het beter\n"
-	.string "bij je Pokémon kunt houden\l"
-	.string "en ermee rond kunt lopen.\p"
-	.string "Jij bent een trainer, toch?\n"
-	.string "Je Pokémon zitten vol energie!\p"
-	.string "Wat denk je? Wil jij dit EGG\n"
-	.string "laten uitkomen?$"
+	.string "Ik verzamel eieren van Pokémon.\p"
+	.string "Ik heb drie mooie eieren, alleen\n"
+	.string "die komen maar niet uit.\p"
+	.string "Ik begrijp dat het beter is als\n"
+	.string "een trainer ze meeneemt tijdens\l"
+	.string "het lopen.\p"
+	.string "Jij bent een trainer toch?\n"
+	.string "Wil jij 1 van mijn eieren?$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
 	.string "Mooi! Ik hoop dat je veel\n"
@@ -328,12 +344,12 @@ LavaridgeTown_Text_ReceivedTheEgg:
 	.string "{PLAYER} kreeg het EGG.$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "O? Je hebt te veel Pokémon.\n"
-	.string "Er is geen plek voor dit EGG...$"
+	.string "O? Je hebt teveel Pokémon.\n"
+	.string "Er is geen plek voor het ei.$"
 
 LavaridgeTown_Text_AsYouWishThen:
 	.string "Zoals je wilt...\p"
-	.string "Als je toch dit EGG wilt laten\n"
+	.string "Als je toch een ei wilt laten\n"
 	.string "uitkomen, ben ik hier.$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:

@@ -771,6 +771,19 @@ static const struct MenuAction MultichoiceList_TagMatchType[] =
     {gText_Exit},
 };
 
+static const u8 sText_TogepiEgg[] = _("Togepi ei");
+static const u8 sText_BudewEgg[] = _("Budew ei");
+static const u8 sText_ElekidEgg[] = _("Elekid ei");
+static const u8 sText_NoEgg[] = _("Geen ei");
+
+static const struct MenuAction MultichoiceList_LavaridgeEggs[] =
+{
+    {sText_TogepiEgg},
+    {sText_BudewEgg},
+    {sText_ElekidEgg},
+    {sText_NoEgg},
+};
+
 static const struct MenuAction MultichoiceList_Exit[] =
 {
     {gText_Exit},
@@ -898,6 +911,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_SLATEPORT_TENT_RULES]       = MULTICHOICE(MultichoiceList_SlateportTentRules),
     [MULTI_FALLARBOR_TENT_RULES]       = MULTICHOICE(MultichoiceList_FallarborTentRules),
     [MULTI_TAG_MATCH_TYPE]             = MULTICHOICE(MultichoiceList_TagMatchType),
+    [MULTI_LAVARIDGE_EGGS]             = MULTICHOICE(MultichoiceList_LavaridgeEggs),
 };
 
 const u8 *const gStdStrings[] =
