@@ -18,7 +18,7 @@ enum
     FLAG_SET_CAUGHT
 };
 
-// Static ADV Smogon tier groups. These are Pokédex metadata only; they are
+// Static DPP Smogon tier groups. These are Pokédex metadata only; they are
 // deliberately not stored in a save file or on an individual Pokémon.
 enum SmogonRating
 {
@@ -27,6 +27,7 @@ enum SmogonRating
     SMOGON_RATING_NORMAL,
     SMOGON_RATING_MIGHTY,
     SMOGON_RATING_LEGENDARY,
+    SMOGON_RATING_GOOD,
 };
 
 struct PokedexEntry
