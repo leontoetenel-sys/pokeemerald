@@ -617,6 +617,28 @@ static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, s
     BuyMenuPrint(WIN_ITEM_DESCRIPTION, description, 3, 1, 0, COLORID_NORMAL);
 }
 
+extern const u16 SlateportCity_Pokemart_SeaweedVendor[];
+
+static u16 GetShopBuyPrice(u16 itemId)
+{
+    if (sMartInfo.itemList == SlateportCity_Pokemart_SeaweedVendor)
+    {
+        switch (itemId)
+        {
+        case ITEM_HEART_SCALE:
+            return 1000;
+        case ITEM_PEARL:
+            return 1400;
+        case ITEM_MYSTIC_WATER:
+            return 2500;
+        case ITEM_SEA_INCENSE:
+            return 4000;
+        }
+    }
+
+    return GetItemPrice(itemId) >> IsPokeNewsActive(POKENEWS_SLATEPORT);
+}
+
 static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
 {
     u8 x;
@@ -627,7 +649,7 @@ static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
         {
             ConvertIntToDecimalStringN(
                 gStringVar1,
-                GetItemPrice(itemId) >> IsPokeNewsActive(POKENEWS_SLATEPORT),
+                GetShopBuyPrice(itemId),
                 STR_CONV_MODE_LEFT_ALIGN,
                 5);
         }
@@ -986,7 +1008,7 @@ static void Task_BuyMenu(u8 taskId)
             BuyMenuPrintCursor(tListTaskId, COLORID_GRAY_CURSOR);
 
             if (sMartInfo.martType == MART_TYPE_NORMAL)
-                sShopData->totalCost = (GetItemPrice(itemId) >> IsPokeNewsActive(POKENEWS_SLATEPORT));
+                sShopData->totalCost = (GetShopBuyPrice(itemId));
             else
                 sShopData->totalCost = gDecorations[itemId].price;
 
@@ -1059,7 +1081,7 @@ static void Task_BuyHowManyDialogueHandleInput(u8 taskId)
 
     if (AdjustQuantityAccordingToDPadInput(&tItemCount, sShopData->maxQuantity) == TRUE)
     {
-        sShopData->totalCost = (GetItemPrice(tItemId) >> IsPokeNewsActive(POKENEWS_SLATEPORT)) * tItemCount;
+        sShopData->totalCost = (GetShopBuyPrice(tItemId)) * tItemCount;
         BuyMenuPrintItemQuantityAndPrice(taskId);
     }
     else

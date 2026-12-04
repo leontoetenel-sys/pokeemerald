@@ -162,9 +162,20 @@ SlateportCity_EventScript_Cook::
 	lock
 	faceplayer
 	call_if_eq VAR_SLATEPORT_CITY_STATE, 1, SlateportCity_EventScript_CookSternInterview
-	msgbox SlateportCity_Text_SeaweedFullOfLife, MSGBOX_DEFAULT
+	message SlateportCity_Text_SeaweedFullOfLife
+	waitmessage
+	pokemart SlateportCity_Pokemart_SeaweedVendor
+	msgbox SlateportCity_Text_SeaweedVendorFarewell, MSGBOX_DEFAULT
 	release
 	end
+
+	.align 2
+SlateportCity_Pokemart_SeaweedVendor::
+	.2byte ITEM_HEART_SCALE
+	.2byte ITEM_PEARL
+	.2byte ITEM_MYSTIC_WATER
+	.2byte ITEM_SEA_INCENSE
+	pokemartlistend
 
 SlateportCity_EventScript_CookSternInterview::
 	msgbox SlateportCity_Text_CaptainComeBackWithBigFish, MSGBOX_DEFAULT
@@ -922,10 +933,14 @@ SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
 	.string "daarvan schrikken?$"
 
 SlateportCity_Text_SeaweedFullOfLife:
-	.string "Kijk eens! Dit zeewier is\n"
-	.string "vers en zit vol leven.\p"
-	.string "Het lijkt wel alsof het je\n"
-	.string "zo kan aanvallen!$"
+	.string "Vers zeewier en schatten uit zee!\p"
+	.string "Met een HEART SCALE kan je POKéMON\n"
+	.string "een oude aanval weer leren.\p"
+	.string "Kijk gerust even rond!$"
+
+SlateportCity_Text_SeaweedVendorFarewell:
+	.string "Tot ziens! De zee spoelt hier\n"
+	.string "altijd wel iets moois aan.$"
 
 SlateportCity_Text_HowTownIsBornAndGrows:
 	.string "Waar het water schoon is,\n"
