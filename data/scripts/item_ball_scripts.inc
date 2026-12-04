@@ -422,6 +422,9 @@ NewMauville_Inside_EventScript_ItemParalyzeHeal::
 	finditem ITEM_PARALYZE_HEAL
 	end
 
+AbandonedShip_Rooms_1F_EventScript_ItemBlueShard::
+	finditem ITEM_BLUE_SHARD
+
 AbandonedShip_Rooms_1F_EventScript_ItemHarborMail::
 	finditem ITEM_HARBOR_MAIL
 	end
