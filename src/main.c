@@ -84,8 +84,6 @@ void InitIntrHandlers(void);
 static void WaitForVBlank(void);
 void EnableVCountIntrAtLine150(void);
 
-#define B_START_SELECT (B_BUTTON | START_BUTTON | SELECT_BUTTON)
-
 void AgbMain(void)
 {
     // Modern compilers are liberal with the stack on entry to this function,
@@ -131,15 +129,6 @@ void AgbMain(void)
     for (;;)
     {
         ReadKeys();
-
-        if (gSoftResetDisabled == FALSE
-         && JOY_HELD_RAW(A_BUTTON)
-         && JOY_HELD_RAW(B_START_SELECT) == B_START_SELECT)
-        {
-            rfu_REQ_stopMode();
-            rfu_waitREQComplete();
-            DoSoftReset();
-        }
 
         if (Overworld_SendKeysToLinkIsRunning() == TRUE)
         {
