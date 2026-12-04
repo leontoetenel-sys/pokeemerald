@@ -96,9 +96,7 @@ static void BuildAreaGlowTilemap(void);
 static void SetAreaHasMon(u16, u16);
 static void SetSpecialMapHasMon(u16, u16);
 static mapsec_u16_t GetRegionMapSectionId(u8, u8);
-static bool8 MapHasSpecies(const struct WildPokemonHeader *, u16, u16);
-static bool8 MethodHasSpecies(u16, const struct WildPokemonInfo *, u16, u16);
-static bool8 MonListHasSpecies(const struct WildPokemonInfo *, u16, u16);
+static bool8 MapHasSpecies(const struct WildPokemonHeader *, u16);
 static void DoAreaGlow(void);
 static void Task_ShowPokedexAreaScreen(u8);
 static void CreateAreaMarkerSprites(void);
@@ -288,7 +286,7 @@ static void FindMapsWithMon(u16 species)
         // Add regular species to the area map
         for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
         {
-            if (MapHasSpecies(&gWildMonHeaders[i], i, species))
+            if (MapHasSpecies(&gWildMonHeaders[i], species))
             {
                 switch (gWildMonHeaders[i].mapGroup)
                 {
@@ -376,18 +374,7 @@ static mapsec_u16_t GetRegionMapSectionId(u8 mapGroup, u8 mapNum)
     return Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum)->regionMapSectionId;
 }
 
-static bool8 MethodHasSpecies(u16 headerId, const struct WildPokemonInfo *info, u16 species, u16 size)
-{
-    bool8 hasWeightedTable;
-
-    if (WeightedWildEncounterHasSpecies(headerId, info, species, &hasWeightedTable))
-        return TRUE;
-    if (hasWeightedTable)
-        return FALSE;
-    return MonListHasSpecies(info, species, size);
-}
-
-static bool8 MapHasSpecies(const struct WildPokemonHeader *info, u16 headerId, u16 species)
+static bool8 MapHasSpecies(const struct WildPokemonHeader *info, u16 species)
 {
     // Altering Cave uses multiple headers for one map; only the active set is visible.
     if (GetRegionMapSectionId(info->mapGroup, info->mapNum) == MAPSEC_ALTERING_CAVE)
@@ -397,31 +384,10 @@ static bool8 MapHasSpecies(const struct WildPokemonHeader *info, u16 headerId, u
             return FALSE;
     }
 
-    if (MethodHasSpecies(headerId, info->landMonsInfo, species, NUM_LAND_MONS_ENCOUNTER_SLOTS))
-        return TRUE;
-    if (MethodHasSpecies(headerId, info->waterMonsInfo, species, NUM_WATER_MONS_ENCOUNTER_SLOTS))
-        return TRUE;
-    if (MethodHasSpecies(headerId, info->rockSmashMonsInfo, species, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS))
-        return TRUE;
-    if (MonListHasSpecies(info->fishingMonsInfo, species, NUM_FISHING_MONS_ENCOUNTER_SLOTS))
-        return TRUE;
-    if (info->fishingMonsInfo != NULL && SpecialFishingEncounterHasSpecies(headerId, species))
-        return TRUE;
-    return FALSE;
-}
-
-static bool8 MonListHasSpecies(const struct WildPokemonInfo *info, u16 species, u16 size)
-{
-    u16 i;
-    if (info != NULL)
-    {
-        for (i = 0; i < size; i++)
-        {
-            if (info->wildPokemon[i].species == species)
-                return TRUE;
-        }
-    }
-    return FALSE;
+    return WildEncounterHasSpecies(info->landMonsInfo, species)
+        || WildEncounterHasSpecies(info->waterMonsInfo, species)
+        || WildEncounterHasSpecies(info->rockSmashMonsInfo, species)
+        || WildEncounterHasSpecies(info->fishingMonsInfo, species);
 }
 
 static void BuildAreaGlowTilemap(void)

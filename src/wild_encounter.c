@@ -39,7 +39,6 @@ enum {
     WILD_AREA_LAND,
     WILD_AREA_WATER,
     WILD_AREA_ROCKS,
-    WILD_AREA_FISHING,
 };
 
 #define WILD_CHECK_REPEL    (1 << 0)
@@ -62,9 +61,7 @@ static bool8 IsAbilityAllowingEncounter(u8 level);
 EWRAM_DATA static u8 sWildEncountersDisabled = 0;
 EWRAM_DATA static u32 sFeebasRngValue = 0;
 
-#include "data/wild_encounters.h"
-
-static const struct WildPokemon sWildFeebas = {20, 25, SPECIES_FEEBAS};
+#include "data/weighted_wild_encounters.h"
 
 static const u16 sRoute119WaterTileData[] =
 {
@@ -419,117 +416,86 @@ static void CreateWildMon(u16 species, u8 level)
 #define TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildPokemon, type, ability, ptr, count) TryGetAbilityInfluencedWildMonIndex(wildPokemon, type, ability, ptr)
 #endif
 
-#include "data/weighted_wild_encounters.h"
-
-bool8 WeightedWildEncounterHasSpecies(u16 headerId, const struct WildPokemonInfo *info, u16 species, bool8 *hasWeightedTable)
+bool8 WildEncounterHasSpecies(const struct WildPokemonInfo *info, u16 species)
 {
-    u16 i;
-    u8 j;
+    u8 i;
 
-    *hasWeightedTable = FALSE;
     if (info == NULL)
         return FALSE;
 
-    for (i = 0; i < ARRAY_COUNT(sWeightedWildTables); i++)
+    for (i = 0; i < info->count; i++)
     {
-        const struct WeightedWildTable *table = &sWeightedWildTables[i];
-        const struct WildPokemonHeader *header = &gWildMonHeaders[headerId];
-
-        if (table->headerId != headerId)
-            continue;
-        if ((table->area == WILD_AREA_LAND && header->landMonsInfo != info)
-         || (table->area == WILD_AREA_WATER && header->waterMonsInfo != info)
-         || (table->area == WILD_AREA_ROCKS && header->rockSmashMonsInfo != info))
-            continue;
-
-        *hasWeightedTable = TRUE;
-        for (j = 0; j < table->count; j++)
+        if (info->weightedPokemon != NULL)
         {
-            if (table->mons[j].weight != 0 && table->mons[j].mon.species == species)
+            if (info->weightedPokemon[i].weight != 0 && info->weightedPokemon[i].mon.species == species)
                 return TRUE;
         }
-        return FALSE;
+        else if (info->wildPokemon[i].species == species)
+            return TRUE;
+    }
+    for (i = 0; i < info->fishingOverrideCount; i++)
+    {
+        if (info->fishingOverrides[i].weight != 0 && info->fishingOverrides[i].mon.species == species)
+            return TRUE;
     }
     return FALSE;
 }
 
-bool8 SpecialFishingEncounterHasSpecies(u16 headerId, u16 species)
+static bool8 WildMonHasType(const struct WildPokemon *mon, u8 type)
 {
-    if ((headerId == 5 || headerId == 11 || headerId == 12)
-     && (species == SPECIES_MUDKIP || species == SPECIES_SQUIRTLE))
-        return TRUE;
-    if ((headerId == 28 || headerId == 29 || headerId == 30)
-     && (species == SPECIES_KRABBY || species == SPECIES_SEEL || species == SPECIES_MANTINE
-      || species == SPECIES_DRATINI || species == SPECIES_LAPRAS))
-        return TRUE;
-    if (headerId == 31 && (species == SPECIES_DRATINI || species == SPECIES_LAPRAS))
-        return TRUE;
-    return FALSE;
+    return gSpeciesInfo[mon->species].types[0] == type || gSpeciesInfo[mon->species].types[1] == type;
 }
-
 
 static const struct WildPokemon *ChooseWeightedWildMon(const struct WildPokemonInfo *info, u8 area, bool8 useAbility)
 {
-    u16 headerId = GetCurrentMapWildMonHeaderId();
-    u16 i;
-    u8 j, roll, count, ability, type;
-    const struct WeightedWildTable *table;
-    const struct WildPokemonInfo *expected;
-    for (i = 0; i < ARRAY_COUNT(sWeightedWildTables); i++)
+    const struct WeightedWildPokemon *mons = info->weightedPokemon;
+    u8 i, roll, count, ability, type;
+
+    if (mons == NULL)
+        return NULL;
+
+    if (useAbility && !GetMonData(&gPlayerParty[0], MON_DATA_SANITY_IS_EGG))
     {
-        table = &sWeightedWildTables[i];
-        if (table->headerId != headerId || table->area != area)
-            continue;
-        if (area == WILD_AREA_LAND)
-            expected = gWildMonHeaders[headerId].landMonsInfo;
-        else if (area == WILD_AREA_WATER)
-            expected = gWildMonHeaders[headerId].waterMonsInfo;
-        else
-            expected = gWildMonHeaders[headerId].rockSmashMonsInfo;
-        if (expected != info)
-            return NULL;
-        if (useAbility && !GetMonData(&gPlayerParty[0], MON_DATA_SANITY_IS_EGG))
+        ability = GetMonAbility(&gPlayerParty[0]);
+        if ((area == WILD_AREA_LAND && ability == ABILITY_MAGNET_PULL)
+         || (area != WILD_AREA_ROCKS && ability == ABILITY_STATIC))
         {
-            ability = GetMonAbility(&gPlayerParty[0]);
-            if ((area == WILD_AREA_LAND && ability == ABILITY_MAGNET_PULL)
-             || (area != WILD_AREA_ROCKS && ability == ABILITY_STATIC))
+            type = ability == ABILITY_MAGNET_PULL ? TYPE_STEEL : TYPE_ELECTRIC;
+            if (Random() % 2 == 0)
             {
-                type = ability == ABILITY_MAGNET_PULL ? TYPE_STEEL : TYPE_ELECTRIC;
-                if (Random() % 2 == 0)
+                count = 0;
+                for (i = 0; i < info->count; i++)
+                    if (WildMonHasType(&mons[i].mon, type))
+                        count++;
+                if (count && count != info->count)
                 {
-                    count = 0;
-                    for (j = 0; j < table->count; j++)
-                        if (gSpeciesInfo[table->mons[j].mon.species].types[0] == type || gSpeciesInfo[table->mons[j].mon.species].types[1] == type)
-                            count++;
-                    if (count && count != table->count)
-                    {
-                        roll = Random() % count;
-                        for (j = 0; j < table->count; j++)
-                            if (gSpeciesInfo[table->mons[j].mon.species].types[0] == type || gSpeciesInfo[table->mons[j].mon.species].types[1] == type)
-                                if (roll-- == 0)
-                                    return &table->mons[j].mon;
-                    }
+                    roll = Random() % count;
+                    for (i = 0; i < info->count; i++)
+                        if (WildMonHasType(&mons[i].mon, type) && roll-- == 0)
+                            return &mons[i].mon;
                 }
             }
         }
-        roll = Random() % 100;
-        for (j = 0; j < table->count; j++)
-        {
-            if (roll < table->mons[j].weight)
-                return &table->mons[j].mon;
-            roll -= table->mons[j].weight;
-        }
-        return &table->mons[table->count - 1].mon;
     }
-    return NULL;
+
+    roll = Random() % 100;
+    for (i = 0; i < info->count; i++)
+    {
+        if (roll < mons[i].weight)
+            return &mons[i].mon;
+        roll -= mons[i].weight;
+    }
+    return &mons[info->count - 1].mon;
 }
 
-static u16 ChooseLocalWildSpecies(const struct WildPokemonInfo *info, u8 area)
+u16 ChooseLocalWildSpecies(const struct WildPokemonInfo *info, bool8 isWater)
 {
+    u8 area = isWater ? WILD_AREA_WATER : WILD_AREA_LAND;
     const struct WildPokemon *mon = ChooseWeightedWildMon(info, area, FALSE);
+
     if (mon != NULL)
         return mon->species;
-    return info->wildPokemon[area == WILD_AREA_LAND ? ChooseWildMonIndex_Land() : ChooseWildMonIndex_WaterRock()].species;
+    return info->wildPokemon[isWater ? ChooseWildMonIndex_WaterRock() : ChooseWildMonIndex_Land()].species;
 }
 
 static bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, u8 area, u8 flags)
@@ -540,28 +506,28 @@ static bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, u8 ar
 
     if (mon == NULL)
     {
-    switch (area)
-    {
-    case WILD_AREA_LAND:
-        if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
-            break;
-        if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
-            break;
+        switch (area)
+        {
+        case WILD_AREA_LAND:
+            if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
+                break;
+            if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
+                break;
 
-        wildMonIndex = ChooseWildMonIndex_Land();
-        break;
-    case WILD_AREA_WATER:
-        if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
+            wildMonIndex = ChooseWildMonIndex_Land();
             break;
+        case WILD_AREA_WATER:
+            if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
+                break;
 
-        wildMonIndex = ChooseWildMonIndex_WaterRock();
-        break;
-    case WILD_AREA_ROCKS:
-        wildMonIndex = ChooseWildMonIndex_WaterRock();
-        break;
-    }
+            wildMonIndex = ChooseWildMonIndex_WaterRock();
+            break;
+        case WILD_AREA_ROCKS:
+            wildMonIndex = ChooseWildMonIndex_WaterRock();
+            break;
+        }
 
-    mon = &wildMonInfo->wildPokemon[wildMonIndex];
+        mon = &wildMonInfo->wildPokemon[wildMonIndex];
     }
     level = ChooseWildMonLevel(mon);
     if (flags & WILD_CHECK_REPEL && !IsWildLevelAllowedByRepel(level))
@@ -573,70 +539,33 @@ static bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, u8 ar
     return TRUE;
 }
 
-static const struct WildPokemon sSuperRodDratini = {15, 20, SPECIES_DRATINI};
-static const struct WildPokemon sSuperRodLapras = {20, 25, SPECIES_LAPRAS};
-
-static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 rod)
+static u16 GenerateFishingWildMon(const struct WildPokemonInfo *info, u8 rod)
 {
-    u8 wildMonIndex = ChooseWildMonIndex_Fishing(rod);
-    u8 level = ChooseWildMonLevel(&wildMonInfo->wildPokemon[wildMonIndex]);
+    u8 index = ChooseWildMonIndex_Fishing(rod);
+    u8 level = ChooseWildMonLevel(&info->wildPokemon[index]);
+    u16 species = info->wildPokemon[index].species;
+    u8 rodMask = 1 << rod;
+    u8 i, roll;
 
-    u16 headerId = GetCurrentMapWildMonHeaderId();
-    u16 species = wildMonInfo->wildPokemon[wildMonIndex].species;
-    u8 roll;
-
-    // Reserve 5% each for the two rare starters on these three routes.
-    // The remaining 90% retains the original rod encounter distribution.
-    if ((headerId == 5 || headerId == 11 || headerId == 12)
-        && (rod == OLD_ROD || rod == GOOD_ROD || rod == SUPER_ROD))
+    if (info->fishingOverrideRods & rodMask)
     {
         roll = Random() % 100;
-        if (roll < 10)
+        for (i = 0; i < info->fishingOverrideCount; i++)
         {
-            species = roll < 5 ? SPECIES_MUDKIP : SPECIES_SQUIRTLE;
-            level = rod == OLD_ROD ? 5 : (rod == GOOD_ROD ? 10 : 15);
-        }
-    }
+            const struct FishingEncounterOverride *entry = &info->fishingOverrides[i];
 
-    if (headerId == 28 || headerId == 29 || headerId == 30)
-    {
-        roll = Random() % 100;
-        if (rod == OLD_ROD || rod == GOOD_ROD)
-        {
-            if (roll < 10)
-                species = SPECIES_KRABBY;
-            else if (roll < 20)
-                species = SPECIES_SEEL;
-            else if (roll < 30)
-                species = SPECIES_MANTINE;
-        }
-        else if (rod == SUPER_ROD)
-        {
-            if (roll < 2)
+            if (!(entry->rods & rodMask))
+                continue;
+            if (roll < entry->weight)
             {
-                species = sSuperRodDratini.species;
-                level = ChooseWildMonLevel(&sSuperRodDratini);
+                species = entry->mon.species;
+                if (entry->mon.minLevel == entry->mon.maxLevel && entry->mon.minLevel != 0)
+                    level = entry->mon.minLevel;
+                else if (entry->mon.minLevel != 0)
+                    level = ChooseWildMonLevel(&entry->mon);
+                break;
             }
-            else if (roll < 4)
-            {
-                species = sSuperRodLapras.species;
-                level = ChooseWildMonLevel(&sSuperRodLapras);
-            }
-        }
-    }
-
-    if (headerId == 31 && rod == SUPER_ROD)
-    {
-        roll = Random() % 100;
-        if (roll < 10)
-        {
-            species = sSuperRodDratini.species;
-            level = ChooseWildMonLevel(&sSuperRodDratini);
-        }
-        else if (roll < 20)
-        {
-            species = sSuperRodLapras.species;
-            level = ChooseWildMonLevel(&sSuperRodLapras);
+            roll -= entry->weight;
         }
     }
 
@@ -994,22 +923,22 @@ u16 GetLocalWildMon(bool8 *isWaterMon)
         return SPECIES_NONE;
     // Land Pokémon
     else if (landMonsInfo != NULL && waterMonsInfo == NULL)
-        return ChooseLocalWildSpecies(landMonsInfo, WILD_AREA_LAND);
+        return ChooseLocalWildSpecies(landMonsInfo, FALSE);
     // Water Pokémon
     else if (landMonsInfo == NULL && waterMonsInfo != NULL)
     {
         *isWaterMon = TRUE;
-        return ChooseLocalWildSpecies(waterMonsInfo, WILD_AREA_WATER);
+        return ChooseLocalWildSpecies(waterMonsInfo, TRUE);
     }
     // Either land or water Pokémon
     if ((Random() % 100) < 80)
     {
-        return ChooseLocalWildSpecies(landMonsInfo, WILD_AREA_LAND);
+        return ChooseLocalWildSpecies(landMonsInfo, FALSE);
     }
     else
     {
         *isWaterMon = TRUE;
-        return ChooseLocalWildSpecies(waterMonsInfo, WILD_AREA_WATER);
+        return ChooseLocalWildSpecies(waterMonsInfo, TRUE);
     }
 }
 
@@ -1022,7 +951,7 @@ u16 GetLocalWaterMon(void)
         const struct WildPokemonInfo *waterMonsInfo = gWildMonHeaders[headerId].waterMonsInfo;
 
         if (waterMonsInfo)
-            return ChooseLocalWildSpecies(waterMonsInfo, WILD_AREA_WATER);
+            return ChooseLocalWildSpecies(waterMonsInfo, TRUE);
     }
     return SPECIES_NONE;
 }

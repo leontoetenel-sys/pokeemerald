@@ -10,10 +10,28 @@ struct WildPokemon
     u16 species;
 };
 
+struct WeightedWildPokemon
+{
+    struct WildPokemon mon;
+    u8 weight;
+};
+
+struct FishingEncounterOverride
+{
+    struct WildPokemon mon;
+    u8 weight;
+    u8 rods;
+};
+
 struct WildPokemonInfo
 {
     u8 encounterRate;
+    u8 count;
+    u8 fishingOverrideCount;
+    u8 fishingOverrideRods;
     const struct WildPokemon *wildPokemon;
+    const struct WeightedWildPokemon *weightedPokemon;
+    const struct FishingEncounterOverride *fishingOverrides;
 };
 
 struct WildPokemonHeader
@@ -32,9 +50,8 @@ void DisableWildEncounters(bool8 disabled);
 bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior);
 bool8 SweetScentWildEncounter(void);
 bool8 DoesCurrentMapHaveFishingMons(void);
-// Returns the species available from the actual weighted encounters, if a table exists.
-bool8 WeightedWildEncounterHasSpecies(u16 headerId, const struct WildPokemonInfo *info, u16 species, bool8 *hasWeightedTable);
-bool8 SpecialFishingEncounterHasSpecies(u16 headerId, u16 species);
+bool8 WildEncounterHasSpecies(const struct WildPokemonInfo *info, u16 species);
+u16 ChooseLocalWildSpecies(const struct WildPokemonInfo *info, bool8 isWater);
 void FishingWildEncounter(u8 rod);
 u16 GetLocalWildMon(bool8 *isWaterMon);
 u16 GetLocalWaterMon(void);
