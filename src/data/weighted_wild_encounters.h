@@ -403,9 +403,9 @@ static const struct WeightedWildPokemon sWeighted_ROUTE119_land_mons[] = {
     {{25, 27, SPECIES_ZIGZAGOON}, 25},
     {{25, 27, SPECIES_LINOONE}, 25},
     {{24, 27, SPECIES_ODDISH}, 30},
-    {{25, 27, SPECIES_TROPIUS}, 13},
+    {{25, 27, SPECIES_TROPIUS}, 9},
     {{25, 25, SPECIES_KECLEON}, 1},
-    {{27, 27, SPECIES_SCYTHER}, 1},
+    {{23, 29, SPECIES_SCYTHER}, 5},
     {{23, 29, SPECIES_PINSIR}, 5},
 };
 static const struct WeightedWildPokemon sWeighted_MT_PYRE_SUMMIT_land_mons[] = {
