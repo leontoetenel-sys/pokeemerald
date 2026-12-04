@@ -934,8 +934,6 @@ SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
 
 SlateportCity_Text_SeaweedFullOfLife:
 	.string "Vers zeewier en schatten uit zee!\p"
-	.string "Met een HEART SCALE kan je POKéMON\n"
-	.string "een oude aanval weer leren.\p"
 	.string "Kijk gerust even rond!$"
 
 SlateportCity_Text_SeaweedVendorFarewell:
