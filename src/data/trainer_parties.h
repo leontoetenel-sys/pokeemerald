@@ -12498,20 +12498,29 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MayLinkPlaceholder[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_LeonVictoryRoad[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_LeonVictoryRoad[] = {
+    {
+    .iv = 100,
+    .lvl = 37,
+    .species = SPECIES_MEDITITE,
+    .moves = {MOVE_LOW_KICK, MOVE_PSYBEAM, MOVE_THUNDER_PUNCH, MOVE_BRICK_BREAK}
+    },
     {
     .iv = 100,
     .lvl = 45,
-    .species = SPECIES_BRELOOM,
+    .species = SPECIES_KIRLIA,
+    .moves = {MOVE_THUNDER_WAVE, MOVE_PSYCHIC, MOVE_AURA_SPHERE, MOVE_CALM_MIND}
     },
     {
     .iv = 100,
-    .lvl = 46,
-    .species = SPECIES_GARDEVOIR,
+    .lvl = 45,
+    .species = SPECIES_FURRET, // Roserade in Emerald-NL
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_LEECH_SEED, MOVE_TOXIC}
     },
     {
     .iv = 100,
-    .lvl = 47,
-    .species = SPECIES_PUPITAR,
+    .lvl = 55,
+    .species = SPECIES_TYRANITAR,
+    .moves = {MOVE_EARTHQUAKE, MOVE_GIGA_IMPACT, MOVE_ROCK_SLIDE, MOVE_FLAMETHROWER}
     }
 };
