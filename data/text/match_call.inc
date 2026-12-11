@@ -2360,7 +2360,7 @@ MatchCall_Text_May10::
 	.string "Heb je het nieuws gezien?\p"
 	.string "CAPT. STERN heeft tijdens\n"
 	.string "zijn tocht met een duikboot\l"
-	.string "de SEAFLOOR CAVERN ontdekt!$"
+	.string "de Zeebodemgrot ontdekt!$"
 
 MatchCall_Text_May11::
 	.string "MAY: Hoi, {PLAYER}!\n"
@@ -2490,7 +2490,7 @@ MatchCall_Text_Brendan10::
 	.string "Heb je het nieuws gehoord?\p"
 	.string "CAPT. STERN ontdekte tijdens\n"
 	.string "zijn tocht met een duikboot\l"
-	.string "de SEAFLOOR CAVERN!$"
+	.string "de Zeebodemgrot!$"
 
 MatchCall_Text_Brendan11::
 	.string "BRENDAN: Hé, {PLAYER}!\n"
