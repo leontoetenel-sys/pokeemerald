@@ -382,6 +382,8 @@ static const u8 sText_WildPkmnAppeared[] = _("Een wilde {B_OPPONENT_MON1_NAME}\n
 static const u8 sText_LegendaryPkmnAppeared[] = _("Een wilde {B_OPPONENT_MON1_NAME}\nverschijnt!\p");
 static const u8 sText_WildPkmnAppearedPause[] = _("Een wilde {B_OPPONENT_MON1_NAME}\nverschijnt!{PAUSE 127}");
 static const u8 sText_TwoWildPkmnAppeared[] = _("Wilde {B_OPPONENT_MON1_NAME} en\n{B_OPPONENT_MON2_NAME} verschijnen!\p");
+static const u8 sText_LeonWantsToBattle[] = _("Wannabe kampioen {B_TRAINER1_NAME}\ndaagt je uit voor een Poké-duel!\p");
+static const u8 sText_LeonSentOutPkmn[] = _("Wannabe kampioen {B_TRAINER1_NAME}\nstuurt {B_OPPONENT_MON1_NAME} uit!");
 static const u8 sText_Trainer1WantsToBattle[] = _("Trainer {B_TRAINER1_NAME} daagt je uit\nvoor een Poké-duel!\p");
 static const u8 sText_LinkTrainerWantsToBattle[] = _("{B_LINK_OPPONENT1_NAME} daagt je uit\nvoor een Poké-duel!");
 static const u8 sText_TwoLinkTrainersWantToBattle[] = _("{B_LINK_OPPONENT1_NAME} en {B_LINK_OPPONENT2_NAME}\l dagen je uit voor een Poké-duel!");
@@ -2015,6 +2017,8 @@ void BufferStringBattle(u16 stringID)
                     stringPtr = sText_TwoTrainersWantToBattle;
                 else if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS)
                     stringPtr = sText_TwoTrainersWantToBattle;
+                else if (gTrainerBattleOpponent_A == TRAINER_LEON_VICTORY_ROAD)
+                    stringPtr = sText_LeonWantsToBattle;
                 else
                     stringPtr = sText_Trainer1WantsToBattle;
             }
@@ -2068,7 +2072,12 @@ void BufferStringBattle(u16 stringID)
             else
             {
                 if (!(gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK)))
-                    stringPtr = sText_Trainer1SentOutPkmn;
+                {
+                    if (gTrainerBattleOpponent_A == TRAINER_LEON_VICTORY_ROAD)
+                        stringPtr = sText_LeonSentOutPkmn;
+                    else
+                        stringPtr = sText_Trainer1SentOutPkmn;
+                }
                 else if (gTrainerBattleOpponent_A == TRAINER_UNION_ROOM)
                     stringPtr = sText_Trainer1SentOutPkmn;
                 else

@@ -232,12 +232,16 @@ VictoryRoad_1F_EventScript_LeonDone:
 	end
 
 VictoryRoad_1F_Text_LeonIntro:
-	.string "Weet je nog, op Route 110?\p"
+	.string "Weet je nog, op Route 110?\n"
+	.string "Dit keer stamp ik je plat!\p"
 	.string "Mijn Ralts en Larvitar zijn flink\n"
 	.string "gegroeid. En ik heb er hulp bij!$"
 
 VictoryRoad_1F_Text_LeonDefeat:
-	.string "Jij bent ook flink gegroeid!$"
+	.string "Ik denk dat jullie genoeg geleerd\n"
+	.string "hebben. Ik geef toe, ik heb verloren.$"
 
 VictoryRoad_1F_Text_LeonAfterBattle:
-	.string "Succes in Victory Road!$"
+	.string "Heal nog maar eens, want de trainers\n"
+	.string "in Victory Road zijn echt de beste\l"
+	.string "in Hoenn.$"
