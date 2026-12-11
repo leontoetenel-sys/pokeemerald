@@ -2960,201 +2960,197 @@ Route119_Text_RachelPostBattle:
 	.string "spullen mee dan ik ooit zou dragen.$"
 
 Route120_Text_ColinIntro:
-	.string "Do you have any moves that can strike\n"
-	.string "a flying POKéMON?$"
+	.string "Heb jij aanvallen die een vliegende\n"
+	.string "Pokémon kunnen raken?$"
 
 Route120_Text_ColinDefeat:
-	.string "You soared above me!$"
+	.string "Jij steeg boven me uit!$"
 
 Route120_Text_ColinPostBattle:
-	.string "The move FLY is convenient,\n"
-	.string "don't you think?\p"
-	.string "While the POKéMON is flying,\n"
-	.string "almost no moves can strike it.$"
+	.string "FLY is een handige aanval, hè?\p"
+	.string "Zolang je Pokémon vliegt, kan\n"
+	.string "bijna geen aanval hem raken.$"
 
 Route120_Text_RobertIntro:
-	.string "My POKéMON is strong!\n"
-	.string "How about yours?$"
+	.string "Mijn Pokémon is sterk!\n"
+	.string "Hoe zit het met die van jou?$"
 
 Route120_Text_RobertDefeat:
-	.string "Your POKéMON were stronger…$"
+	.string "Jouw Pokémon waren sterker…$"
 
 Route120_Text_RobertPostBattle:
-	.string "A POKéMON that grows steadily is one\n"
-	.string "you can count on.$"
+	.string "Op een Pokémon die steeds sterker\n"
+	.string "wordt, kun je rekenen.$"
 
 Route120_Text_RobertRegister:
-	.string "You can be counted on to get better.\n"
-	.string "I'd like to register you in my POKéNAV!$"
+	.string "Jij wordt vast nog beter.\n"
+	.string "Ik zet je graag in mijn PokéNav!$"
 
 Route120_Text_RobertRematchIntro:
-	.string "A POKéMON that grows steadily is one\n"
-	.string "you can count on.$"
+	.string "Op een Pokémon die steeds sterker\n"
+	.string "wordt, kun je rekenen.$"
 
 Route120_Text_RobertRematchDefeat:
-	.string "Your POKéMON are seriously strong.$"
+	.string "Jouw Pokémon zijn serieus sterk.$"
 
 Route120_Text_RobertPostRematch:
-	.string "My POKéMON are growing stronger.\n"
-	.string "I have to grow stronger, too.$"
+	.string "Mijn Pokémon worden sterker.\n"
+	.string "Ik moet ook sterker worden.$"
 
 Route120_Text_LorenzoIntro:
-	.string "I'll check your POKéMON and see if\n"
-	.string "they're fit for the outdoors.$"
+	.string "Ik kijk of jouw Pokémon zich\n"
+	.string "in de natuur kunnen redden.$"
 
 Route120_Text_LorenzoDefeat:
-	.string "With POKéMON that strong, you're in\n"
-	.string "no danger of needing rescue!$"
+	.string "Met zulke sterke Pokémon hoef\n"
+	.string "je niet gered te worden!$"
 
 Route120_Text_LorenzoPostBattle:
-	.string "To travel wherever your heart desires\n"
-	.string "with POKéMON…\l"
-	.string "That's the joy of being a TRAINER.$"
+	.string "Met je Pokémon gaan en staan\n"
+	.string "waar je wilt…\l"
+	.string "Dat is zo leuk aan trainer zijn.$"
 
 Route120_Text_JennaIntro:
-	.string "How's your physical fitness?\n"
-	.string "If you're not fit, you could have a\l"
-	.string "rough time in critical situations.$"
+	.string "Hoe is je conditie?\p"
+	.string "Als je niet fit bent, krijg je het\n"
+	.string "in noodsituaties moeilijk.$"
 
 Route120_Text_JennaDefeat:
-	.string "I'm totally fit, but…$"
+	.string "Ik ben hartstikke fit, maar…$"
 
 Route120_Text_JennaPostBattle:
-	.string "Fitness training is in my routine.\n"
-	.string "I always run with my POKéMON.$"
+	.string "Trainen hoort bij mijn vaste ritme.\n"
+	.string "Ik ren altijd met mijn Pokémon.$"
 
 Route120_Text_JeffreyIntro:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Want to battle?$"
+	.string "Zin in een gevecht?$"
 
 Route120_Text_JeffreyDefeat:
-	.string "Lost it…$"
+	.string "Verloren…$"
 
 Route120_Text_JeffreyPostBattle:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "I'll try harder…$"
+	.string "Ik ga beter mijn best doen…$"
 
 Route120_Text_JeffreyRegister:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Do you have a POKéNAV…?$"
+	.string "Heb jij een PokéNav…?$"
 
 Route120_Text_JeffreyRematchIntro:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Want to battle again?$"
+	.string "Nog een keer vechten?$"
 
 Route120_Text_JeffreyRematchDefeat:
 	.string "… … … … … …\n"
-	.string "I lost again…$"
+	.string "Ik heb weer verloren…$"
 
 Route120_Text_JeffreyPostRematch:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "I'll try harder…\l"
-	.string "For my precious BUG POKéMON…$"
+	.string "Ik ga beter mijn best doen…\l"
+	.string "Voor mijn lieve insect-Pokémon…$"
 
 Route120_Text_JenniferIntro:
-	.string "POKéMON have many special abilities.\n"
-	.string "If you want to become a first-class\l"
-	.string "TRAINER, learn about them.$"
+	.string "Pokémon hebben allerlei gaven.\n"
+	.string "Wil je een toptrainer worden?\l"
+	.string "Leer dan wat die gaven doen.$"
 
 Route120_Text_JenniferDefeat:
-	.string "You're obviously thinking.$"
+	.string "Jij denkt duidelijk goed na.$"
 
 Route120_Text_JenniferPostBattle:
-	.string "The special abilities of POKéMON\n"
-	.string "will make battle styles change.$"
+	.string "De gaven van Pokémon kunnen\n"
+	.string "een gevecht heel anders laten lopen.$"
 
 Route120_Text_ChipIntro:
-	.string "Who might you be?\p"
-	.string "Are you perhaps searching for ancient\n"
-	.string "ruins that are rumored to possibly\l"
-	.string "exist according to legend?$"
+	.string "Wie ben jij?\p"
+	.string "Zoek je soms naar de oude ruïnes\n"
+	.string "uit de legende?$"
 
 Route120_Text_ChipDefeat:
-	.string "What a disgraceful setback…$"
+	.string "Wat een pijnlijke nederlaag…$"
 
 Route120_Text_ChipPostBattle:
-	.string "That giant rock… I would like to\n"
-	.string "believe it may indeed contain ancient\l"
-	.string "ruins. But I see no entrance.$"
+	.string "Die enorme rots… Misschien zitten\n"
+	.string "daar echt oude ruïnes in.\l"
+	.string "Maar ik zie geen ingang.$"
 
 Route120_Text_ClarissaIntro:
-	.string "Why am I carrying this parasol?\p"
-	.string "I'll tell you if you can win against me.$"
+	.string "Waarom ik een parasol draag?\p"
+	.string "Ik vertel het je als je wint.$"
 
 Route120_Text_ClarissaDefeat:
-	.string "A parasol can't ward off POKéMON\n"
-	.string "attacks…$"
+	.string "Mijn parasol houdt geen aanvallen\n"
+	.string "van Pokémon tegen…$"
 
 Route120_Text_ClarissaPostBattle:
-	.string "I don't think strong sunlight is good\n"
-	.string "for my POKéMON.\l"
-	.string "So I shield them with my parasol.$"
+	.string "Fel zonlicht lijkt me niet goed\n"
+	.string "voor mijn Pokémon.\p"
+	.string "Met mijn parasol geef ik ze schaduw.$"
 
 Route120_Text_AngelicaIntro:
-	.string "Me, POKéMON, and my parasol…\p"
-	.string "If any one of them is missing,\n"
-	.string "the picture of beauty will be ruined.$"
+	.string "Mijn Pokémon, mijn parasol en ik…\p"
+	.string "Als er één ontbreekt, is\n"
+	.string "het mooie plaatje verpest.$"
 
 Route120_Text_AngelicaDefeat:
-	.string "You've completely ruined my beauty…$"
+	.string "Je hebt mijn mooie plaatje verpest…$"
 
 Route120_Text_AngelicaPostBattle:
-	.string "A parasol wouldn't suit you at all.\p"
-	.string "Why, something like this would only\n"
-	.string "get in your way.$"
+	.string "Een parasol past niet bij je.\p"
+	.string "Zo'n ding zou alleen maar\n"
+	.string "in de weg zitten.$"
 
 Route120_Text_KeigoIntro:
-	.string "I will adopt the movements of POKéMON\n"
-	.string "and create new ninja techniques.$"
+	.string "Ik kijk hoe Pokémon bewegen en\n"
+	.string "bedenk daarmee nieuwe ninjatrucs.$"
 
 Route120_Text_KeigoDefeat:
-	.string "The creation of new ninja techniques\n"
-	.string "is but a distant dream…$"
+	.string "Nieuwe ninjatrucs bedenken\n"
+	.string "blijft voorlopig een droom…$"
 
 Route120_Text_KeigoPostBattle:
-	.string "Perhaps I ought to apprentice under\n"
-	.string "a ninja sensei.$"
+	.string "Misschien moet ik in de leer\n"
+	.string "bij een ninjameester.$"
 
 Route120_Text_RileyIntro:
-	.string "We ninja conceal ourselves under our\n"
-	.string "camouflage cloaks.\l"
-	.string "I bet you didn't know where I was!$"
+	.string "Wij ninja's verstoppen ons onder\n"
+	.string "onze camouflagemantels.\l"
+	.string "Wedden dat je me niet zag?$"
 
 Route120_Text_RileyDefeat:
-	.string "I lost!\n"
-	.string "I should camouflage my shame!$"
+	.string "Ik heb verloren!\n"
+	.string "Ik moet mijn schaamte camoufleren!$"
 
 Route120_Text_RileyPostBattle:
-	.string "Our camouflage cloaks are all\n"
-	.string "handmade.$"
+	.string "We maken al onze mantels met de hand.$"
 
 Route120_Text_CallieIntro:
-	.string "If you don't pay attention,\n"
-	.string "you could get hurt!$"
+	.string "Als je niet oplet, kun je je bezeren!$"
 
 Route120_Text_CallieDefeat:
-	.string "Ouch!\n"
-	.string "I was the one to get hurt.$"
+	.string "Au!\n"
+	.string "Nu ben ik degene die zich bezeert.$"
 
 Route120_Text_CalliePostBattle:
-	.string "I wonder… Should I evolve my POKéMON?\n"
-	.string "They're cute the way they are, though.$"
+	.string "Zal ik mijn Pokémon laten evolueren?\n"
+	.string "Ik vind ze zo ook wel schattig.$"
 
 Route120_Text_LeonelIntro:
-	.string "Your party POKéMON…\n"
-	.string "Do you have different types?$"
+	.string "De Pokémon in jouw team…\n"
+	.string "Hebben ze verschillende types?$"
 
 Route120_Text_LeonelDefeat:
-	.string "I've seen your policy in action!$"
+	.string "Nu heb ik gezien hoe jij het aanpakt!$"
 
 Route120_Text_LeonelPostBattle:
-	.string "I think it's awesome you're so strong\n"
-	.string "battling with your favorite POKéMON.$"
+	.string "Knap dat je zo sterk bent\n"
+	.string "met je favoriete Pokémon.$"
 
 Route121_Text_VanessaIntro:
 	.string "Wil je met mijn prachtige Pokémon\n"

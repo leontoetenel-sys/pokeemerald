@@ -643,7 +643,7 @@
     },
     {
       "id": "MAPSEC_SCORCHED_SLAB",
-      "name": "SCORCHED SLAB",
+      "name": "GEBLAKERDE ROTS",
       "x": 13,
       "y": 0,
       "width": 1,
@@ -667,7 +667,7 @@
     },
     {
       "id": "MAPSEC_ANCIENT_TOMB",
-      "name": "ANCIENT TOMB",
+      "name": "OEROUDE TOMBE",
       "x": 13,
       "y": 2,
       "width": 1,

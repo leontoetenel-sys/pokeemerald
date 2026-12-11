@@ -49,28 +49,28 @@ Route114_Text_FunToThinkAboutBerries:
 	.string "It's fun to think about.$"
 
 Route120_Text_BerriesExpressionOfLoveIsntIt:
-	.string "BERRIES grow by soaking up sunlight.\p"
-	.string "We help the BERRIES grow by watering\n"
-	.string "them regularly.\p"
-	.string "It's an expression of love, isn't it?$"
+	.string "Bessen groeien dankzij zonlicht.\p"
+	.string "We helpen ze door ze geregeld\n"
+	.string "water te geven.\p"
+	.string "Dat is toch een teken van liefde?$"
 
 Route120_Text_YesYouUnderstand:
-	.string "Yes, yes.\n"
-	.string "You understand what I mean.\p"
-	.string "You should take this.$"
+	.string "Ja, precies.\n"
+	.string "Jij begrijpt wat ik bedoel.\p"
+	.string "Neem dit maar aan.$"
 
 Route120_Text_MakeYourOwnImpressions:
-	.string "Oh… But it is important to make your\n"
-	.string "own impressions, I guess…\p"
-	.string "You can have this.$"
+	.string "O… Ik denk dat het ook belangrijk\n"
+	.string "is om je eigen mening te vormen.\p"
+	.string "Hier, dit is voor jou.$"
 
 Route120_Text_BerryIsRareRaiseItWithCare:
-	.string "I think that BERRY is rare.\n"
-	.string "I hope you raise it with loving care.$"
+	.string "Volgens mij is die bes zeldzaam.\n"
+	.string "Verzorg hem met liefde.$"
 
 Route120_Text_IllGetMoreBerriesFromBerryMaster:
-	.string "I'll get more BERRIES from\n"
-	.string "the BERRY MASTER.$"
+	.string "Ik haal wel meer bessen\n"
+	.string "bij de Bessenmeester.$"
 
 LilycoveCity_Text_BerrySuitsYou:
 	.string "When it gets right down to it…\p"

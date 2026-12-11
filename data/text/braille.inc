@@ -111,7 +111,7 @@ IslandCave_Braille_RunLapAroundWall:
 
 AncientTomb_Braille_ShineInTheMiddle:
 	brailleformat 3, 0, 25, 19, 6, 3
-	.braille "THOSE WHO\n"
-	.braille "INHERIT OUR\n"
-	.braille "WILL, SHINE\n"
-	.braille "IN THE MIDDLE.$"
+	.braille "ERF ONZE WIL.\n"
+	.braille "LAAT HET\n"
+	.braille "MIDDEN\n"
+	.braille "SCHITTEREN.$"
