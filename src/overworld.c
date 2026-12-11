@@ -23,6 +23,7 @@
 #include "fldeff.h"
 #include "gpu_regs.h"
 #include "heal_location.h"
+#include "constants/heal_locations.h"
 #include "io_reg.h"
 #include "link.h"
 #include "link_rfu.h"
@@ -664,6 +665,11 @@ void SetWarpDestinationToHealLocation(u8 healLocationId)
 
 void SetWarpDestinationToLastHealLocation(void)
 {
+    // Older saves can still have the Battle Frontier registered as a respawn point.
+    if (gSaveBlock1Ptr->lastHealLocation.mapGroup == MAP_GROUP(MAP_BATTLE_FRONTIER_OUTSIDE_EAST)
+     && gSaveBlock1Ptr->lastHealLocation.mapNum == MAP_NUM(MAP_BATTLE_FRONTIER_OUTSIDE_EAST))
+        SetLastHealLocationWarp(HEAL_LOCATION_SLATEPORT_CITY);
+
     sWarpDestination = gSaveBlock1Ptr->lastHealLocation;
 }
 
