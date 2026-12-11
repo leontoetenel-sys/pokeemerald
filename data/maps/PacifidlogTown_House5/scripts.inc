@@ -20,14 +20,14 @@ PacifidlogTown_House5_EventScript_Gentleman::
 	end
 
 PacifidlogTown_House5_Text_CantSeeMirageIslandToday:
-	.string "Ik zie MIRAGE ISLAND vandaag niet…$"
+	.string "Ik zie Spiegeleiland vandaag niet…$"
 
 PacifidlogTown_House5_Text_CanSeeMirageIslandToday:
 	.string "O! Kijk nou!\n"
-	.string "Vandaag kan ik MIRAGE ISLAND zien!$"
+	.string "Vandaag kan ik Spiegeleiland zien!$"
 
 PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather:
-	.string "MIRAGE ISLAND…\p"
+	.string "Spiegeleiland…\p"
 	.string "Misschien zie je het alleen\n"
 	.string "bij weer dat luchtspiegelingen\l"
 	.string "veroorzaakt.\p"

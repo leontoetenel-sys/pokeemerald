@@ -4272,106 +4272,107 @@ Route128_Text_CarleePostBattle:
 	.string "I need to reapply my sunscreen.$"
 
 Route129_Text_ChaseIntro:
-	.string "This is my first triathlon.\n"
-	.string "I'm all tense and nervous!$"
+	.string "Dit is mijn eerste triatlon.\n"
+	.string "Ik ben hartstikke zenuwachtig!$"
 
 Route129_Text_ChaseDefeat:
 	.string "Wroooaaar!\n"
-	.string "I failed to win!$"
+	.string "Ik heb niet gewonnen!$"
 
 Route129_Text_ChasePostBattle:
-	.string "If I'm all tensed up, I won't be able to\n"
-	.string "give it my all.$"
+	.string "Als ik zo gespannen ben,\n"
+	.string "kan ik niet alles geven.$"
 
 Route129_Text_AllisonIntro:
-	.string "I'm in the middle of a triathlon,\n"
-	.string "but, sure, why don't we battle?$"
+	.string "Ik zit midden in een triatlon,\n"
+	.string "maar vooruit, laten we vechten!$"
 
 Route129_Text_AllisonDefeat:
-	.string "I was sure I'd win!$"
+	.string "Ik wist zeker dat ik zou winnen!$"
 
 Route129_Text_AllisonPostBattle:
-	.string "Do you know what's the greatest thing\n"
-	.string "about triathlons?\p"
-	.string "Testing the limits of your own\n"
-	.string "strength and endurance against\l"
-	.string "Mother Nature!$"
+	.string "Weet je wat het mooiste is\n"
+	.string "aan een triatlon?\p"
+	.string "Dat je tegen de natuur kunt testen\n"
+	.string "hoe sterk je bent en hoe lang\l"
+	.string "je het volhoudt!$"
 
 Route129_Text_ReedIntro:
-	.string "Say hey, hey!\n"
-	.string "Let's get on with it!$"
+	.string "Hé, hé!\n"
+	.string "Kom op, aan de slag!$"
 
 Route129_Text_ReedDefeat:
-	.string "Beat, I'm beaten.\n"
-	.string "That's it, done!$"
+	.string "Verslagen, helemaal verslagen.\n"
+	.string "Klaar, afgelopen!$"
 
 Route129_Text_ReedPostBattle:
-	.string "There's nothing for a loser.\n"
-	.string "Time for me to beat it home.$"
+	.string "Een verliezer heeft hier niks meer\n"
+	.string "te zoeken. Tijd om naar huis te gaan.$"
 
 Route129_Text_TishaIntro:
-	.string "What's the hurry?\n"
-	.string "Let's take it slow and easy.$"
+	.string "Waarom die haast?\n"
+	.string "Laten we het rustig aan doen.$"
 
 Route129_Text_TishaDefeat:
-	.string "Oh, my.\n"
-	.string "I wanted to relax a little more…$"
+	.string "O jee.\n"
+	.string "Ik wilde nog even ontspannen…$"
 
 Route129_Text_TishaPostBattle:
-	.string "Don't you hate making mistakes when\n"
-	.string "you're in a rush?\p"
-	.string "That's why I try to take things\n"
-	.string "slowly.$"
+	.string "Vervelend, hè? Dat je door haast\n"
+	.string "fouten maakt?\p"
+	.string "Daarom doe ik alles liever\n"
+	.string "op mijn gemak.$"
 
 Route129_Text_ClarenceIntro:
-	.string "Surfing isn't as easy as it seems,\n"
-	.string "isn't that right?$"
+	.string "Surfen is lastiger dan het lijkt,\n"
+	.string "vind je niet?$"
 
 Route129_Text_ClarenceDefeat:
-	.string "Winning sure isn't easy.$"
+	.string "Winnen is zeker niet makkelijk.$"
 
 Route129_Text_ClarencePostBattle:
-	.string "You have your sights on the POKéMON\n"
-	.string "LEAGUE? Keep at it!$"
+	.string "Mik je op de Pokémon League?\n"
+	.string "Hou vol!$"
 
 Route130_Text_RodneyIntro:
-	.string "What a surprise! I didn't expect to\n"
-	.string "see a TRAINER out in the sea.\p"
-	.string "I think we should battle!$"
+	.string "Wat een verrassing! Ik had hier\n"
+	.string "op zee geen trainer verwacht.\p"
+	.string "Volgens mij moeten we vechten!$"
 
 Route130_Text_RodneyDefeat:
-	.string "This kid's awfully tough…$"
+	.string "Dit kind is ontzettend sterk…$"
 
 Route130_Text_RodneyPostBattle:
-	.string "Your eyes have that look of someone\n"
-	.string "who's experienced harsh challenges\l"
-	.string "and won. It suits you well!$"
+	.string "Aan je blik zie ik dat je zware\n"
+	.string "beproevingen hebt doorstaan.\l"
+	.string "Dat staat je goed!$"
 
 Route130_Text_KatieIntro:
-	.string "In the deep blue sea,\n"
-	.string "my shattered blue heart finds\l"
-	.string "comfort among waves.$"
+	.string "In de diepblauwe zee\n"
+	.string "vindt mijn gebroken hart\l"
+	.string "troost tussen de golven.$"
 
 Route130_Text_KatieDefeat:
-	.string "Like the vast blue sea,\n"
-	.string "the world of POKéMON spans\l"
-	.string "depths beyond belief.$"
+	.string "Net als de wijde zee\n"
+	.string "kent de wereld van Pokémon\l"
+	.string "onvoorstelbare diepten.$"
 
 Route130_Text_KatiePostBattle:
-	.string "The world's children dream\n"
-	.string "of one day becoming\l"
-	.string "the POKéMON CHAMPION.$"
+	.string "Kinderen overal ter wereld dromen\n"
+	.string "ervan ooit Pokémon-kampioen\l"
+	.string "te worden.$"
 
 Route130_Text_SantiagoIntro:
-	.string "Floating on the open sea like this…\n"
-	.string "It's peaceful.$"
+	.string "Zo dobberen op open zee…\n"
+	.string "Wat een rust.$"
 
 Route130_Text_SantiagoDefeat:
-	.string "I needed to be a little less peaceful!$"
+	.string "Ik had iets minder rustig\n"
+	.string "moeten zijn!$"
 
 Route130_Text_SantiagoPostBattle:
-	.string "Swimming and battling like this…\n"
-	.string "I'm one happy guy…$"
+	.string "Zo zwemmen en vechten…\n"
+	.string "Daar word ik gelukkig van…$"
 
 Route131_Text_RichardIntro:
 	.string "De zee krioelt van de Pokémon.\n"
