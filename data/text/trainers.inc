@@ -432,111 +432,108 @@ Route104_Text_DarianPostBattle:
 	.string "to your name, do you?$"
 
 Route105_Text_FosterIntro:
-	.string "There's supposed to be a mystical\n"
-	.string "rock around here.\l"
-	.string "Do you know anything about it?$"
+	.string "Hier zou een geheimzinnige rots zijn.\n"
+	.string "Weet jij daar iets van?$"
 
 Route105_Text_FosterDefeated:
-	.string "I was thinking too much about that\n"
-	.string "rock, while my POKéMON remained weak…$"
+	.string "Ik dacht alleen maar aan die rots.\n"
+	.string "Mijn POKéMON zijn nog te zwak…$"
 
 Route105_Text_FosterPostBattle:
-	.string "I can spend hours and hours staring\n"
-	.string "at a nice rock without growing bored.$"
+	.string "Ik kan uren naar een mooie rots\n"
+	.string "kijken zonder me te vervelen.$"
 
 Route105_Text_LuisIntro:
-	.string "Whew! I was worried that a kid was\n"
-	.string "drowning when I saw you.\p"
-	.string "You seem to be okay, so what do you\n"
-	.string "say to a battle?$"
+	.string "Oef! Ik dacht even dat je aan het\n"
+	.string "verdrinken was.\p"
+	.string "Je lijkt in orde. Zin in een gevecht?$"
 
 Route105_Text_LuisDefeated:
-	.string "Glub… Glub…$"
+	.string "Blub… Blub…$"
 
 Route105_Text_LuisPostBattle:
-	.string "If you are drowning, the signal is to\n"
-	.string "wave one arm toward the beach.$"
+	.string "Als je dreigt te verdrinken, zwaai\n"
+	.string "dan met één arm naar het strand.$"
 
 Route105_Text_DominikIntro:
-	.string "Swimming the deep blue sea…\n"
-	.string "It feels the greatest!$"
+	.string "Zwemmen in de diepblauwe zee…\n"
+	.string "Heerlijk is dat!$"
 
 Route105_Text_DominikDefeated:
-	.string "I lost…\n"
-	.string "Now I'm feeling blue…$"
+	.string "Ik heb verloren…\n"
+	.string "Nu ben ik zelf zo blauw als de zee…$"
 
 Route105_Text_DominikPostBattle:
-	.string "Why is the sea blue?\p"
-	.string "I learned about that at the MUSEUM in\n"
-	.string "SLATEPORT, but I forgot.$"
+	.string "Waarom is de zee blauw?\p"
+	.string "Ik heb het in het museum in\n"
+	.string "SLATEPORT geleerd. Ik ben het kwijt.$"
 
 Route105_Text_BeverlyIntro:
-	.string "My body feels lighter in the water.\n"
-	.string "It's as if I've gotten slimmer!$"
+	.string "In het water voel ik me lichter.\n"
+	.string "Het lijkt wel alsof ik slanker ben!$"
 
 Route105_Text_BeverlyDefeated:
-	.string "I'm floating…$"
+	.string "Ik blijf maar drijven…$"
 
 Route105_Text_PostBattle:
-	.string "Your body weight is reduced to just\n"
-	.string "one tenth in the water.\p"
-	.string "That would make me…\n"
-	.string "Whoops! I'm not telling you my weight!$"
+	.string "In het water voel je maar een tiende\n"
+	.string "van je gewicht.\p"
+	.string "Dan zou ik dus…\n"
+	.string "Oeps! Ik zeg niet wat ik weeg!$"
 
 Route105_Text_ImaniIntro:
-	.string "The blue, blue sky…\n"
-	.string "The vast sea…\l"
-	.string "It's so peaceful…$"
+	.string "Die helderblauwe lucht…\n"
+	.string "Die eindeloze zee…\l"
+	.string "Wat is het hier rustig…$"
 
 Route105_Text_ImaniDefeated:
-	.string "I lost while I was lounging!$"
+	.string "Ik was aan het luieren en verloor!$"
 
 Route105_Text_ImaniPostBattle:
-	.string "I want to be told I'm relaxing to be\n"
-	.string "with. Giggle.$"
+	.string "Ik hoop dat mensen rustig worden\n"
+	.string "als ze bij me zijn. Hihi.$"
 
 Route105_Text_AndresIntro:
-	.string "I'm convinced that the sea keeps\n"
-	.string "secrets from us.$"
+	.string "Ik weet zeker dat de zee geheimen\n"
+	.string "voor ons bewaart.$"
 
 Route105_Text_AndresDefeated:
-	.string "Yes…\n"
-	.string "I am no good at battling…$"
+	.string "Tja…\n"
+	.string "Ik ben niet goed in vechten…$"
 
 Route105_Text_AndresPostBattle:
-	.string "I'm sure there are many secrets to be\n"
-	.string "discovered in the world's seas.\p"
-	.string "I mean to find them all!$"
+	.string "De zeeën zitten vol geheimen die\n"
+	.string "nog niemand heeft ontdekt.\p"
+	.string "Ik ga ze allemaal vinden!$"
 
 Route105_Text_AndresRegister:
-	.string "Huh? I'm so weak, but you're willing\n"
-	.string "to register me in your POKéNAV?$"
+	.string "Hè? Ik ben zo zwak en toch wil je\n"
+	.string "me aan je POKéNAV toevoegen?$"
 
 Route105_Text_AndresRematchIntro:
-	.string "I've told you that I'm weak…\n"
-	.string "Are you sure you want to do this?$"
+	.string "Ik zei toch dat ik zwak ben…\n"
+	.string "Weet je zeker dat je wilt vechten?$"
 
 Route105_Text_AndresRematchDefeated:
-	.string "Yes…\n"
-	.string "I didn't think I could win.$"
+	.string "Tja…\n"
+	.string "Ik dacht al dat ik niet zou winnen.$"
 
 Route105_Text_AndresRematchPostBattle:
-	.string "I may be weak at battling, but my\n"
-	.string "drive to explore can't be bested.\p"
-	.string "I will travel the seas all around\n"
-	.string "the world!$"
+	.string "Ik ben misschien een zwakke trainer,\n"
+	.string "maar niemand is zo nieuwsgierig.\p"
+	.string "Ik ga alle wereldzeeën over!$"
 
 Route105_Text_JosueIntro:
-	.string "I'm exhausted from swimming.\n"
-	.string "I'm just not used to it.\p"
-	.string "I need a battle for a change of pace!$"
+	.string "Ik ben kapot van het zwemmen.\n"
+	.string "Ik ben het gewoon niet gewend.\p"
+	.string "Een gevecht voor de afwisseling!$"
 
 Route105_Text_JosueDefeated:
-	.string "I lost because I battled at sea.$"
+	.string "Ik verloor omdat ik op zee vocht.$"
 
 Route105_Text_JosuePostBattle:
-	.string "Yeah, for me, the sky is a much better\n"
-	.string "match than the sea.$"
+	.string "Ja, de lucht ligt me toch echt\n"
+	.string "een stuk beter dan de zee.$"
 
 Route106_Text_ElliotIntro:
 	.string "Which do you prefer, fishing in the\n"

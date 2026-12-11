@@ -910,7 +910,7 @@ gText_DoorOpenedFarAway::
 	.string "somewhere far away.$"
 
 gText_BigHoleInTheWall::
-	.string "There is a big hole in the wall.$"
+	.string "Er zit een groot gat in de muur.$"
 
 gText_SorryWirelessClubAdjustments::
 	.string "I'm terribly sorry.\n"
@@ -949,7 +949,7 @@ gText_Sudowoodo_Attacked::
 	.string "The weird tree attacked!$"
 
 gText_LegendaryFlewAway::
-	.string "The {STR_VAR_1} flew away!$"
+	.string "{STR_VAR_1} is weggevlogen!$"
 
 	.include "data/text/pc_transfer.inc"
 	.include "data/text/questionnaire.inc"

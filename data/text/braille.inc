@@ -104,10 +104,10 @@ DesertRuins_Braille_UseRockSmash:
 
 IslandCave_Braille_RunLapAroundWall:
 	brailleformat 5, 0, 25, 19, 8, 3
-	.braille "STAY CLOSE\n"
-	.braille "TO THE WALL.\n"
-	.braille "RUN AROUND\n"
-	.braille "ONE LAP.$"
+	.braille "REN EEN\n"
+	.braille "RONDJE.\n"
+	.braille "BLIJF DICHT\n"
+	.braille "BIJ DE MUUR.$"
 
 AncientTomb_Braille_ShineInTheMiddle:
 	brailleformat 3, 0, 25, 19, 6, 3
