@@ -12521,6 +12521,6 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeonVictoryRoad[] = {
     .iv = 100,
     .lvl = 55,
     .species = SPECIES_TYRANITAR,
-    .moves = {MOVE_EARTHQUAKE, MOVE_RADIOACTIVE_BEAM, MOVE_ROCK_SLIDE, MOVE_FLAMETHROWER}
+    .moves = {MOVE_EARTHQUAKE, MOVE_RADIOACTIVE_BEAM, MOVE_CRUNCH, MOVE_ROCK_SLIDE}
     }
 };
