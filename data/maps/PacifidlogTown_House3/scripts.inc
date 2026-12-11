@@ -49,39 +49,38 @@ PacifidlogTown_House3_EventScript_Girl::
 	end
 
 PacifidlogTown_House3_Text_WillingToTradeIt:
-	.string "Check out this {STR_VAR_2}!\p"
-	.string "It's the {STR_VAR_2} that I caught\n"
-	.string "yesterday to celebrate my birthday!\p"
-	.string "Oh, I can see that you want it!\n"
-	.string "After all, it's priceless!\p"
-	.string "I'll tell you what. I might be willing\n"
-	.string "to trade it for a {STR_VAR_1}.$"
+	.string "Kijk eens naar deze {STR_VAR_2}!\p"
+	.string "Ik heb hem gisteren gevangen\n"
+	.string "om mijn verjaardag te vieren!\p"
+	.string "O, ik zie dat jij hem graag wilt!\n"
+	.string "Hij is dan ook onbetaalbaar.\p"
+	.string "Weet je wat? Misschien wil ik\n"
+	.string "hem wel ruilen voor een {STR_VAR_1}.$"
 
 PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou:
-	.string "Oh, so this is a {STR_VAR_1}?\p"
-	.string "It's sort of like a {STR_VAR_2},\n"
-	.string "and yet it's subtly different.\p"
-	.string "Thank you!$"
+	.string "O, dus dit is een {STR_VAR_1}?\p"
+	.string "Hij lijkt op {STR_VAR_2},\n"
+	.string "maar toch is hij net anders.\p"
+	.string "Bedankt!$"
 
 PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon:
-	.string "No, no, no! I won't accept any\n"
-	.string "less than a real {STR_VAR_1}!$"
+	.string "Nee, nee! Ik wil alleen\n"
+	.string "een echte {STR_VAR_1}!$"
 
 PacifidlogTown_House3_Text_NotDesperateOrAnything:
-	.string "Oh, so you're not going to go through\n"
-	.string "with this?\p"
-	.string "That's cool. I'm not desperate to make\n"
-	.string "a trade or anything.$"
+	.string "O, gaat de ruil niet door?\p"
+	.string "Prima hoor. Ik hoef niet per se\n"
+	.string "te ruilen.$"
 
 PacifidlogTown_House3_Text_ReallyWantedToGetBagon:
-	.string "I know I could go looking for one\n"
-	.string "on my own, but…\p"
-	.string "But I really wanted to get a BAGON\n"
-	.string "that another TRAINER caught…$"
+	.string "Ik kan natuurlijk zelf op zoek\n"
+	.string "gaan, maar…\p"
+	.string "Ik wilde juist graag een BAGON\n"
+	.string "die een andere trainer had gevangen.$"
 
 PacifidlogTown_House3_Text_IsThatAPokedex:
-	.string "Is that a POKéDEX?\p"
-	.string "Did you get to meet a lot of different\n"
-	.string "POKéMON?\p"
-	.string "I wish I was like you.$"
+	.string "Is dat een Pokédex?\p"
+	.string "Heb je veel verschillende\n"
+	.string "Pokémon ontmoet?\p"
+	.string "Ik wou dat ik zoals jij was.$"
 
