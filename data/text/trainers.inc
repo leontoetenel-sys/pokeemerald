@@ -536,68 +536,65 @@ Route105_Text_JosuePostBattle:
 	.string "een stuk beter dan de zee.$"
 
 Route106_Text_ElliotIntro:
-	.string "Which do you prefer, fishing in the\n"
-	.string "sea or a stream?$"
+	.string "Waar vis jij het liefst? In zee\n"
+	.string "of in een beek?$"
 
 Route106_Text_ElliotDefeated:
-	.string "Like in deep-sea fishing, I lost\n"
-	.string "spectacularly!$"
+	.string "Ik ga spectaculair ten onder!$"
 
 Route106_Text_ElliotPostBattle:
-	.string "Fishing is the greatest whether it's\n"
-	.string "in the sea or a stream.\l"
-	.string "You agree with me, right?$"
+	.string "Vissen is heerlijk, of je nou in zee\n"
+	.string "of in een beek vist.\l"
+	.string "Vind jij ook, toch?$"
 
 Route106_Text_ElliotRegister:
-	.string "Fishing's great, but so is battling.\n"
-	.string "If you don't mind, can we meet again?$"
+	.string "Vissen is leuk, maar vechten ook.\n"
+	.string "Zullen we nog eens afspreken?$"
 
 Route106_Text_ElliotRematchIntro:
-	.string "I caught a bunch of POKéMON fishing.\n"
-	.string "I'll show you an impressive battle!$"
+	.string "Ik heb veel POKéMON opgevist.\n"
+	.string "Ik laat je eens wat zien!$"
 
 Route106_Text_ElliotRematchDefeated:
-	.string "I lost again spectacularly!$"
+	.string "Ik ga alweer spectaculair ten onder!$"
 
 Route106_Text_ElliotRematchPostBattle:
-	.string "Win or lose, POKéMON are the greatest!\n"
-	.string "You agree with me, right?$"
+	.string "Winnen of verliezen, POKéMON zijn\n"
+	.string "geweldig! Vind jij ook, toch?$"
 
 Route106_Text_NedIntro:
-	.string "What do people do if they need to go\n"
-	.string "to a washroom?\p"
-	.string "What if my ROD hooks a big one while\n"
-	.string "I'm in the washroom? I just can't go…$"
+	.string "Wat doe je als je naar de wc moet?\p"
+	.string "Straks bijt er een kanjer terwijl\n"
+	.string "ik op de wc zit. Ik blijf hier…$"
 
 Route106_Text_NedDefeated:
-	.string "I lost because I'm trying to not go\n"
-	.string "to the washroom…$"
+	.string "Ik verloor omdat ik zo nodig naar\n"
+	.string "de wc moet…$"
 
 Route106_Text_NedPostBattle:
-	.string "Oh, no! I've got this feeling I'll hook\n"
-	.string "a big one!$"
+	.string "O nee! Ik voel het al. Straks\n"
+	.string "vang ik een kanjer!$"
 
 Route106_Text_DouglasIntro:
-	.string "Hahahah! I'm a lousy runner, but in\n"
-	.string "the water you can't catch me!$"
+	.string "Hahaha! Ik kan niet hardlopen,\n"
+	.string "maar in het water pak je me niet!$"
 
 Route106_Text_DouglasDefeated:
-	.string "I give up!$"
+	.string "Ik geef me over!$"
 
 Route106_Text_DouglasPostBattle:
-	.string "I wouldn't lose in a swim race…$"
+	.string "Met wedstrijdzwemmen win ik wel…$"
 
 Route106_Text_KylaIntro:
-	.string "The sea is my backyard. I'm not going\n"
-	.string "to take it easy because you're a kid!$"
+	.string "De zee is mijn achtertuin. Ik spaar\n"
+	.string "je echt niet omdat je een kind bent!$"
 
 Route106_Text_KylaDefeated:
-	.string "Did you take it easy on me by any\n"
-	.string "chance?$"
+	.string "Heb jij me soms gespaard?$"
 
 Route106_Text_KylaPostBattle:
-	.string "Drifting along with the waves…\n"
-	.string "I love it! Why don't you give it a try?$"
+	.string "Lekker dobberen op de golven…\n"
+	.string "Heerlijk! Probeer het ook eens!$"
 
 Route107_Text_DarrinIntro:
 	.string "Gaap...\p"
