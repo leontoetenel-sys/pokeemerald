@@ -4491,104 +4491,104 @@ Route131_Text_KevinPostBattle:
 	.string "Hahaha!$"
 
 Route132_Text_GilbertIntro:
-	.string "I used to catch colds all the time as\n"
-	.string "a kid, but I became totally fit after\l"
-	.string "I started swimming.$"
+	.string "Als kind was ik altijd verkouden.\n"
+	.string "Sinds ik zwem, ben ik topfit.$"
 
 Route132_Text_GilbertDefeat:
-	.string "I crave more power…$"
+	.string "Ik wil nog sterker worden…$"
 
 Route132_Text_GilbertPostBattle:
-	.string "TRAINERS travel the fields and\n"
-	.string "mountains, so they must be fit, too.$"
+	.string "Trainers trekken door velden en\n"
+	.string "bergen. Die moeten ook fit zijn.$"
 
 Route132_Text_DanaIntro:
-	.string "I try not to swim where the currents\n"
-	.string "are too strong.$"
+	.string "Ik zwem liever niet op plekken\n"
+	.string "waar de stroming te sterk is.$"
 
 Route132_Text_DanaDefeat:
-	.string "Oh, please, no!$"
+	.string "O nee, alsjeblieft!$"
 
 Route132_Text_DanaPostBattle:
-	.string "If I get swept away, I'll lose all my\n"
-	.string "sense of place…$"
+	.string "Als de stroming me meesleurt,\n"
+	.string "weet ik straks niet meer waar ik ben.$"
 
 Route132_Text_RonaldIntro:
-	.string "Win or lose, you'll never know until\n"
-	.string "you try!$"
+	.string "Of je wint of verliest, weet je\n"
+	.string "pas als je het probeert!$"
 
 Route132_Text_RonaldDefeat:
 	.string "Waah!\n"
-	.string "I sank in defeat!$"
+	.string "Ik ben roemloos ten onder gegaan!$"
 
 Route132_Text_RonaldPostBattle:
-	.string "I never battle when I know I'll win.\n"
-	.string "I like to battle at the razor's edge of\l"
-	.string "victory and defeat!$"
+	.string "Ik vecht nooit als ik al weet\n"
+	.string "dat ik ga winnen.\p"
+	.string "Ik hou van gevechten waarbij\n"
+	.string "het alle kanten op kan!$"
 
 Route132_Text_KiyoIntro:
-	.string "I contemplate POKéMON 24 hours a day.\n"
-	.string "How could you possibly beat me?$"
+	.string "Ik denk dag en nacht aan Pokémon.\n"
+	.string "Hoe zou jij mij kunnen verslaan?$"
 
 Route132_Text_KiyoDefeat:
-	.string "I lose.\n"
-	.string "I will concede defeat.$"
+	.string "Ik heb verloren.\n"
+	.string "Ik geef me gewonnen.$"
 
 Route132_Text_KiyoPostBattle:
-	.string "Urggh…\n"
-	.string "You're a POKéMON fanatic, aren't you?\p"
-	.string "You must contemplate POKéMON 24 hours\n"
-	.string "a day, don't you?$"
+	.string "Urgh…\n"
+	.string "Jij bent dol op Pokémon, hè?\p"
+	.string "Jij denkt zeker ook dag en nacht\n"
+	.string "aan Pokémon?$"
 
 Route132_Text_MakaylaIntro:
-	.string "I'm always with my husband,\n"
-	.string "but I can win even without him.$"
+	.string "Ik ben altijd samen met mijn man,\n"
+	.string "maar ik kan ook zonder hem winnen.$"
 
 Route132_Text_MakaylaDefeat:
-	.string "Oh, I guess I wasn't good enough.$"
+	.string "O, ik was blijkbaar niet goed genoeg.$"
 
 Route132_Text_MakaylaPostBattle:
-	.string "That young man over there looks just\n"
-	.string "like my husband when he was young.\p"
-	.string "He's making me blush!$"
+	.string "Die jongeman daar lijkt sprekend\n"
+	.string "op mijn man toen die jong was.\p"
+	.string "Ik krijg er rode wangen van!$"
 
 Route132_Text_JonathanIntro:
-	.string "Someone's been watching me intently.\n"
-	.string "Was it you?$"
+	.string "Iemand zit me al een tijdje aan\n"
+	.string "te staren. Was jij dat?$"
 
 Route132_Text_JonathanDefeat:
-	.string "Wow!\n"
-	.string "That's pretty strong, all right!$"
+	.string "Wauw!\n"
+	.string "Jij bent behoorlijk sterk!$"
 
 Route132_Text_JonathanPostBattle:
-	.string "I can't shake this feeling that\n"
-	.string "someone's watching me.\p"
-	.string "I can't concentrate!$"
+	.string "Ik blijf het gevoel houden\n"
+	.string "dat iemand naar me kijkt.\p"
+	.string "Ik kan me niet concentreren!$"
 
 Route132_Text_PaxtonIntro:
-	.string "Now where could my wife have gone?\n"
-	.string "I'm always with her.\l"
-	.string "I wonder if I can win on my own.$"
+	.string "Waar is mijn vrouw toch gebleven?\n"
+	.string "Normaal zijn we altijd samen.\l"
+	.string "Zou ik in mijn eentje kunnen winnen?$"
 
 Route132_Text_PaxtonDefeat:
-	.string "Ah, I see that I couldn't manage\n"
-	.string "to win on my own after all.$"
+	.string "Ah, in mijn eentje lukt het\n"
+	.string "dus toch niet.$"
 
 Route132_Text_PaxtonPostBattle:
-	.string "My wife must be looking for me.\n"
-	.string "I'd best go find her right away.$"
+	.string "Mijn vrouw zoekt me vast.\n"
+	.string "Ik kan haar maar beter gaan zoeken.$"
 
 Route132_Text_DarcyIntro:
-	.string "I liked training here by myself.\n"
-	.string "It's awful that all these people came!$"
+	.string "Ik trainde hier graag alleen.\n"
+	.string "Balen dat er nu zo veel mensen zijn!$"
 
 Route132_Text_DarcyDefeat:
-	.string "Okay! I won't complain about other\n"
-	.string "people being here.$"
+	.string "Goed dan! Ik zal niet meer klagen\n"
+	.string "dat er andere mensen zijn.$"
 
 Route132_Text_DarcyPostBattle:
-	.string "I suppose I can partner up with that\n"
-	.string "old man and challenge that other team.$"
+	.string "Misschien kan ik met die oude man\n"
+	.string "dat andere duo uitdagen.$"
 
 Route133_Text_FranklinIntro:
 	.string "Heeft de stroming jou ook hierheen\n"
