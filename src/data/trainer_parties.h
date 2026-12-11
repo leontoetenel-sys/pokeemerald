@@ -4066,19 +4066,19 @@ static const struct TrainerMonItemDefaultMoves sParty_Bethany[] = {
     .iv = 100,
     .lvl = 38,
     .species = SPECIES_AZUMARILL,
-    .heldItem = ITEM_ORAN_BERRY
+    .heldItem = ITEM_SITRUS_BERRY
     },
     {
     .iv = 100,
     .lvl = 38,
     .species = SPECIES_SWAMPERT,
-    .heldItem = ITEM_ORAN_BERRY
+    .heldItem = ITEM_LUM_BERRY
     },
     {
     .iv = 100,
     .lvl = 42,
     .species = SPECIES_VAPOREON,
-    .heldItem = ITEM_ORAN_BERRY
+    .heldItem = ITEM_LEFTOVERS
     }
 };
 
@@ -5284,21 +5284,24 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Phil[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_Jared[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_Jared[] = {
     {
     .iv = 100,
     .lvl = 31,
-    .species = SPECIES_SWELLOW,
+    .species = SPECIES_TROPIUS,
+    .moves = {MOVE_AERIAL_ACE, MOVE_MAGICAL_LEAF, MOVE_EARTHQUAKE, MOVE_STOMP}
     },
     {
     .iv = 100,
     .lvl = 31,
     .species = SPECIES_DUSTOX,
+    .moves = {MOVE_MOONLIGHT, MOVE_PSYCHIC, MOVE_WHIRLWIND, MOVE_LIGHT_SCREEN}
     },
     {
     .iv = 100,
     .lvl = 35,
     .species = SPECIES_GYARADOS,
+    .moves = {MOVE_BITE, MOVE_DRAGON_RAGE, MOVE_LEER, MOVE_TWISTER}
     }
 };
 
@@ -12492,5 +12495,23 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MayLinkPlaceholder[] = {
     .iv = 0,
     .lvl = 5,
     .species = SPECIES_KYOGRE,
+    }
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_LeonVictoryRoad[] = {
+    {
+    .iv = 100,
+    .lvl = 45,
+    .species = SPECIES_BRELOOM,
+    },
+    {
+    .iv = 100,
+    .lvl = 46,
+    .species = SPECIES_GARDEVOIR,
+    },
+    {
+    .iv = 100,
+    .lvl = 47,
+    .species = SPECIES_PUPITAR,
     }
 };

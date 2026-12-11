@@ -213,3 +213,31 @@ VictoryRoad_1F_Text_KatelynnDefeat:
 VictoryRoad_1F_Text_KatelynnPostBattle:
 	.string "Humph, go right on ahead.\n"
 	.string "See if I care.$"
+
+VictoryRoad_1F_EventScript_LeonTrigger::
+	setvar VAR_TEMP_2, 1
+	goto_if_defeated TRAINER_LEON_VICTORY_ROAD, VictoryRoad_1F_EventScript_LeonDone
+	goto VictoryRoad_1F_EventScript_Leon
+
+VictoryRoad_1F_EventScript_Leon::
+	lockall
+	goto_if_defeated TRAINER_LEON_VICTORY_ROAD, VictoryRoad_1F_EventScript_LeonAfterBattle
+	msgbox VictoryRoad_1F_Text_LeonIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_LEON_VICTORY_ROAD, VictoryRoad_1F_Text_LeonDefeat
+	setvar VAR_TEMP_2, 1
+VictoryRoad_1F_EventScript_LeonAfterBattle:
+	msgbox VictoryRoad_1F_Text_LeonAfterBattle, MSGBOX_DEFAULT
+	releaseall
+VictoryRoad_1F_EventScript_LeonDone:
+	end
+
+VictoryRoad_1F_Text_LeonIntro:
+	.string "Weet je nog, op Route 110?\p"
+	.string "Mijn Ralts en Larvitar zijn flink\n"
+	.string "gegroeid. En ik heb er hulp bij!$"
+
+VictoryRoad_1F_Text_LeonDefeat:
+	.string "Jij bent ook flink gegroeid!$"
+
+VictoryRoad_1F_Text_LeonAfterBattle:
+	.string "Succes in Victory Road!$"
