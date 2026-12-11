@@ -107,54 +107,55 @@ AquaHideout_B1F_EventScript_Grunt7::
 	end
 
 AquaHideout_B1F_Text_Grunt2Intro:
-	.string "If you want to know the secret about\n"
-	.string "our HIDEOUT, you have me to beat!$"
+	.string "Wil je het geheim van onze\n"
+	.string "schuilplaats weten? Versla mij dan!$"
 
 AquaHideout_B1F_Text_Grunt2Defeat:
-	.string "I can't win at all…$"
+	.string "Ik maak geen schijn van kans…$"
 
 AquaHideout_B1F_Text_Grunt2PostBattle:
-	.string "Our HIDEOUT's secret?\p"
-	.string "Well, let's just say…\n"
-	.string "There's a submarine at the far end!\p"
-	.string "But, by now…\n"
-	.string "Kekekeke…$"
+	.string "Het geheim van onze schuilplaats?\p"
+	.string "Nou, vooruit… Helemaal achterin\n"
+	.string "ligt een onderzeeër!\p"
+	.string "Maar inmiddels…\n"
+	.string "Hehehe…$"
 
 AquaHideout_B1F_Text_Grunt3Intro:
-	.string "Fuel supply loaded A-OK!\n"
-	.string "In-cruise snacks loaded A-OK!\p"
-	.string "Nothing left to do but KO a pesky\n"
-	.string "meddler!$"
+	.string "Brandstof geladen. Check!\n"
+	.string "Snacks voor onderweg. Check!\p"
+	.string "Nu alleen nog een bemoeial\n"
+	.string "uitschakelen!$"
 
 AquaHideout_B1F_Text_Grunt3Defeat:
-	.string "I took a serious licking!$"
+	.string "Ik heb er flink van langs gekregen!$"
 
 AquaHideout_B1F_Text_Grunt3PostBattle:
-	.string "Humph!\n"
-	.string "This was supposed to happen!\p"
-	.string "My mission was to just hold you up!$"
+	.string "Tss!\n"
+	.string "Dit hoorde zo te gaan!\p"
+	.string "Ik moest je alleen ophouden!$"
 
 AquaHideout_B1F_Text_Grunt5Intro:
-	.string "Yawn… Keeping watch over the\n"
-	.string "HIDEOUT bores me. I'll take you on.$"
+	.string "Gaaap… Op wacht staan is saai.\n"
+	.string "Kom maar op.$"
 
 AquaHideout_B1F_Text_Grunt5Defeat:
-	.string "Yawn…\n"
-	.string "Oh, I lost…$"
+	.string "Gaaap…\n"
+	.string "O, ik heb verloren…$"
 
 AquaHideout_B1F_Text_Grunt5PostBattle:
-	.string "If you scurry too much, other TEAM\n"
-	.string "AQUA members might get you.$"
+	.string "Als je te veel rondrent, krijgen\n"
+	.string "de andere leden je misschien te\l"
+	.string "pakken.$"
 
 AquaHideout_B1F_Text_Grunt7Intro:
-	.string "Hey!\n"
-	.string "You there!\p"
-	.string "Which do you think is cooler?\n"
-	.string "TEAM AQUA's uniform or TEAM MAGMA's?$"
+	.string "Hé! Jij daar!\p"
+	.string "Welk uniform is cooler, dat van\n"
+	.string "Team Aqua of dat van Team Magma?$"
 
 AquaHideout_B1F_Text_Grunt7Defeat:
-	.string "I lost in a cool way…$"
+	.string "Ik verloor tenminste op een\n"
+	.string "coole manier…$"
 
 AquaHideout_B1F_Text_Grunt7PostBattle:
-	.string "If you have a cool uniform, you look\n"
-	.string "good even in a loss, don't you think?$"
+	.string "Met een cool uniform zie je er\n"
+	.string "zelfs als verliezer goed uit, toch?$"

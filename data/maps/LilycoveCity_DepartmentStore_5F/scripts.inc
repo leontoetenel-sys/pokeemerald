@@ -141,19 +141,20 @@ LilycoveCity_DepartmentStore_5F_EventScript_LittleGirl::
 	end
 
 LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
-	.string "This place is full of cute DOLLS.\p"
-	.string "I should buy some for me, instead of\n"
-	.string "just for my children.$"
+	.string "Hier staan overal schattige poppen.\p"
+	.string "Ik koop er eens een paar voor\n"
+	.string "mezelf, niet alleen voor de kinderen.$"
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
-	.string "I'm not big enough to raise POKéMON,\n"
-	.string "so I'm getting a cute DOLL instead.$"
+	.string "Ik ben te klein om een Pokémon\n"
+	.string "te trainen, dus krijg ik een\l"
+	.string "schattige pop.$"
 
 LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:
-	.string "They sell many cute MATS here.\p"
-	.string "I wonder which one I should get?\n"
-	.string "Maybe I'll buy them all…$"
+	.string "Ze verkopen hier leuke matten.\p"
+	.string "Welke zal ik nemen?\n"
+	.string "Misschien koop ik ze allemaal…$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather:
-	.string "I think they closed the rooftop\n"
-	.string "because the weather is wild today.$"
+	.string "Het dakterras is denk ik dicht\n"
+	.string "omdat het zo hard waait vandaag.$"

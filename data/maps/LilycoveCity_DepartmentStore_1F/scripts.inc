@@ -137,45 +137,45 @@ LilycoveCity_DepartmentStore_1F_EventScript_FloorNamesSign::
 	end
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
-	.string "Welcome to LILYCOVE DEPARTMENT STORE.$"
+	.string "Welkom in het warenhuis van LILYCOVE.$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
-	.string "Whenever I come to the DEPARTMENT\n"
-	.string "STORE, I always end up buying all sorts\l"
-	.string "of things because it's so fun.$"
+	.string "In dit warenhuis koop ik altijd\n"
+	.string "van alles, gewoon omdat het\l"
+	.string "zo leuk is.$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
-	.string "Today, my mom is going to buy me some\n"
-	.string "nice furniture.$"
+	.string "Mama koopt vandaag mooie meubels\n"
+	.string "voor me.$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
-	.string "I'm buying something for my AZUMARILL\n"
-	.string "as a reward for winning a CONTEST.$"
+	.string "Mijn AZUMARILL heeft een concours\n"
+	.string "gewonnen. Ik koop iets als beloning.$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill:
 	.string "AZUMARILL: Maririroo!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "1F: SERVICE COUNTER\n"
-	.string "    LOTTERY CORNER\p"
-	.string "2F: TRAINER'S ZONE\p"
-	.string "3F: BATTLE COLLECTION\p"
-	.string "4F: TM CORNER\p"
-	.string "5F: POKé DOLL FLOOR\p"
-	.string "ROOFTOP: ROOFTOP PLAZA$"
+	.string "1F: SERVICEBALIE\n"
+	.string "    LOTERIJ\p"
+	.string "2F: TRAINERSAFDELING\p"
+	.string "3F: GEVECHTSARTIKELEN\p"
+	.string "4F: TM-AFDELING\p"
+	.string "5F: POKéMON-POPPEN\p"
+	.string "DAK: DAKTERRAS$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "Wireless Communication is a\n"
-	.string "lot of fun, isn't it?\p"
-	.string "I think it lets you do things that\n"
-	.string "weren't possible before.\p"
-	.string "For instance, you can now trade\n"
-	.string "with people you couldn't before.\p"
-	.string "I think it's going to be exciting!$"
+	.string "Draadloos spelen is leuk, hè?\p"
+	.string "Je kunt dingen doen die vroeger\n"
+	.string "niet mogelijk waren.\p"
+	.string "Je kunt nu bijvoorbeeld ruilen\n"
+	.string "met spelers met wie dat eerder\l"
+	.string "niet kon.\p"
+	.string "Ik denk dat het heel leuk wordt!$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
-	.string "I want to spread the word about how\n"
-	.string "fun Wireless Communication can be.$"
+	.string "Ik wil iedereen vertellen hoe leuk\n"
+	.string "draadloos spelen is.$"
 

@@ -83,72 +83,70 @@ AquaHideout_B2F_EventScript_Grunt8::
 
 AquaHideout_B2F_Text_MattIntro:
 	.string "Hehehe…\p"
-	.string "Got here already, did you?\n"
-	.string "We underestimated you!\p"
-	.string "But this is it!\p"
-	.string "I'm a cut above the GRUNTS you've seen\n"
-	.string "so far.\p"
-	.string "I'm not stalling for time.\n"
-	.string "I'm going to pulverize you!$"
+	.string "Ben je er nu al?\n"
+	.string "We hebben je onderschat!\p"
+	.string "Maar hier houdt het op!\p"
+	.string "Ik ben beter dan de rekruten\n"
+	.string "die je tot nu toe zag.\p"
+	.string "Ik probeer geen tijd te winnen.\n"
+	.string "Ik maak gehakt van je!$"
 
 AquaHideout_B2F_Text_MattDefeat:
 	.string "Hehehe…\n"
-	.string "So, I lost, too…$"
+	.string "Dus ik heb ook verloren…$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
 	.string "Hehehe!\p"
-	.string "While I was toying with you, our BOSS\n"
-	.string "got through his preparations!$"
+	.string "Terwijl ik je bezighield heeft\n"
+	.string "de baas alles klaargemaakt!$"
 
 AquaHideout_B2F_Text_MattPostBattle:
 	.string "Hehehe!\p"
-	.string "Our BOSS has already gone on his way to\n"
-	.string "some cave under the sea!\p"
-	.string "If you're going to give chase, you'd\n"
-	.string "better search the big, wide sea beyond\l"
-	.string "LILYCOVE.\p"
-	.string "But will you find it then?\n"
+	.string "Onze baas is al onderweg naar\n"
+	.string "een grot op de zeebodem!\p"
+	.string "Wil je achter hem aan? Zoek dan\n"
+	.string "in de wijde zee voorbij LILYCOVE.\p"
+	.string "Maar of je hem vindt?\n"
 	.string "Hehehe!$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
-	.string "Wahahah, I grew weary of waiting!\n"
-	.string "You owe me a battle, too!$"
+	.string "Wahaha, ik ben het wachten zat!\n"
+	.string "Ik wil ook tegen je vechten!$"
 
 AquaHideout_B2F_Text_Grunt4Defeat:
-	.string "Tired of waiting…\n"
-	.string "Lost and dazed…$"
+	.string "Moe van het wachten…\n"
+	.string "Verslagen en versuft…$"
 
 AquaHideout_B2F_Text_Grunt4PostBattle:
-	.string "BOSS…\n"
-	.string "Is this good enough?$"
+	.string "Baas…\n"
+	.string "Is dit goed genoeg?$"
 
 AquaHideout_B2F_Text_Grunt6Intro:
-	.string "Warp panels, the HIDEOUT's pride\n"
-	.string "and joy!\p"
-	.string "You're clueless about where you are,\n"
-	.string "aren't you?\p"
-	.string "Fluster and tire out the enemy, then\n"
-	.string "lower the boom! That's our plan!$"
+	.string "Teleporteertegels, de trots\n"
+	.string "van onze schuilplaats!\p"
+	.string "Je weet vast niet meer waar je bent.\p"
+	.string "Eerst maken we de vijand moe\n"
+	.string "en in de war. Dan slaan we toe!$"
 
 AquaHideout_B2F_Text_Grunt6Defeat:
-	.string "What's wrong with you?\n"
-	.string "You're not tired at all!$"
+	.string "Wat is er met jou aan de hand?\n"
+	.string "Je bent helemaal niet moe!$"
 
 AquaHideout_B2F_Text_Grunt6PostBattle:
-	.string "That reminds me… I can't remember\n"
-	.string "where I put the MASTER BALL.\p"
-	.string "If I fail to guard it, our BOSS will\n"
-	.string "chew me out…$"
+	.string "O ja… Waar heb ik die MASTER BALL\n"
+	.string "ook alweer gelaten?\p"
+	.string "Als ik die kwijtraak,\n"
+	.string "krijg ik op mijn kop van de baas…$"
 
 AquaHideout_B2F_Text_Grunt8Intro:
-	.string "When I joined TEAM AQUA, the first\n"
-	.string "thing I had to learn was how these\l"
-	.string "warp panels connected.$"
+	.string "Toen ik bij Team Aqua kwam,\n"
+	.string "moest ik eerst uitzoeken waar\l"
+	.string "alle teleporteertegels uitkwamen.$"
 
 AquaHideout_B2F_Text_Grunt8Defeat:
-	.string "I was too occupied thinking about\n"
-	.string "the warp panels…$"
+	.string "Ik dacht te veel aan die\n"
+	.string "teleporteertegels…$"
 
 AquaHideout_B2F_Text_Grunt8PostBattle:
-	.string "I'll have to learn about how I can\n"
-	.string "battle more effectively…$"
+	.string "Ik moet leren hoe ik\n"
+	.string "beter kan vechten…$"

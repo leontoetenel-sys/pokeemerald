@@ -847,8 +847,8 @@ gText_MomOrDadMightLikeThisProgram::
 	.string "Better get going!$"
 
 gText_WhichFloorWouldYouLike::
-	.string "Welcome to LILYCOVE DEPARTMENT STORE.\p"
-	.string "Which floor would you like?$"
+	.string "Welkom in het warenhuis van LILYCOVE.\p"
+	.string "Naar welke verdieping wil je?$"
 
 gText_SandstormIsVicious::
 	.string "The sandstorm is vicious.\n"

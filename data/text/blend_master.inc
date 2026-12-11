@@ -1,85 +1,82 @@
 BerryBlender_Text_BlendWithTheBlendMaster:
-	.string "BLEND MASTER: Indeed I am!\n"
-	.string "The BLEND MASTER am I!\p"
-	.string "Blend with me, and you shall witness\n"
-	.string "the mastery I bring to blending!$"
+	.string "MENGMEESTER: Jazeker!\n"
+	.string "Ik ben de Mengmeester!\p"
+	.string "Meng met mij en je zult zien\n"
+	.string "hoe goed ik het kan!$"
 
 BerryBlender_Text_SeeMyMasteryInAction:
-	.string "BLEND MASTER: Hmmm! So, you wish to\n"
-	.string "see my mastery in action?$"
+	.string "MENGMEESTER: Hmmm! Wil je zien\n"
+	.string "hoe goed ik kan mengen?$"
 
 BerryBlender_Text_TooBusyNowIsee:
 	.string "Hmmm!\p"
-	.string "So, you are too busy now, I see!\p"
-	.string "But fear not!\n"
-	.string "I shall be here all day!\l"
-	.string "Hurry back from your errand!$"
+	.string "Je hebt het te druk, zie ik!\p"
+	.string "Geen zorgen, ik ben hier de hele dag.\n"
+	.string "Kom straks snel terug!$"
 
 BerryBlender_Text_BlendMasterNoBerries:
 	.string "Hmmm!\p"
-	.string "You haven't got a single BERRY!\p"
-	.string "I shall be here all day!\n"
-	.string "Hurry back with some BERRIES!$"
+	.string "Je hebt geen enkele bes!\p"
+	.string "Ik ben hier de hele dag.\n"
+	.string "Kom snel terug met wat bessen!$"
 
 BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks:
-	.string "Of course!\n"
-	.string "Of course!\p"
-	.string "Incidentally…\n"
-	.string "You do know how to blend {POKEBLOCK}S\l"
-	.string "from BERRIES?$"
+	.string "Natuurlijk!\p"
+	.string "Zeg eens…\n"
+	.string "Weet jij hoe je Pokéblocks\l"
+	.string "van bessen maakt?$"
 
 BerryBlender_Text_BlendMasterExplainBerryBlending:
 	.string "Hmmm!\p"
-	.string "Ah, but it is a simple process!\p"
-	.string "When the BLENDER's arrow comes to\n"
-	.string "your marker, just press the A Button.\p"
-	.string "That's all you have to do.\p"
-	.string "When you see how precisely I press\n"
-	.string "the A Button, you will understand.$"
+	.string "Het is heel eenvoudig.\p"
+	.string "Druk op A zodra de pijl bij\n"
+	.string "jouw markering komt.\p"
+	.string "Dat is alles.\p"
+	.string "Kijk hoe precies ik op A druk.\n"
+	.string "Dan snap je het zo.$"
 
 BerryBlender_Text_BlendMasterLetsBerryBlender:
-	.string "Fine!\p"
-	.string "Let's get started, then!\p"
-	.string "All together with the BLEND MASTER,\n"
-	.string "let's BERRY BLENDER!$"
+	.string "Prima!\p"
+	.string "Laten we beginnen!\p"
+	.string "Samen met de Mengmeester,\n"
+	.string "aan de slag met de BERRY BLENDER!$"
 
 BerryBlender_Text_BlendMasterNoPokeblockCase:
 	.string "Hmmm!\p"
-	.string "You don't appear to have gotten\n"
-	.string "the {POKEBLOCK} CASE!\p"
-	.string "I shall be here all day!\n"
-	.string "Obtain the {POKEBLOCK} CASE and hurry back!$"
+	.string "Je hebt nog geen {POKEBLOCK} CASE!\p"
+	.string "Ik ben hier de hele dag.\n"
+	.string "Haal er een en kom terug!$"
 
 BerryBlender_Text_BlendMasterPokeblockCaseFull:
 	.string "Hmmm!\p"
-	.string "Your {POKEBLOCK} CASE appears to be full!\p"
-	.string "I shall be here all day!\n"
-	.string "Use some {POKEBLOCK}S and hurry back!$"
+	.string "Je {POKEBLOCK} CASE lijkt vol!\p"
+	.string "Ik ben hier de hele dag.\n"
+	.string "Gebruik er een paar en kom terug!$"
 
 BerryBlender_Text_WhoaAwesome:
-	.string "Whoa!\n"
-	.string "Awesome!$"
+	.string "Wauw!\n"
+	.string "Geweldig!$"
 
 BerryBlender_Text_WickedlyFast:
-	.string "Wickedly fast!$"
+	.string "Razendsnel!$"
 
 BerryBlender_Text_WhatAnExpert:
-	.string "What an expert!$"
+	.string "Wat een vakman!$"
 
 BerryBlender_Text_MadeAmazingPokeblocksWithMaster:
-	.string "When I blended with the MASTER,\n"
-	.string "we made amazing {POKEBLOCK}S!$"
+	.string "Toen ik met de Mengmeester mengde,\n"
+	.string "maakten we geweldige Pokéblocks!$"
 
 BerryBlender_Text_QualitiesOfBlendMaster:
-	.string "Eyes that track the arrow with\n"
-	.string "machinelike intensity…\p"
-	.string "A hand that taps the A Button\n"
-	.string "with clockwork-like precision…\p"
-	.string "Possessing these qualities makes\n"
-	.string "the BLEND MASTER truly great.$"
+	.string "Ogen die de pijl geen moment\n"
+	.string "uit het oog verliezen…\p"
+	.string "Een hand die op A drukt\n"
+	.string "met de precisie van een uurwerk…\p"
+	.string "Daarom is de Mengmeester\n"
+	.string "zo ontzettend goed.$"
 
 BerryBlender_Text_MasterWorksOnSkillsInMountains:
-	.string "The BLEND MASTER's supposed to work\n"
-	.string "on his skills deep in the mountains.\p"
-	.string "Sometimes, he comes to LILYCOVE\n"
-	.string "to blend BERRIES all day long.$"
+	.string "De Mengmeester oefent diep\n"
+	.string "in de bergen, zeggen ze.\p"
+	.string "Soms komt hij naar LILYCOVE\n"
+	.string "om een hele dag bessen te mengen.$"

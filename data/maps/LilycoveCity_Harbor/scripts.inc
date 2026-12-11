@@ -518,51 +518,50 @@ LilycoveCity_Harbor_Movement_SailorBoardWithBrineyEast:
 	step_end
 
 LilycoveCity_Harbor_Text_FerryUnavailable:
-	.string "I beg your pardon?\n"
-	.string "You're looking for a ship?\p"
-	.string "I'm sorry, the ferry service isn't\n"
-	.string "available at present…$"
+	.string "Pardon?\n"
+	.string "Zoek je een schip?\p"
+	.string "Het spijt me, de veerdienst\n"
+	.string "vaart op dit moment nog niet…$"
 
 LilycoveCity_Harbor_Text_MayISeeYourTicket:
-	.string "Hello, are you here for the ferry?\n"
-	.string "May I see your TICKET?$"
+	.string "Hallo, kom je voor de veerboot?\n"
+	.string "Mag ik je ticket zien?$"
 
 LilycoveCity_Harbor_Text_NoTicket:
-	.string "{PLAYER} doesn't have the TICKET…\p"
-	.string "I'm terribly sorry.\p"
-	.string "You must have a TICKET to board\n"
-	.string "the ferry.$"
+	.string "{PLAYER} heeft geen ticket…\p"
+	.string "Het spijt me.\p"
+	.string "Je hebt een ticket nodig\n"
+	.string "om aan boord te gaan.$"
 
 LilycoveCity_Harbor_Text_FlashTicketWhereTo:
-	.string "{PLAYER} flashed the TICKET.\p"
-	.string "Perfect! That's all you need!\p"
-	.string "And where would you like to go?$"
+	.string "{PLAYER} laat het ticket zien.\p"
+	.string "Prima, meer heb je niet nodig!\p"
+	.string "Waar wil je heen?$"
 
 LilycoveCity_Harbor_Text_SailAnotherTime:
-	.string "Please sail with us another time!$"
+	.string "Vaar gerust een andere keer mee!$"
 
 LilycoveCity_Harbor_Text_SlateportItIs:
-	.string "SLATEPORT CITY it is, then!$"
+	.string "Naar SLATEPORT CITY dus!$"
 
 LilycoveCity_Harbor_Text_BattleFrontierItIs:
-	.string "BATTLE FRONTIER it is, then!$"
+	.string "Naar de BATTLE FRONTIER dus!$"
 
 LilycoveCity_Harbor_Text_PleaseBoard:
-	.string "Please board the ferry and wait for\n"
-	.string "departure.$"
+	.string "Ga aan boord en wacht\n"
+	.string "tot de veerboot vertrekt.$"
 
 LilycoveCity_Harbor_Text_WhereWouldYouLikeToGo:
-	.string "Then, where would you like to go?$"
+	.string "Waar wil je dan heen?$"
 
 LilycoveCity_Harbor_Text_SailorFerryUnavailable:
-	.string "Until they finish making the ferry,\n"
-	.string "we sailors have nothing to do…\p"
-	.string "I wish they'd get a move on, the folks\n"
-	.string "at the SHIPYARD in SLATEPORT.$"
+	.string "Zolang de veerboot niet klaar is,\n"
+	.string "hebben wij zeelui niets te doen…\p"
+	.string "Ik hoop dat ze op de scheepswerf\n"
+	.string "in SLATEPORT een beetje opschieten.$"
 
 LilycoveCity_Harbor_Text_SailorFerryAvailable:
-	.string "The ferry S.S. TIDAL is finally in\n"
-	.string "operation.\p"
-	.string "The folks at the SHIPYARD in SLATEPORT\n"
-	.string "must've worked extra hard.\p"
-	.string "Well, it's my turn to get busy now!$"
+	.string "De S.S. TIDAL vaart eindelijk!\p"
+	.string "Ze hebben vast hard gewerkt daar\n"
+	.string "op de scheepswerf van SLATEPORT.\p"
+	.string "Nu mag ik aan de slag!$"

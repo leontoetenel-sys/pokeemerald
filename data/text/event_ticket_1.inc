@@ -1,36 +1,35 @@
 EventTicket_Text_ShowOldSeaMap:
-	.string "The ferry to SLATEPORT is…\p"
-	.string "I beg your pardon?\n"
-	.string "Can we sail to this place on the map?\p"
-	.string "I know someone who will help you better.\n"
-	.string "Please wait.$"
+	.string "De veerboot naar SLATEPORT…\p"
+	.string "Pardon?\n"
+	.string "Of we naar die plek kunnen varen?\p"
+	.string "Ik ken iemand die je kan helpen.\n"
+	.string "Een ogenblik.$"
 
 EventTicket_Text_ThatPass:
-	.string "The ferry to SLATEPORT is…\p"
-	.string "Oh?\n"
-	.string "That PASS…$"
+	.string "De veerboot naar SLATEPORT…\p"
+	.string "Hè?\n"
+	.string "Die pas…$"
 
 EventTicket_Text_ShowEonTicket:
-	.string "Aye, mate, are you the one who brought\n"
-	.string "that mighty odd PASS?\p"
-	.string "I'll tell you, you're trying to reach a\n"
-	.string "tiny spit of an island far in the south.\p"
-	.string "There's no telling what we'll encounter\n"
-	.string "once we reach there, aye.\l"
-	.string "That shivers my timbers!\p"
-	.string "All aboard!$"
+	.string "Ahoy, ben jij degene met\n"
+	.string "die vreemde pas?\p"
+	.string "Je wilt naar een piepklein eiland\n"
+	.string "in het verre zuiden.\p"
+	.string "Wie weet wat we daar aantreffen.\n"
+	.string "Daar krijg ik de rillingen van!\p"
+	.string "Iedereen aan boord!$"
 
 EventTicket_Text_SouthernIslandSailBack:
-	.string "Aye, mate, there's nothing here to\n"
-	.string "see or do on this forgettable island.\p"
-	.string "What say we sail back to LILYCOVE?$"
+	.string "Ahoy, op dit eiland valt niets\n"
+	.string "te zien of te beleven.\p"
+	.string "Zullen we terugvaren naar LILYCOVE?$"
 
 EventTicket_Text_SailHome:
-	.string "Aye, right, then!\n"
-	.string "Sail home we will!$"
+	.string "Goed dan!\n"
+	.string "We varen naar huis!$"
 
 EventTicket_Text_AsYouLike:
-	.string "Aye, right, as you like, then.$"
+	.string "Goed, zoals je wilt.$"
 
 SouthernIsland_Interior_Text_Sign:
 	.string "“All dreams are but another reality.\n"
