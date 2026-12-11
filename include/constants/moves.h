@@ -365,7 +365,8 @@
 
 #define MOVE_GIGA_IMPACT 358
 
-#define MOVES_COUNT 359
+#define MOVE_RADIOACTIVE_BEAM 359
+#define MOVES_COUNT 360
 
 // Used for checks for moves affected by Disable, Mimic, etc.
 #define MOVE_UNAVAILABLE 0xFFFF

@@ -376,6 +376,7 @@ gBattleAnims_Moves::
 	.4byte Move_AURA_SPHERE
 	.4byte Move_DISCHARGE
 	.4byte Move_GIGA_IMPACT
+	.4byte Move_RADIOACTIVE_BEAM
 	.4byte Move_COUNT @ sentinel
 
 	.align 2
@@ -5619,6 +5620,21 @@ AuroraBeamCreateRings:
 	createsprite gAuroraBeamRingSpriteTemplate, ANIM_TARGET, 2, 20, 0, 0, 0, 17
 	delay 1
 	return
+
+Move_RADIOACTIVE_BEAM:
+	choosetwoturnanim RadioactiveBeamCharge, Move_HYPER_BEAM
+RadioactiveBeamCharge:
+	loadspritegfx ANIM_TAG_ORBS
+	monbg ANIM_ATK_PARTNER
+	setalpha 12, 8
+	blend_color_cycle priority=2, selector=F_PAL_ATTACKER, delay=1, num_blends=6, initial_blend_y=0, target_blend_y=14, color=RGB(14, 31, 6)
+	playsewithpan SE_M_MEGA_KICK, SOUND_PAN_ATTACKER
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_ATTACKER, 3, 0, 40, 1
+	call SolarBeamAbsorbEffect
+	waitforvisualfinish
+	clearmonbg ANIM_ATK_PARTNER
+	blendoff
+	end
 
 Move_SOLAR_BEAM:
 	loadspritegfx ANIM_TAG_ORBS
