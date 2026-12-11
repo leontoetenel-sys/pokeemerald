@@ -2718,252 +2718,246 @@ Route118_Text_DeandrePostBattle:
 	.string "ik verzamel ze allemaal!$"
 
 Route119_Text_BrentIntro:
-	.string "We're the MIMIC CIRCLE!\n"
-	.string "We MIMIC what you do!$"
+	.string "Wij zijn de Nadoeners!\n"
+	.string "We doen alles wat jij doet!$"
 
 Route119_Text_BrentDefeat:
-	.string "Whoopsie!\n"
-	.string "I lost!$"
+	.string "Oeps!\n"
+	.string "Ik heb verloren!$"
 
 Route119_Text_BrentPostBattle:
-	.string "What's so good about mimicry?\p"
-	.string "Fufufu…\n"
-	.string "You'll never understand…$"
+	.string "Wat is er zo leuk aan nadoen?\p"
+	.string "Hihihi…\n"
+	.string "Dat zul je nooit begrijpen…$"
 
 Route119_Text_DonaldIntro:
-	.string "So, we finally meet!\n"
-	.string "My BUG POKéMON will keep you company!$"
+	.string "Zo, eindelijk ontmoeten we elkaar!\n"
+	.string "Mijn insect-Pokémon houden je bezig!$"
 
 Route119_Text_DonaldDefeat:
-	.string "I wish we'd never met…$"
+	.string "Waren we elkaar maar nooit ontmoet…$"
 
 Route119_Text_DonaldPostBattle:
-	.string "I want to MIMIC you some more.\n"
-	.string "Can you hurry up and move?$"
+	.string "Ik wil je nog wat langer nadoen.\n"
+	.string "Kom op, beweeg eens!$"
 
 Route119_Text_TaylorIntro:
-	.string "If you step forward, we step forward.\p"
-	.string "If you turn right, we turn, too…$"
+	.string "Als jij vooruitgaat, gaan wij mee.\p"
+	.string "Draai jij rechtsaf, dan wij ook…$"
 
 Route119_Text_TaylorDefeat:
-	.string "But if you win, I lose…$"
+	.string "Maar als jij wint, verlies ik…$"
 
 Route119_Text_TaylorPostBattle:
-	.string "I can't MIMIC you winning the match.\n"
-	.string "That's just impossible…\l"
-	.string "It's burning me up…$"
+	.string "Jouw overwinning kan ik niet nadoen.\n"
+	.string "Dat kan gewoon niet…\l"
+	.string "Ik baal ervan…$"
 
 Route119_Text_DougIntro:
-	.string "Yep, you've finally caught me!\n"
-	.string "Or were you trying to avoid me?$"
+	.string "Ja hoor, nu heb je me eindelijk!\n"
+	.string "Of probeerde je me te ontwijken?$"
 
 Route119_Text_DougDefeat:
-	.string "Whoop, that was a great match!$"
+	.string "Wauw, wat een gevecht!$"
 
 Route119_Text_DougPostBattle:
-	.string "We're the MIMIC CIRCLE!\n"
-	.string "I hope you enjoyed our performance.$"
+	.string "Wij zijn de Nadoeners!\n"
+	.string "Hopelijk vond je ons optreden leuk.$"
 
 Route119_Text_GregIntro:
-	.string "You don't know who I am, do you?\p"
-	.string "But, I also don't know you.\n"
-	.string "So, we'll battle!$"
+	.string "Je weet niet wie ik ben, hè?\p"
+	.string "Ik weet ook niet wie jij bent.\n"
+	.string "Dus we gaan vechten!$"
 
 Route119_Text_GregDefeat:
-	.string "You're pretty strong!$"
+	.string "Je bent behoorlijk sterk!$"
 
 Route119_Text_GregPostBattle:
-	.string "Until you go away somewhere, we'll\n"
-	.string "keep on mimicking your every move.$"
+	.string "Zolang je hier blijft, doen wij\n"
+	.string "elke beweging van je na.$"
 
 Route119_Text_KentIntro:
-	.string "The MIMIC CIRCLE was formed by people\n"
-	.string "who like to MIMIC.\p"
-	.string "A battle starts the instant we meet!$"
+	.string "Wij zijn de Nadoeners. We doen\n"
+	.string "graag anderen na.\p"
+	.string "Zodra we elkaar zien, vechten we!$"
 
 Route119_Text_KentDefeat:
-	.string "I give up!$"
+	.string "Ik geef me over!$"
 
 Route119_Text_KentPostBattle:
-	.string "Won't you join our MIMIC CIRCLE?$"
+	.string "Wil je bij de Nadoeners?$"
 
 Route119_Text_JacksonIntro:
-	.string "Who has the knowledge and\n"
-	.string "the technique for survival?\p"
-	.string "POKéMON RANGERS, that's who!$"
+	.string "Wie weten hoe je in de natuur\n"
+	.string "moet overleven?\p"
+	.string "Pokémon Rangers natuurlijk!$"
 
 Route119_Text_JacksonDefeat:
-	.string "I didn't have enough POKéMON\n"
-	.string "know-how…$"
+	.string "Ik wist nog te weinig over Pokémon…$"
 
 Route119_Text_JacksonPostBattle:
-	.string "To break away from civilization and\n"
-	.string "awaken the wild spirit within!\p"
-	.string "That's our vision.$"
+	.string "Weg uit de stad en weer in contact\n"
+	.string "komen met je wilde kant!\p"
+	.string "Daar gaan wij voor.$"
 
 Route119_Text_JacksonRegister:
-	.string "I hope you'll give me a rematch without\n"
-	.string "mocking my lack of knowledge.$"
+	.string "Ik hoop dat je nog eens wilt vechten\n"
+	.string "zonder me uit te lachen.$"
 
 Route119_Text_JacksonRematchIntro:
-	.string "I'm going to regain my wild spirit by\n"
-	.string "being together with POKéMON.$"
+	.string "Samen met mijn Pokémon vind ik\n"
+	.string "mijn wilde kant weer terug.$"
 
 Route119_Text_JacksonRematchDefeat:
-	.string "You've remained strong!$"
+	.string "Je bent nog altijd sterk!$"
 
 Route119_Text_JacksonPostRematch:
-	.string "Believe in your POKéMON.\n"
-	.string "Believe in yourself.\p"
-	.string "The road will reveal itself to you.$"
+	.string "Vertrouw op je Pokémon.\n"
+	.string "Vertrouw op jezelf.\p"
+	.string "Dan vind je vanzelf je weg.$"
 
 Route119_Text_CatherineIntro:
-	.string "Oh? Look at you.\p"
-	.string "For someone on an adventure,\n"
-	.string "you're traveling awfully light.$"
+	.string "O? Kijk jou nou.\p"
+	.string "Voor zo'n avontuur heb je\n"
+	.string "wel erg weinig bagage bij je.$"
 
 Route119_Text_CatherineDefeat:
-	.string "Accidents happen when you're not\n"
-	.string "prepared!$"
+	.string "Als je niet voorbereid bent,\n"
+	.string "zit een ongeluk in een klein hoekje!$"
 
 Route119_Text_CatherinePostBattle:
-	.string "You're traveling light but you have\n"
-	.string "everything you need.\p"
-	.string "You're on top of things mentally and\n"
-	.string "physically, too.$"
+	.string "Je reist licht en toch heb je\n"
+	.string "alles wat je nodig hebt.\p"
+	.string "Je bent er klaar voor, lichamelijk\n"
+	.string "én mentaal.$"
 
 Route119_Text_CatherineRegister:
-	.string "Do you have a POKéNAV?\n"
-	.string "It's a must-have tool for any TRAINER.\p"
-	.string "Oh, you do have one!\n"
-	.string "Let's register each other, then!$"
+	.string "Heb jij een PokéNav?\n"
+	.string "Die kan geen trainer missen.\p"
+	.string "O, je hebt er al een!\n"
+	.string "Laten we nummers uitwisselen!$"
 
 Route119_Text_CatherineRematchIntro:
-	.string "How's your journey with POKéMON\n"
-	.string "going?$"
+	.string "Hoe gaat het op reis met je Pokémon?$"
 
 Route119_Text_CatherineRematchDefeat:
-	.string "I'm still missing something…$"
+	.string "Ik mis nog steeds iets…$"
 
 Route119_Text_CatherinePostRematch:
-	.string "In the same way that you, as a TRAINER,\n"
-	.string "rely on your POKéMON, your POKéMON\l"
-	.string "rely on you.$"
+	.string "Jij rekent op je Pokémon,\n"
+	.string "en zij rekenen net zo hard op jou.$"
 
 Route119_Text_HughIntro:
-	.string "The vast sky holds untold promise!\p"
-	.string "Nothing can compare to the sheer\n"
-	.string "exhilaration of flight!$"
+	.string "De wijde lucht zit vol mogelijkheden!\p"
+	.string "Er gaat niets boven het gevoel\n"
+	.string "dat je krijgt als je vliegt!$"
 
 Route119_Text_HughDefeat:
-	.string "Down and out!$"
+	.string "Uit de lucht gehaald!$"
 
 Route119_Text_HughPostBattle:
-	.string "My BIRD POKéMON made my dreams of\n"
-	.string "flying come true!$"
+	.string "Mijn vogel-Pokémon hebben mijn\n"
+	.string "droom om te vliegen waargemaakt!$"
 
 Route119_Text_PhilIntro:
-	.string "I'll show you the true potential of me\n"
-	.string "and my BIRD POKéMON!$"
+	.string "Ik laat je zien wat mijn\n"
+	.string "vogel-Pokémon en ik echt kunnen!$"
 
 Route119_Text_PhilDefeat:
-	.string "We lacked potential…$"
+	.string "We konden toch minder dan ik dacht…$"
 
 Route119_Text_PhilPostBattle:
-	.string "Ever since I was a little kid, I always\n"
-	.string "admired BIRD POKéMON…$"
+	.string "Als kind was ik al gek op\n"
+	.string "vogel-Pokémon…$"
 
 Route119_Text_YasuIntro:
-	.string "To lurk in shadows, and live in\n"
-	.string "darkness… That is my destiny.\p"
-	.string "I emerge to challenge you!$"
+	.string "Schuilen in de schaduw, leven in\n"
+	.string "het donker… Dat is mijn lot.\p"
+	.string "Nu kom ik tevoorschijn voor een duel!$"
 
 Route119_Text_YasuDefeat:
-	.string "I admit defeat!$"
+	.string "Ik geef me gewonnen!$"
 
 Route119_Text_YasuPostBattle:
-	.string "Those defeated in battle withdraw\n"
-	.string "quietly back into the shadows.\l"
-	.string "That, too, is destiny…$"
+	.string "Wie verliest, trekt zich stil terug\n"
+	.string "in de schaduw.\l"
+	.string "Ook dat is het lot…$"
 
 Route119_Text_TakashiIntro:
-	.string "If you're not on your guard,\n"
-	.string "you're in for some pain!$"
+	.string "Als je niet op je hoede bent,\n"
+	.string "ga je het voelen!$"
 
 Route119_Text_TakashiDefeat:
-	.string "You're surprisingly good!$"
+	.string "Je bent verrassend goed!$"
 
 Route119_Text_TakashiPostBattle:
-	.string "My surprise attack ended in\n"
-	.string "failure…$"
+	.string "Mijn verrassingsaanval is mislukt…$"
 
 Route119_Text_HideoIntro:
-	.string "To hide a tree, use a forest!$"
+	.string "Waar verstop je een boom? In een bos!$"
 
 Route119_Text_HideoDefeat:
-	.string "I bow to your superiority.$"
+	.string "Ik buig voor jouw talent.$"
 
 Route119_Text_HideoPostBattle:
-	.string "To hide a tree, use a forest!\n"
-	.string "To hide a POKéMON, use a POKéMON!\p"
-	.string "There is no deep, hidden meaning\n"
-	.string "to that.$"
+	.string "Een boom verstop je in een bos.\n"
+	.string "Een Pokémon tussen andere Pokémon!\p"
+	.string "Daar zit verder niets achter.$"
 
 Route119_Text_ChrisIntro:
-	.string "You spoke to me…\n"
-	.string "So you want to challenge me!\p"
-	.string "Sure! I'll try out the POKéMON I caught\n"
-	.string "while SURFING!$"
+	.string "Je spreekt me aan…\n"
+	.string "Dus je daagt me uit!\p"
+	.string "Goed! Dan zet ik de Pokémon in\n"
+	.string "die ik met SURF heb gevangen!$"
 
 Route119_Text_ChrisDefeat:
-	.string "I don't have a clue about what it\n"
-	.string "takes to win.$"
+	.string "Ik weet echt niet hoe ik moet winnen.$"
 
 Route119_Text_ChrisPostBattle:
-	.string "Go for a SURF on my POKéMON…\p"
-	.string "Then fish off its back…\p"
-	.string "It's an indescribably luxuriant moment!$"
+	.string "Met SURF vaar ik op mijn Pokémon…\p"
+	.string "En dan vissen vanaf zijn rug…\p"
+	.string "Dat is pas genieten!$"
 
 Route119_Text_FabianIntro:
-	.string "Hit me with a power chord!\n"
-	.string "Victory is mine!\l"
-	.string "It's our time to shine, whoa, yeah!$"
+	.string "Sla een powerakkoord aan!\n"
+	.string "De winst is voor mij!\l"
+	.string "Wij zijn aan zet, o ja!$"
 
 Route119_Text_FabianDefeat:
-	.string "You showed me who's the boss!\n"
-	.string "We'll have to take the loss, oh, no!$"
+	.string "Jij bent de baas, dat is wel klaar!\n"
+	.string "Wij verliezen, reken maar!$"
 
 Route119_Text_FabianPostBattle:
-	.string "Hit me with another power chord!\n"
-	.string "Leave me alone!\l"
-	.string "Your win you have to atone!$"
+	.string "Sla nog een powerakkoord aan!\n"
+	.string "Laat me met rust en ga maar weg!\l"
+	.string "Die winst van jou zit me nog dwars!$"
 
 Route119_Text_DaytonIntro:
 	.string "Hohoho!\n"
-	.string "I like kid TRAINERS!\l"
-	.string "Let's have a good one!$"
+	.string "Ik vecht graag tegen jonge trainers!\l"
+	.string "Maak er wat moois van!$"
 
 Route119_Text_DaytonDefeat:
-	.string "You're pretty amazing!\n"
+	.string "Jij bent echt goed!\n"
 	.string "Hohoho!$"
 
 Route119_Text_DaytonPostBattle:
 	.string "Hohoho!\n"
-	.string "I'll try emulating the pep of kid\l"
-	.string "TRAINERS like you!$"
+	.string "Ik wil wel net zo veel energie\l"
+	.string "als een jonge trainer zoals jij!$"
 
 Route119_Text_RachelIntro:
-	.string "Wherever and whenever I may be,\n"
-	.string "I always have my parasol in hand.$"
+	.string "Waar of wanneer je me ook ziet,\n"
+	.string "ik heb altijd mijn parasol bij me.$"
 
 Route119_Text_RachelDefeat:
-	.string "Oh, but…\n"
-	.string "That's not fair.$"
+	.string "O, maar…\n"
+	.string "Dat is niet eerlijk.$"
 
 Route119_Text_RachelPostBattle:
-	.string "You're asking if my parasol is heavy?\n"
-	.string "Your BAG is filled with more junk than\l"
-	.string "I ever carry around.$"
+	.string "Of mijn parasol zwaar is, vraag je?\n"
+	.string "Jij sleept in die tas van jou meer\l"
+	.string "spullen mee dan ik ooit zou dragen.$"
 
 Route120_Text_ColinIntro:
 	.string "Do you have any moves that can strike\n"

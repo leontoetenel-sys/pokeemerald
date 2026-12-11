@@ -86,7 +86,7 @@ Route119_WeatherInstitute_2F_EventScript_ReceiveCastform::
 
 Route119_WeatherInstitute_2F_EventScript_ReceiveCastformParty::
 	call Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare
-	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	msgbox Route119_WeatherInstitute_2F_Text_NicknameCastform, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route119_WeatherInstitute_2F_EventScript_ExplainCastform
 	call Common_EventScript_GetGiftMonPartySlot
 	call Common_EventScript_NameReceivedPartyMon
@@ -95,7 +95,7 @@ Route119_WeatherInstitute_2F_EventScript_ReceiveCastformParty::
 
 Route119_WeatherInstitute_2F_EventScript_ReceiveCastformPC::
 	call Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare
-	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	msgbox Route119_WeatherInstitute_2F_Text_NicknameCastform, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route119_WeatherInstitute_2F_EventScript_SendCastformToPC
 	call Common_EventScript_NameReceivedBoxMon
 	goto Route119_WeatherInstitute_2F_EventScript_SendCastformToPC
@@ -200,123 +200,119 @@ Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
 	end
 
 Route119_WeatherInstitute_2F_Text_Grunt2Intro:
-	.string "The INSTITUTE created a type of\n"
-	.string "POKéMON that has something to do with\l"
-	.string "the weather. We're here to take them!$"
+	.string "Het instituut heeft een soort\n"
+	.string "Pokémon gemaakt die met het weer\l"
+	.string "te maken heeft. Die komen we halen!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2Defeat:
-	.string "Our plan's being spoiled by a kid?$"
+	.string "Verpest een kind nu echt ons plan?$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2PostBattle:
-	.string "If the POKéMON they made here can\n"
-	.string "control the weather freely, then we of\l"
-	.string "TEAM AQUA definitely need it!$"
+	.string "Als die Pokémon het weer kan sturen,\n"
+	.string "dan heeft Team Aqua hem hard nodig!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Intro:
-	.string "We're TEAM AQUA!\n"
-	.string "We appear wherever anything rare is\l"
-	.string "found!$"
+	.string "Wij zijn Team Aqua!\n"
+	.string "Waar iets zeldzaams te vinden is,\l"
+	.string "duiken wij op!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Defeat:
-	.string "You got me!$"
+	.string "Je hebt me!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3PostBattle:
-	.string "You don't have any idea what we of\n"
-	.string "TEAM AQUA are working towards!\l"
-	.string "You stay out of our way!$"
+	.string "Je hebt geen idee waar Team Aqua\n"
+	.string "mee bezig is! Blijf uit onze buurt!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Intro:
-	.string "Don't tell me you're looking for that\n"
-	.string "weather POKéMON, too?\p"
-	.string "That's a no-no!\n"
-	.string "We were here to get it first!$"
+	.string "Zoek jij soms ook die weer-Pokémon?\p"
+	.string "Mooi niet!\n"
+	.string "Wij waren hier eerder!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Defeat:
-	.string "Oh, will you look at my POKéMON?$"
+	.string "Ach, kijk mijn Pokémon nou…$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5PostBattle:
-	.string "Humph, so what?\n"
-	.string "What we want…\p"
-	.string "What we really want isn't here…\n"
-	.string "Ihihihihi…$"
+	.string "Tss, wat dan nog?\n"
+	.string "Wat wij willen…\p"
+	.string "Wat wij echt willen, is niet hier…\n"
+	.string "Hihihihi…$"
 
 Route119_WeatherInstitute_2F_Text_ShellyIntro:
 	.string "Ahahahaha!\p"
-	.string "You're going to meddle in TEAM AQUA's\n"
-	.string "affairs?\p"
-	.string "You're either absolutely fearless,\n"
-	.string "simply ignorant, or both!\p"
-	.string "You're so cute, you're disgusting!\n"
-	.string "I'll put you down, kiddy!$"
+	.string "Ga jij je met Team Aqua bemoeien?\p"
+	.string "Je bent óf nergens bang voor,\n"
+	.string "óf je hebt geen idee. Of allebei!\p"
+	.string "Je bent zo schattig dat ik er\n"
+	.string "misselijk van word. Kom maar op!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyDefeat:
 	.string "Ahahahaha!\n"
-	.string "You're disgustingly strong!$"
+	.string "Je bent walgelijk sterk!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
-	.string "It's bad enough to have TEAM MAGMA\n"
-	.string "blunder about, but now there's you!\p"
-	.string "What makes you want to sniff around\n"
-	.string "in our business, anyway?$"
+	.string "Team Magma loopt al in de weg,\n"
+	.string "en nu kom jij er ook nog bij!\p"
+	.string "Waarom steek je je neus eigenlijk\n"
+	.string "in onze zaken?$"
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
-	.string "We have a situation here!\p"
-	.string "A TEAM MAGMA mob just passed\n"
-	.string "the WEATHER INSTITUTE.\p"
-	.string "They appear to be headed for\n"
-	.string "MT. PYRE!$"
+	.string "We hebben een probleem!\p"
+	.string "Er kwam net een groep van Team\n"
+	.string "Magma langs het Weerinstituut.\p"
+	.string "Ze lijken op weg naar MT. PYRE!$"
 
 Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre:
-	.string "What?!\p"
-	.string "We can't waste any more time here!\n"
-	.string "We have to hurry to MT. PYRE, too!\p"
+	.string "Wat?!\p"
+	.string "We kunnen hier geen tijd verliezen!\n"
+	.string "Snel, ook naar MT. PYRE!\p"
 	.string "Ahahahaha!\n"
-	.string "TEAM MAGMA, just you wait!$"
+	.string "Team Magma, wacht maar!$"
 
 Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
-	.string "Thanks!\n"
-	.string "Thanks to you, we're safe!\p"
-	.string "It might be an odd way of thanking you,\n"
-	.string "but take this POKéMON.$"
+	.string "Bedankt!\n"
+	.string "Dankzij jou zijn we veilig!\p"
+	.string "Misschien een vreemd bedankje,\n"
+	.string "maar neem deze Pokémon van ons aan.$"
 
 @ Unused
 Route119_WeatherInstitute_2F_Text_NoRoomForPokemon:
-	.string "Hm? You don't seem to have any room\n"
-	.string "for this POKéMON.$"
+	.string "Hm? Je hebt geen plek\n"
+	.string "voor deze Pokémon.$"
 
 Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform:
-	.string "{PLAYER} received CASTFORM!$"
+	.string "{PLAYER} heeft CASTFORM gekregen!$"
 
 Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
-	.string "That POKéMON changes shape according\n"
-	.string "to the weather conditions.\p"
-	.string "There're plenty of them in the\n"
-	.string "INSTITUTE--go ahead and take it.$"
+	.string "Die Pokémon verandert van vorm\n"
+	.string "als het weer verandert.\p"
+	.string "We hebben er genoeg in het\n"
+	.string "instituut. Neem hem gerust mee.$"
 
 Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous:
-	.string "I've been researching rain for many\n"
-	.string "years, but it's ridiculous to think that\l"
-	.string "humans can freely change the weather.$"
+	.string "Ik doe al jaren onderzoek naar\n"
+	.string "regen, maar dat mensen zomaar\l"
+	.string "het weer kunnen sturen? Onzin.$"
 
 Route119_WeatherInstitute_2F_Text_GroudonWeather:
-	.string "I track weather patterns over\n"
-	.string "the HOENN region.\p"
-	.string "Presently, a drought has been recorded\n"
-	.string "in {STR_VAR_1}.\p"
-	.string "Could that mean, somewhere near\n"
-	.string "{STR_VAR_1}…$"
+	.string "Ik volg het weer in heel HOENN.\p"
+	.string "Er is op dit moment droogte gemeld\n"
+	.string "op {STR_VAR_1}.\p"
+	.string "Zou dat betekenen dat daar iets\n"
+	.string "in de buurt is…?$"
 
 Route119_WeatherInstitute_2F_Text_KyogreWeather:
-	.string "I track weather patterns over\n"
-	.string "the HOENN region.\p"
-	.string "Presently, heavy rainfall has been\n"
-	.string "recorded over {STR_VAR_1}.\p"
-	.string "Could that mean, somewhere near\n"
-	.string "{STR_VAR_1}…$"
+	.string "Ik volg het weer in heel HOENN.\p"
+	.string "Er is op dit moment zware regen\n"
+	.string "gemeld op {STR_VAR_1}.\p"
+	.string "Zou dat betekenen dat daar iets\n"
+	.string "in de buurt is…?$"
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
-	.string "Abnormal weather conditions are\n"
-	.string "no longer being reported.\p"
-	.string "The occasional rainfall is a blessing,\n"
-	.string "really.$"
+	.string "Er zijn geen meldingen meer\n"
+	.string "van extreem weer.\p"
+	.string "Af en toe een regenbui is toch\n"
+	.string "wel een zegen.$"
 
+
+Route119_WeatherInstitute_2F_Text_NicknameCastform:
+	.string "Wil je CASTFORM een bijnaam geven?$"
