@@ -65,7 +65,7 @@ SlateportCity_SternsShipyard_1F_Text_MeetDockDeliverToStern:
 	.string "Hm? Hallo, ik ben DOCK.\p"
 	.string "Kapitein STERN vroeg mij\n"
 	.string "een veerboot te ontwerpen.\p"
-	.string "O! Zijn dat de DEVON GOODS?\p"
+	.string "O! Is dat het Devon-pakket?\p"
 	.string "Kapitein STERN is ergens heen.\n"
 	.string "Hij had nog werk te doen.\p"
 	.string "Wil jij hem zoeken en\n"

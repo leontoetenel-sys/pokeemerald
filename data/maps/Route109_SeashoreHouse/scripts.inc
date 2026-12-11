@@ -97,7 +97,7 @@ Route109_SeashoreHouse_EventScript_TrainersNotCompleted::
 	end
 
 Route109_SeashoreHouse_Text_SeashoreHouseIntro:
-	.string "Ik ben de baas van SEASHORE HOUSE.\n"
+	.string "Ik ben de baas van het Strandhuis.\n"
 	.string "Noem me maar meneer SEA!\p"
 	.string "Ik hou van spannende gevechten!\p"
 	.string "Versla alle trainers hier.\n"
@@ -111,14 +111,14 @@ Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles:
 	.string "Wauw, wat een gevechten!\n"
 	.string "Ik heb ervan genoten!\p"
 	.string "Als beloning krijg je zes\n"
-	.string "flesjes SODA POP!$"
+	.string "flesjes frisdrank!$"
 
 Route109_SeashoreHouse_Text_BagFull:
 	.string "O, je tas zit vol.\n"
 	.string "Ik bewaar ze voor je.$"
 
 Route109_SeashoreHouse_Text_WantToBuySodaPop:
-	.string "Wil je SODA POP kopen?\n"
+	.string "Wil je frisdrank kopen?\n"
 	.string "POKéMON zijn er dol op!\p"
 	.string "Slechts ¥300 per flesje!$"
 
@@ -141,7 +141,7 @@ Route109_SeashoreHouse_Text_DwayneDefeated:
 
 Route109_SeashoreHouse_Text_DwaynePostBattle:
 	.string "In SLATEPORT hou ik van gevechten\n"
-	.string "en ijskoude SODA POP!$"
+	.string "en ijskoude frisdrank!$"
 
 Route109_SeashoreHouse_Text_JohannaIntro:
 	.string "Saaie gevechten zijn niks!\p"
@@ -153,7 +153,7 @@ Route109_SeashoreHouse_Text_JohannaDefeated:
 
 Route109_SeashoreHouse_Text_JohannaPostBattle:
 	.string "Pfff, ik heb dorst.\n"
-	.string "Ik neem een SODA POP.$"
+	.string "Ik neem een flesje frisdrank.$"
 
 Route109_SeashoreHouse_Text_SimonIntro:
 	.string "Ik laat zien hoe goed mijn\n"

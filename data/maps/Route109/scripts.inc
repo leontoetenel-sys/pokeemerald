@@ -470,12 +470,12 @@ Route109_EventScript_Elijah::
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
 	.string "Meneer BRINEY: Ahoy!\n"
 	.string "We zijn in SLATEPORT!\p"
-	.string "Je gaat vast de DEVON GOODS\n"
+	.string "Je gaat vast het Devon-pakket\n"
 	.string "aan kapitein STERN geven!$"
 
 Route109_Text_BrineySailToDewfordQuestion:
 	.string "Meneer BRINEY: Je moest toch\n"
-	.string "de DEVON GOODS bezorgen?\p"
+	.string "het Devon-pakket bezorgen?\p"
 	.string "Wil je terug naar DEWFORD?$"
 
 Route109_Text_BrineyDewfordItIs:
@@ -484,8 +484,8 @@ Route109_Text_BrineyDewfordItIs:
 	.string "PEEKO, we gaan varen!$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "Meneer BRINEY: Bezorg de DEVON GOODS\n"
-	.string "maar. Ik wacht hier op je.$"
+	.string "Meneer BRINEY: Bezorg dat pakket\n"
+	.string "van Devon maar. Ik wacht hier op je.$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
 	.string "Meneer BRINEY: Ahoy!\n"
@@ -502,7 +502,7 @@ Route109_Text_BrineyTellMeWhenYouNeedToSail:
 	.string "je weer wilt varen!$"
 
 Route109_Text_ChillAtMyPapasSpot:
-	.string "He, trainers!\n"
+	.string "Hé, trainers!\n"
 	.string "Warm of koud, kom lekker uitrusten\l"
 	.string "bij mijn papa!$"
 
@@ -539,13 +539,13 @@ Route109_Text_ZigzagoonCry:
 	.string "ZIGZAGOON: Guguu?$"
 
 Route109_Text_SeashoreHouseSign:
-	.string "SEASHORE HOUSE\p"
+	.string "STRANDHUIS\p"
 	.string "Voor trainers die houden van\n"
 	.string "spannende gevechten!$"
 
 Route109_Text_TrainerTipsSign:
 	.string "TRAINERTIPS\p"
-	.string "POKéMON van hetzelfde level\n"
-	.string "hebben niet altijd dezelfde stats.\p"
+	.string "POKéMON van hetzelfde niveau\n"
+	.string "zijn niet altijd even sterk.\p"
 	.string "Getrainde POKéMON kunnen sterker\n"
 	.string "worden dan wilde POKéMON.$"

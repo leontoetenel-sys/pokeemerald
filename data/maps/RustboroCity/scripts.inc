@@ -994,7 +994,7 @@ RustboroCity_Text_HelpMeIWasRobbed:
 	.string "O, jij bent het!\p"
 	.string "Jij hielp me in PETALBURG WOODS!\p"
 	.string "Help! TEAM AQUA heeft me beroofd!\n"
-	.string "Ik moet de DEVON GOODS terug!\p"
+	.string "Ik moet het Devon-pakket terug!\p"
 	.string "Anders krijg ik grote problemen.$"
 
 RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel:
@@ -1003,7 +1003,7 @@ RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel:
 
 RustboroCity_Text_YouGotItThankYou:
 	.string "O! Is het gelukt?\n"
-	.string "De DEVON GOODS?\p"
+	.string "Het Devon-pakket?\p"
 	.string "Je hebt ze terug!\n"
 	.string "Jij bent echt een geweldige trainer!\p"
 	.string "Als dank krijg je nog\n"

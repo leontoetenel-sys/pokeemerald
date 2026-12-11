@@ -842,8 +842,8 @@ Route109_Text_EdmondPostBattle:
 	.string "En dat terwijl ik zeeman ben...$"
 
 Route109_Text_RickyIntro:
-	.string "Ik heb dorst... Ik wil SODA POP\n"
-	.string "bij het SEASHORE HOUSE.$"
+	.string "Ik heb dorst… Ik wil frisdrank\n"
+	.string "bij het Strandhuis.$"
 
 Route109_Text_RickyDefeated:
 	.string "Zucht...$"

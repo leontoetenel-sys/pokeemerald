@@ -912,7 +912,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz2:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3:
 	.string "MECHADOLL 3 QUIZ.\p"
-	.string "Kosten een REPEL en SODA POP\n"
+	.string "Kosten een REPEL en een frisdrank\n"
 	.string "samen meer dan een SUPER POTION?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
@@ -922,7 +922,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:
 	.string "MECHADOLL 4 QUIZ.\p"
-	.string "Waren er in SEASHORE HOUSE\n"
+	.string "Waren er in het Strandhuis\n"
 	.string "meer mannen of vrouwen?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:

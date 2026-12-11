@@ -102,8 +102,8 @@ RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
 	.string "niet zo slim.$"
 
 RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered:
-	.string "Ik hoor dat de gestolen\n"
-	.string "DEVON GOODS weer terecht zijn.$"
+	.string "Ik hoor dat het gestolen\n"
+	.string "Devon-pakket weer terecht is.$"
 
 RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter:
 	.string "Sorry, je mag hier alleen naar\n"

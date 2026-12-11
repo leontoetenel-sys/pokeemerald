@@ -426,7 +426,7 @@ SlateportCity_Harbor_Text_SubTooSmallForMe:
 
 SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
 	.string "Kapitein STERN: Die boeven...\p"
-	.string "Ze wilden ook de DEVON GOODS\n"
+	.string "Ze wilden ook het Devon-pakket\n"
 	.string "stelen in het museum!$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
