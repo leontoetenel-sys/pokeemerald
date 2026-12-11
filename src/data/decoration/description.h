@@ -1,26 +1,26 @@
 const u8 DecorDesc_SMALL_DESK[] = _(
-    "A small desk built\n"
-        "for one.");
+    "Een klein bureau\n"
+    "voor één persoon.");
 
 const u8 DecorDesc_POKEMON_DESK[] = _(
-    "A small desk built in\n"
-        "the shape of a POKé\n"
-        "BALL.");
+    "Een klein bureau\n"
+    "in de vorm van\n"
+    "een Pokébal.");
 
 const u8 DecorDesc_HEAVY_DESK[] = _(
-    "A large desk made\n"
-        "of steel. Put some\n"
-        "decorations on it.");
+    "Een groot stalen\n"
+    "bureau. Zet er\n"
+    "versieringen op.");
 
 const u8 DecorDesc_RAGGED_DESK[] = _(
-    "A large desk made\n"
-        "of wood. Put some\n"
-        "decorations on it.");
+    "Een groot houten\n"
+    "bureau. Zet er\n"
+    "versieringen op.");
 
 const u8 DecorDesc_COMFORT_DESK[] = _(
-    "A large desk made\n"
-        "of leaves. Put some\n"
-        "decorations on it.");
+    "Een groot bureau\n"
+    "van bladeren. Zet er\n"
+    "versieringen op.");
 
 const u8 DecorDesc_PRETTY_DESK[] = _(
     "A huge desk made\n"
@@ -28,56 +28,56 @@ const u8 DecorDesc_PRETTY_DESK[] = _(
         "of decorations.");
 
 const u8 DecorDesc_BRICK_DESK[] = _(
-    "A huge desk made\n"
-        "of brick. Holds lots\n"
-        "of decorations.");
+    "Een enorm bureau\n"
+    "van baksteen. Met\n"
+    "ruimte voor decor.");
 
 const u8 DecorDesc_CAMP_DESK[] = _(
-    "A huge desk made\n"
-        "of logs. Put lots of\n"
-        "decorations on it.");
+    "Een enorm bureau\n"
+    "van boomstammen.\n"
+    "Met veel plek.");
 
 const u8 DecorDesc_HARD_DESK[] = _(
-    "A huge desk made\n"
-        "of rocks. Holds\n"
-        "many decorations.");
+    "Een enorm bureau\n"
+    "van rotsen. Met\n"
+    "ruimte voor decor.");
 
 const u8 DecorDesc_SMALL_CHAIR[] = _(
-    "A small chair made\n"
-        "for one.");
+    "Een kleine stoel\n"
+    "voor één persoon.");
 
 const u8 DecorDesc_POKEMON_CHAIR[] = _(
-    "A small chair built\n"
-        "in the shape of a\n"
-        "POKé BALL.");
+    "Een kleine stoel\n"
+    "in de vorm van\n"
+    "een Pokébal.");
 
 const u8 DecorDesc_HEAVY_CHAIR[] = _(
-    "A small chair made\n"
-        "of steel.");
+    "Een kleine stoel\n"
+    "van staal.");
 
 const u8 DecorDesc_PRETTY_CHAIR[] = _(
     "A small chair made\n"
         "of glass.");
 
 const u8 DecorDesc_COMFORT_CHAIR[] = _(
-    "A small chair made\n"
-        "of leaves.");
+    "Een kleine stoel\n"
+    "van bladeren.");
 
 const u8 DecorDesc_RAGGED_CHAIR[] = _(
-    "A small chair made\n"
-        "of wood.");
+    "Een kleine stoel\n"
+    "van hout.");
 
 const u8 DecorDesc_BRICK_CHAIR[] = _(
-    "A small chair made\n"
-        "of brick.");
+    "Een kleine stoel\n"
+    "van baksteen.");
 
 const u8 DecorDesc_CAMP_CHAIR[] = _(
-    "A small chair made\n"
-        "of logs.");
+    "Een kleine stoel\n"
+    "van boomstammen.");
 
 const u8 DecorDesc_HARD_CHAIR[] = _(
-    "A small chair made\n"
-        "of rock.");
+    "Een kleine stoel\n"
+    "van steen.");
 
 const u8 DecorDesc_RED_PLANT[] = _(
     "A vivid red potted\n"

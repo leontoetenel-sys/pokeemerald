@@ -28,28 +28,28 @@ FortreeCity_PokemonCenter_1F_EventScript_Boy::
 	end
 
 FortreeCity_PokemonCenter_1F_Text_GoToSafariZone:
-	.string "Listen, kid, are you working\n"
-	.string "on a POKéDEX?\p"
-	.string "Hmm… Go to the SAFARI ZONE.\n"
-	.string "That's my suggestion.$"
+	.string "Zeg, ben jij je Pokédex\n"
+	.string "aan het vullen?\p"
+	.string "Hmm… Ga eens naar de Safari Zone.\n"
+	.string "Dat zou ik doen.$"
 
 FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat:
-	.string "Have you done anything at\n"
-	.string "the RECORD CORNER?\p"
-	.string "It's pretty neat. It mixes and matches\n"
-	.string "the records of TRAINERS.\p"
-	.string "I don't know quite how it works,\n"
-	.string "but it's cool. It's exciting, even!$"
+	.string "Heb je al eens iets gedaan\n"
+	.string "bij de Record Corner?\p"
+	.string "Daar kun je trainergegevens\n"
+	.string "met elkaar uitwisselen.\p"
+	.string "Ik snap niet helemaal hoe het werkt,\n"
+	.string "maar het is leuk. Spannend zelfs!$"
 
 FortreeCity_PokemonCenter_1F_Text_DoYouKnowAboutPokenav:
-	.string "Oh, wow, you have a POKéNAV!\n"
-	.string "And it's just like mine!\p"
-	.string "Do you know about POKéNAV's\n"
-	.string "MATCH CALL system?\p"
-	.string "Access it, and you can chat with\n"
-	.string "registered TRAINERS anytime.\p"
-	.string "It also shows you which TRAINERS\n"
-	.string "want a rematch with you.\p"
-	.string "It's really nifty! Those DEVON guys\n"
-	.string "sure know what they're doing!$"
+	.string "O, wauw, jij hebt een PokéNav!\n"
+	.string "Net zo een als ik!\p"
+	.string "Ken je de belfunctie\n"
+	.string "van de PokéNav al?\p"
+	.string "Daarmee kun je trainers in je lijst\n"
+	.string "bellen wanneer je maar wilt.\p"
+	.string "Je ziet ook welke trainers\n"
+	.string "nog eens tegen je willen vechten.\p"
+	.string "Echt handig! Die mensen van DEVON\n"
+	.string "weten wel wat ze doen!$"
 

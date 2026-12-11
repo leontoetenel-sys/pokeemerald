@@ -42,40 +42,40 @@ FortreeCity_House2_EventScript_WrongGuess::
 	end
 
 FortreeCity_House2_Text_HiddenPowersArousedByNature:
-	.string "People… POKéMON…\p"
-	.string "Their hidden powers are aroused by\n"
-	.string "living in natural environments…$"
+	.string "Mensen… Pokémon…\p"
+	.string "Hun verborgen krachten ontwaken\n"
+	.string "als ze dicht bij de natuur leven…$"
 
 FortreeCity_House2_Text_CoinInWhichHand:
-	.string "Let this old woman see if your hidden\n"
-	.string "power has awoken…\p"
-	.string "I hold a coin in my hand.\p"
-	.string "Now, tell me, have I palmed it in\n"
-	.string "the right hand? Or in the left?$"
+	.string "Laat deze oude vrouw eens kijken\n"
+	.string "of je verborgen kracht al wakker is…\p"
+	.string "Ik heb een munt in mijn hand.\p"
+	.string "Zeg eens: zit hij in mijn\n"
+	.string "rechterhand of in mijn linkerhand?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand:
-	.string "Oh! Yes, correct!\p"
-	.string "We shall try again.\p"
-	.string "In which hand have I palmed the coin?\n"
-	.string "The right or left?$"
+	.string "O! Dat klopt!\p"
+	.string "We proberen het nog eens.\p"
+	.string "In welke hand zit de munt nu?\n"
+	.string "Rechts of links?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand2:
-	.string "Oh! Yes, correct!\p"
-	.string "We shall try again.\p"
-	.string "In which hand have I palmed the coin?\n"
-	.string "The right or left?$"
+	.string "O! Dat klopt!\p"
+	.string "We proberen het nog eens.\p"
+	.string "In welke hand zit de munt nu?\n"
+	.string "Rechts of links?$"
 
 FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
-	.string "Oh! Splendid!\n"
-	.string "Your hidden power has awoken!\p"
-	.string "Here, take this and awaken the hidden\n"
-	.string "power of your POKéMON.$"
+	.string "O, prachtig!\n"
+	.string "Je verborgen kracht is ontwaakt!\p"
+	.string "Neem dit om de verborgen kracht\n"
+	.string "van je Pokémon te wekken.$"
 
 FortreeCity_House2_Text_ExplainHiddenPower:
-	.string "HIDDEN POWER is a move that changes\n"
-	.string "with the POKéMON.$"
+	.string "De aanval HIDDEN POWER werkt\n"
+	.string "bij elke Pokémon anders.$"
 
 FortreeCity_House2_Text_YouGuessedWrong:
-	.string "No, too bad.\n"
-	.string "You guessed wrong.$"
+	.string "Nee, jammer.\n"
+	.string "Je hebt verkeerd gegokt.$"
 

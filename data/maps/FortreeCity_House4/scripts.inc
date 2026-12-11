@@ -59,32 +59,32 @@ FortreeCity_House4_EventScript_Wingull::
 	end
 
 FortreeCity_House4_Text_BringsWorldCloserTogether:
-	.string "By being together with POKéMON,\n"
-	.string "people make more and more friends.\p"
-	.string "And that brings the world closer\n"
-	.string "together. I think it's wonderful!$"
+	.string "Dankzij Pokémon maken mensen\n"
+	.string "steeds meer vrienden.\p"
+	.string "Dat brengt de wereld dichter\n"
+	.string "bij elkaar. Ik vind het prachtig!$"
 
 FortreeCity_House4_Text_GoBirdPokemon:
-	.string "There!\n"
-	.string "Go, BIRD POKéMON!$"
+	.string "Daar!\n"
+	.string "Vlieg, vogel-Pokémon!$"
 
 FortreeCity_House4_Text_AskedWingullToRunErrand:
-	.string "Heheh, I asked my WINGULL to run\n"
-	.string "an errand for me.$"
+	.string "Hehe, ik heb mijn WINGULL gevraagd\n"
+	.string "een boodschap voor me te doen.$"
 
 FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb:
-	.string "Good!\n"
-	.string "Welcome back, WINGULL!\p"
-	.string "Huh? What is this?\n"
-	.string "What is it holding?\p"
-	.string "A MENTAL HERB?\n"
-	.string "It must have picked it up somewhere.\p"
-	.string "But I'm not a TRAINER, so you can\n"
-	.string "have it.$"
+	.string "Mooi!\n"
+	.string "Welkom terug, WINGULL!\p"
+	.string "Hè? Wat is dit?\n"
+	.string "Wat heb je daar vast?\p"
+	.string "Een MENTAL HERB?\n"
+	.string "Die heb je vast ergens opgeraapt.\p"
+	.string "Ik ben geen trainer,\n"
+	.string "dus jij mag hem hebben.$"
 
 FortreeCity_House4_Text_FriendsFarAwayThanksToWingull:
-	.string "Thanks to my WINGULL, I have friends\n"
-	.string "who live far away.$"
+	.string "Dankzij mijn WINGULL heb ik\n"
+	.string "vrienden die ver weg wonen.$"
 
 FortreeCity_House4_Text_Wingull:
 	.string "WINGULL: Pihyoh!$"

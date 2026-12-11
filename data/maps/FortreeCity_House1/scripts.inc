@@ -59,37 +59,37 @@ FortreeCity_House1_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House1_Text_YouWillTradeWontYou:
-	.string "Wrooooaaar! I need it!\n"
-	.string "I have to get me a {STR_VAR_1}!\l"
-	.string "I'll do anything for it!\p"
-	.string "…Uh… Did you hear that?\n"
-	.string "My shout from the bottom of my heart?\p"
-	.string "Having heard that, you will trade\n"
-	.string "your {STR_VAR_1} for my {STR_VAR_2},\l"
-	.string "won't you?$"
+	.string "Wroooaaar! Die moet ik hebben!\n"
+	.string "Ik wil zo graag een {STR_VAR_1}!\l"
+	.string "Ik heb er alles voor over!\p"
+	.string "Eh… Heb je dat gehoord?\n"
+	.string "Die kreet kwam recht uit mijn hart.\p"
+	.string "Nu wil je jouw {STR_VAR_1} toch\n"
+	.string "wel ruilen voor mijn {STR_VAR_2}?$"
 
 FortreeCity_House1_Text_MonYouTakeCare:
-	.string "Oh, yeah, right on!\p"
-	.string "{STR_VAR_1}, welcome!\n"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "O ja, geweldig!\p"
+	.string "{STR_VAR_1}, welkom!\n"
+	.string "{STR_VAR_2}, het ga je goed!$"
 
 FortreeCity_House1_Text_ThisIsntAMon:
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "Eh, nee, ik denk het niet.\n"
+	.string "Dat is geen {STR_VAR_1}.$"
 
 FortreeCity_House1_Text_YouWontTradeMe:
-	.string "No? You won't trade me?\n"
-	.string "Even after I bared my heart to you?$"
+	.string "Nee? Wil je niet ruilen?\n"
+	.string "Zelfs nu ik mijn hart heb gelucht?$"
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
-	.string "I'm going to make VOLBEAT super\n"
-	.string "strong from this moment on!\p"
-	.string "I hope you do the same with PLUSLE!$"
+	.string "Ik ga VOLBEAT vanaf nu supersterk\n"
+	.string "maken!\p"
+	.string "Ik hoop dat jij dat ook doet\n"
+	.string "met PLUSLE!$"
 
 FortreeCity_House1_Text_TradingMemoriesWithOthers:
-	.string "Trading POKéMON with others…\p"
-	.string "It's as if you're trading your own\n"
-	.string "memories with other people.$"
+	.string "Pokémon ruilen met anderen…\p"
+	.string "Het is alsof je ook je eigen\n"
+	.string "herinneringen met elkaar deelt.$"
 
 FortreeCity_House1_Text_Zigzagoon:
 	.string "ZIGZAGOON: Gumomoh?$"

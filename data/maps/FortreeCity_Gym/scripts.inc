@@ -134,19 +134,19 @@ FortreeCity_Gym_EventScript_GymStatue::
 	end
 
 FortreeCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, how's it going, CHAMPION-\n"
-	.string "bound {PLAYER}?\p"
-	.string "FORTREE GYM LEADER WINONA is\n"
-	.string "a master of FLYING-type POKéMON.\p"
-	.string "She's waiting at the back of this GYM,\n"
-	.string "behind the rotating doors.\p"
-	.string "She's waiting for new challengers\n"
-	.string "who are trying to take wing!\p"
-	.string "Okay, go for it!$"
+	.string "Hé, {PLAYER}! Hoe gaat het met\n"
+	.string "onze kampioen in spe?\p"
+	.string "WINONA is de gymleider van FORTREE.\n"
+	.string "Ze is meester in vliegende Pokémon.\p"
+	.string "Ze wacht achter in de gym,\n"
+	.string "achter de draaideuren.\p"
+	.string "Daar wacht ze op uitdagers\n"
+	.string "die hun vleugels willen uitslaan!\p"
+	.string "Kom op, je kunt het!$"
 
 FortreeCity_Gym_Text_GymGuidePostVictory:
-	.string "You did it!\n"
-	.string "You've achieved liftoff!$"
+	.string "Het is gelukt!\n"
+	.string "Je bent opgestegen!$"
 
 FortreeCity_Gym_Text_JaredIntro:
 	.string "Ik ben Femke!\p"
@@ -164,156 +164,155 @@ FortreeCity_Gym_Text_JaredPostBattle:
 	.string "Kun jij de GYM LEADER bereiken?$"
 
 FortreeCity_Gym_Text_EdwardoIntro:
-	.string "The lovers of BIRD POKéMON aspire\n"
-	.string "to join this GYM.\p"
-	.string "As a member of the FORTREE GYM,\n"
-	.string "I'm not allowed to lose!$"
+	.string "Fans van vogel-Pokémon dromen ervan\n"
+	.string "om bij deze gym te horen.\p"
+	.string "Als lid van de gym van FORTREE\n"
+	.string "mag ik natuurlijk niet verliezen!$"
 
 FortreeCity_Gym_Text_EdwardoDefeat:
-	.string "It was too much of a load for me\n"
-	.string "to bear…$"
+	.string "Dat was te zwaar voor me…$"
 
 FortreeCity_Gym_Text_EdwardoPostBattle:
-	.string "The world is huge, and there are\n"
-	.string "countless tough TRAINERS.\p"
-	.string "I'm going to keep training and make\n"
-	.string "myself even stronger.$"
+	.string "De wereld is groot en er zijn\n"
+	.string "talloze sterke trainers.\p"
+	.string "Ik blijf trainen om nog\n"
+	.string "sterker te worden.$"
 
 FortreeCity_Gym_Text_FlintIntro:
-	.string "There's no need for WINONA, our GYM\n"
-	.string "LEADER, to deal with you!\p"
-	.string "I'm plenty good enough for you!$"
+	.string "Onze gymleider WINONA hoeft\n"
+	.string "zich niet met jou bezig te houden!\p"
+	.string "Ik kan je prima zelf aan!$"
 
 FortreeCity_Gym_Text_FlintDefeat:
-	.string "WINONA, I…\n"
-	.string "I lost!$"
+	.string "WINONA, ik…\n"
+	.string "Ik heb verloren!$"
 
 FortreeCity_Gym_Text_FlintPostBattle:
-	.string "WINONA is cute and she's strong.\n"
-	.string "She's the ultimate LEADER!\p"
-	.string "Blush…$"
+	.string "WINONA is leuk én sterk.\n"
+	.string "Ze is de beste gymleider!\p"
+	.string "Bloost…$"
 
 FortreeCity_Gym_Text_AshleyIntro:
-	.string "WINONA taught me personally!\n"
-	.string "You can't beat me easily!$"
+	.string "WINONA heeft me zelf getraind!\n"
+	.string "Je verslaat me echt niet zomaar!$"
 
 FortreeCity_Gym_Text_AshleyDefeat:
-	.string "I was beaten…$"
+	.string "Ik ben verslagen…$"
 
 FortreeCity_Gym_Text_AshleyPostBattle:
-	.string "Thanks to WINONA, the people of\n"
-	.string "FORTREE can live without fear.$"
+	.string "Dankzij WINONA kunnen de inwoners\n"
+	.string "van FORTREE zonder angst leven.$"
 
 FortreeCity_Gym_Text_HumbertoIntro:
-	.string "When WINONA takes to battle, her face\n"
-	.string "shines with beautiful determination…\p"
-	.string "I'm not letting you witness that\n"
-	.string "lovely sight!$"
+	.string "Als WINONA vecht, straalt haar\n"
+	.string "gezicht van vastberadenheid…\p"
+	.string "Ik laat jou dat mooie schouwspel\n"
+	.string "niet zien!$"
 
 FortreeCity_Gym_Text_HumbertoDefeat:
-	.string "Urk!\n"
-	.string "I couldn't stop you.$"
+	.string "Oef!\n"
+	.string "Ik kon je niet tegenhouden.$"
 
 FortreeCity_Gym_Text_HumbertoPostBattle:
-	.string "You'd better watch it!\n"
-	.string "Don't get distracted staring at WINONA\l"
-	.string "or you'll go crashing down in a heap!$"
+	.string "Let maar goed op!\n"
+	.string "Als je naar WINONA blijft staren,\l"
+	.string "stort je straks nog neer!$"
 
 FortreeCity_Gym_Text_DariusIntro:
-	.string "You'd better know that there are all\n"
-	.string "sorts of FLYING-type POKéMON.\p"
-	.string "You do know that, right?$"
+	.string "Je moet weten dat er allerlei\n"
+	.string "soorten vliegende Pokémon zijn.\p"
+	.string "Dat wist je toch wel?$"
 
 FortreeCity_Gym_Text_DariusDefeat:
-	.string "You seem to know your stuff!$"
+	.string "Jij weet waar je het over hebt!$"
 
 FortreeCity_Gym_Text_DariusPostBattle:
-	.string "Sure, you beat me all right.\n"
-	.string "But you'd better watch it! Our LEADER\l"
-	.string "WINONA's POKéMON are all business.$"
+	.string "Goed, je hebt me verslagen.\p"
+	.string "Maar let op! De Pokémon van\n"
+	.string "WINONA weten van aanpakken.$"
 
 FortreeCity_Gym_Text_WinonaIntro:
-	.string "I am WINONA. I am the LEADER of\n"
-	.string "the FORTREE POKéMON GYM.\p"
-	.string "I have become one with BIRD POKéMON\n"
-	.string "and have soared the skies…\p"
-	.string "However grueling the battle, we have\n"
-	.string "triumphed with grace…\p"
-	.string "Witness the elegant choreography\n"
-	.string "of BIRD POKéMON and I!$"
+	.string "Ik ben WINONA, de gymleider\n"
+	.string "van FORTREE.\p"
+	.string "Ik ben één geworden met mijn\n"
+	.string "vogel-Pokémon. Samen doorkruisen\l"
+	.string "we de lucht…\p"
+	.string "Hoe zwaar het gevecht ook was,\n"
+	.string "we wonnen steeds met gratie…\p"
+	.string "Kijk hoe sierlijk mijn\n"
+	.string "vogel-Pokémon en ik samen vechten!$"
 
 FortreeCity_Gym_Text_WinonaDefeat:
-	.string "Never before have I seen a TRAINER\n"
-	.string "command POKéMON with more grace\l"
-	.string "than I…\p"
-	.string "In recognition of your prowess,\n"
-	.string "I present to you this GYM BADGE.$"
+	.string "Nog nooit zag ik een trainer\n"
+	.string "die Pokémon sierlijker aanstuurde\l"
+	.string "dan ik…\p"
+	.string "Als erkenning voor je talent\n"
+	.string "geef ik je deze badge.$"
 
 FortreeCity_Gym_Text_ReceivedFeatherBadge:
-	.string "{PLAYER} received the FEATHER BADGE\n"
-	.string "from WINONA.$"
+	.string "{PLAYER} krijgt de FEATHER BADGE\n"
+	.string "van WINONA.$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "With the FEATHER BADGE, all POKéMON up\n"
-	.string "to LV 70, even those received through\l"
-	.string "trades, will obey your every command.\p"
-	.string "You will also be able to use\n"
-	.string "the HM move FLY outside of battle.\p"
-	.string "And this…\n"
-	.string "This is a gift from me.$"
+	.string "Met de FEATHER BADGE luisteren\n"
+	.string "alle Pokémon tot en met niveau 70.\l"
+	.string "Ook Pokémon die je hebt geruild.\p"
+	.string "Je kunt nu ook FLY buiten\n"
+	.string "gevechten gebruiken.\p"
+	.string "En dit…\n"
+	.string "Dit is een cadeau van mij.$"
 
 FortreeCity_Gym_Text_ExplainAerialAce:
-	.string "TM40 contains AERIAL ACE.\p"
-	.string "Its speed…\n"
-	.string "No POKéMON should be able to avoid it.\p"
+	.string "TM40 bevat AERIAL ACE.\p"
+	.string "Die aanval is zo snel dat geen\n"
+	.string "Pokémon hem kan ontwijken.\p"
 	.string "… … … … … …$"
 
 FortreeCity_Gym_Text_RegisteredWinona:
-	.string "Registered GYM LEADER WINONA\n"
-	.string "in the POKéNAV.$"
+	.string "Gymleider WINONA is toegevoegd\n"
+	.string "aan je PokéNav.$"
 
 FortreeCity_Gym_Text_WinonaPostBattle:
-	.string "Though I fell to you, I will remain\n"
-	.string "devoted to BIRD POKéMON.$"
+	.string "Je hebt me verslagen, maar ik blijf\n"
+	.string "mijn vogel-Pokémon trouw.$"
 
 FortreeCity_Gym_Text_GymStatue:
-	.string "FORTREE CITY POKéMON GYM$"
+	.string "POKéMON-GYM VAN FORTREE CITY$"
 
 FortreeCity_Gym_Text_GymStatueCertified:
-	.string "FORTREE CITY POKéMON GYM\p"
-	.string "WINONA'S CERTIFIED TRAINERS:\n"
+	.string "POKéMON-GYM VAN FORTREE CITY\p"
+	.string "ERKENDE TRAINERS VAN WINONA:\n"
 	.string "{PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:
-	.string "WINONA: We humans can never escape\n"
-	.string "gravity's pull on the ground.\p"
-	.string "But by striving for excellence,\n"
-	.string "we have the power to soar!\p"
-	.string "You have scaled the pinnacle as\n"
-	.string "the reigning CHAMPION.\p"
-	.string "Please, allow me to see your power\n"
-	.string "at full flight!$"
+	.string "WINONA: Als mens kun je op de grond\n"
+	.string "niet aan de zwaartekracht ontkomen.\p"
+	.string "Maar als we het beste uit onszelf\n"
+	.string "halen, kunnen we toch opstijgen!\p"
+	.string "Als regerend kampioen heb jij\n"
+	.string "de hoogste top bereikt.\p"
+	.string "Laat me zien hoe sterk je bent\n"
+	.string "als je je vleugels uitslaat!$"
 
 FortreeCity_Gym_Text_WinonaRematchDefeat:
-	.string "I failed to reach your height again…$"
+	.string "Ik kon je weer niet bijbenen…$"
 
 FortreeCity_Gym_Text_WinonaPostRematch:
-	.string "WINONA: Even though I have lost,\n"
-	.string "the wings of my heart remain unbroken.\p"
-	.string "I can rise and soar again and\n"
-	.string "yet again.\p"
-	.string "I am convinced of it!$"
+	.string "WINONA: Ik heb dan wel verloren,\n"
+	.string "maar ik heb mijn vleugels nog.\p"
+	.string "Ik kan weer opstijgen,\n"
+	.string "keer op keer.\p"
+	.string "Daar ben ik van overtuigd!$"
 
 FortreeCity_Gym_Text_WinonaRematchNeedTwoMons:
-	.string "WINONA: We humans can never escape\n"
-	.string "gravity's pull on the ground.\p"
-	.string "But by striving for excellence,\n"
-	.string "we have the power to soar!\p"
-	.string "You have scaled the pinnacle as\n"
-	.string "the reigning CHAMPION.\p"
-	.string "Please, allow me to see your power\n"
-	.string "at full flight!\p"
-	.string "Oh, no… Do you have but one\n"
-	.string "POKéMON with you?\p"
-	.string "Please return with two POKéMON\n"
-	.string "at the very least.$"
+	.string "WINONA: Als mens kun je op de grond\n"
+	.string "niet aan de zwaartekracht ontkomen.\p"
+	.string "Maar als we het beste uit onszelf\n"
+	.string "halen, kunnen we toch opstijgen!\p"
+	.string "Als regerend kampioen heb jij\n"
+	.string "de hoogste top bereikt.\p"
+	.string "Laat me zien hoe sterk je bent\n"
+	.string "als je je vleugels uitslaat!\p"
+	.string "O, wacht… Heb je maar één Pokémon\n"
+	.string "bij je?\p"
+	.string "Kom terug met minstens twee Pokémon.$"
