@@ -168,20 +168,20 @@ Route121_EventScript_RematchCristin::
 	end
 
 Route121_Text_OkayMoveOutToMtPyre:
-	.string "Okay!\n"
-	.string "We're to move out to MT. PYRE!$"
+	.string "Goed!\n"
+	.string "Op naar MT. PYRE!$"
 
 Route121_Text_AheadLoomsMtPyre:
-	.string "Ahead looms MT. PYRE…\p"
-	.string "It is a natural monument to the spirits \n"
-	.string "of departed POKéMON…$"
+	.string "Daar in de verte ligt MT. PYRE…\p"
+	.string "Een natuurlijk monument voor\n"
+	.string "de geesten van overleden Pokémon…$"
 
 Route121_Text_MtPyrePierSign:
-	.string "MT. PYRE PIER\p"
-	.string "…The sign is old and worn out.\n"
-	.string "The words are barely legible…$"
+	.string "STEIGER NAAR MT. PYRE\p"
+	.string "…Het bord is oud en versleten.\n"
+	.string "De tekst is amper leesbaar…$"
 
 Route121_Text_SafariZoneSign:
-	.string "“Filled with rare POKéMON!”\n"
+	.string "Vol met zeldzame Pokémon!\n"
 	.string "SAFARI ZONE$"
 

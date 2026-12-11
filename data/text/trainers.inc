@@ -3157,203 +3157,199 @@ Route120_Text_LeonelPostBattle:
 	.string "battling with your favorite POKéMON.$"
 
 Route121_Text_VanessaIntro:
-	.string "Will you play with my delightfully\n"
-	.string "pretty POKéMON?$"
+	.string "Wil je met mijn prachtige Pokémon\n"
+	.string "spelen?$"
 
 Route121_Text_VanessaDefeat:
-	.string "This isn't what I meant!$"
+	.string "Dat bedoelde ik helemaal niet!$"
 
 Route121_Text_VanessaPostBattle:
-	.string "I'm going to a CONTEST in LILYCOVE.\p"
-	.string "My POKéMON should have no problem\n"
-	.string "sweeping the MASTER CLASS.$"
+	.string "Ik ga naar een concours in LILYCOVE.\p"
+	.string "Mijn Pokémon winnen vast met gemak\n"
+	.string "in de Master Class.$"
 
 Route121_Text_WalterIntro:
-	.string "With my POKéMON, I have traveled\n"
-	.string "to the world's four corners.\p"
-	.string "You might say I have some confidence\n"
-	.string "in my abilities.$"
+	.string "Ik ben met mijn Pokémon de hele\n"
+	.string "wereld over gereisd.\p"
+	.string "Ik vertrouw dus wel op mijn kunnen.$"
 
 Route121_Text_WalterDefeat:
-	.string "Ah, well played.$"
+	.string "Ah, goed gespeeld.$"
 
 Route121_Text_WalterPostBattle:
-	.string "I would like to circle the globe once\n"
-	.string "again with my POKéMON.$"
+	.string "Ik wil nog eens met mijn Pokémon\n"
+	.string "de wereld rond.$"
 
 Route121_Text_WalterRegister:
-	.string "Your POKéMON prowess is remarkable.\n"
-	.string "Allow me to register you as a memento.$"
+	.string "Wat ben jij goed met Pokémon.\n"
+	.string "Ik zet je graag in mijn PokéNav.$"
 
 Route121_Text_WalterRematchIntro:
-	.string "With my POKéMON, I have traveled\n"
-	.string "to the world's four corners.\p"
-	.string "You might say I have some confidence\n"
-	.string "in my abilities.$"
+	.string "Ik ben met mijn Pokémon de hele\n"
+	.string "wereld over gereisd.\p"
+	.string "Ik vertrouw dus wel op mijn kunnen.$"
 
 Route121_Text_WalterRematchDefeat:
-	.string "Ah, well played.$"
+	.string "Ah, goed gespeeld.$"
 
 Route121_Text_WalterPostRematch:
-	.string "Your POKéMON and you…\p"
-	.string "Your prowess together will be\n"
-	.string "considered strong, even overseas.$"
+	.string "Jij en je Pokémon…\p"
+	.string "Samen zouden jullie zelfs in het\n"
+	.string "buitenland indruk maken.$"
 
 Route121_Text_TammyIntro:
-	.string "There are powers beyond our\n"
-	.string "understanding in the world…$"
+	.string "Er zijn krachten op de wereld\n"
+	.string "die wij niet kunnen begrijpen…$"
 
 Route121_Text_TammyDefeat:
-	.string "I have lost…$"
+	.string "Ik heb verloren…$"
 
 Route121_Text_TammyPostBattle:
 	.string "MT. PYRE…\n"
-	.string "There is a mysterious power\l"
-	.string "at work there…$"
+	.string "Daar is een geheimzinnige kracht\l"
+	.string "aan het werk…$"
 
 Route121_Text_KateIntro:
-	.string "KATE: Together, we're fearless!\n"
-	.string "We'll demonstrate how tough we are!$"
+	.string "KATE: Samen durven wij alles!\n"
+	.string "We laten zien hoe sterk we zijn!$"
 
 Route121_Text_KateDefeat:
-	.string "KATE: I blew it in front of my junior\n"
-	.string "student partner…$"
+	.string "KATE: Wat een blunder, waar mijn\n"
+	.string "jongere trainingsmaatje bij is…$"
 
 Route121_Text_KatePostBattle:
-	.string "KATE: When someone's relying on me,\n"
-	.string "I get this urge to look cool in front\l"
-	.string "of them…$"
+	.string "KATE: Als iemand op me rekent,\n"
+	.string "wil ik graag stoer overkomen…$"
 
 Route121_Text_KateNotEnoughMons:
-	.string "KATE: If you've only got one POKéMON,\n"
-	.string "we can't battle with you.\p"
-	.string "That would be bullying.$"
+	.string "KATE: Met maar één Pokémon\n"
+	.string "kun je niet tegen ons vechten.\p"
+	.string "Dat zou niet eerlijk zijn.$"
 
 Route121_Text_JoyIntro:
-	.string "JOY: Together, we're fearless!\n"
-	.string "We'll demonstrate how tough we are!$"
+	.string "JOY: Samen durven wij alles!\n"
+	.string "We laten zien hoe sterk we zijn!$"
 
 Route121_Text_JoyDefeat:
-	.string "JOY: Please forgive me, KATE!$"
+	.string "JOY: Sorry, KATE!$"
 
 Route121_Text_JoyPostBattle:
-	.string "JOY: Ehehe, I'll have to train with KATE,\n"
-	.string "my senior student partner, again.$"
+	.string "JOY: Hihi, ik moet maar weer met\n"
+	.string "KATE gaan trainen. Zij is verder.$"
 
 Route121_Text_JoyNotEnoughMons:
-	.string "JOY: You need at least two POKéMON\n"
-	.string "if you're going to challenge us!$"
+	.string "JOY: Je hebt minstens twee Pokémon\n"
+	.string "nodig om ons uit te dagen!$"
 
 Route121_Text_JessicaIntro:
-	.string "Stop! Have a good look at my precious\n"
-	.string "POKéMON!$"
+	.string "Halt! Kijk eens goed naar\n"
+	.string "mijn kostbare Pokémon!$"
 
 Route121_Text_JessicaDefeat:
-	.string "Oh, how dare you!\n"
-	.string "Don't take it so seriously!$"
+	.string "O, hoe durf je!\n"
+	.string "Neem het toch niet zo serieus!$"
 
 Route121_Text_JessicaPostBattle:
-	.string "Maybe I'll go catch more POKéMON at\n"
-	.string "the SAFARI.$"
+	.string "Misschien vang ik nog wat Pokémon\n"
+	.string "in de Safari Zone.$"
 
 Route121_Text_JessicaRegister:
-	.string "I took it easy on you this time!\n"
-	.string "It won't be that way the next time!$"
+	.string "Ik hield me deze keer in!\n"
+	.string "Volgende keer doe ik dat niet!$"
 
 Route121_Text_JessicaRematchIntro:
-	.string "My precious POKéMON grew!\n"
-	.string "Have a good look!$"
+	.string "Mijn lievelingen zijn gegroeid!\n"
+	.string "Kijk maar eens goed!$"
 
 Route121_Text_JessicaRematchDefeat:
-	.string "Oh, how dare you!\n"
-	.string "You still won't take it easy!$"
+	.string "O, hoe durf je!\n"
+	.string "Je doet nog steeds niet rustig aan!$"
 
 Route121_Text_JessicaPostRematch:
-	.string "Maybe I'll go catch more POKéMON at\n"
-	.string "the SAFARI.$"
+	.string "Misschien vang ik nog wat Pokémon\n"
+	.string "in de Safari Zone.$"
 
 Route121_Text_CristinIntro:
-	.string "I have this routine.\n"
-	.string "Defeat five TRAINERS a day.\l"
-	.string "Guess what? You're number five!$"
+	.string "Ik heb een vaste gewoonte.\n"
+	.string "Ik versla vijf trainers per dag.\l"
+	.string "Raad eens? Jij bent nummer vijf!$"
 
 Route121_Text_CristinDefeat:
-	.string "No!\n"
-	.string "You're horrid!$"
+	.string "Nee!\n"
+	.string "Jij bent gemeen!$"
 
 Route121_Text_CristinPostBattle:
-	.string "I didn't expect to lose this easily…\n"
-	.string "I'll win next time!$"
+	.string "Ik dacht niet dat ik zo snel\n"
+	.string "zou verliezen. Volgende keer win ik!$"
 
 Route121_Text_CristinRegister:
-	.string "That was total humiliation!\n"
-	.string "I won't forget you…\l"
-	.string "Hand over your POKéNAV!$"
+	.string "Wat een afgang!\n"
+	.string "Ik zal je niet vergeten…\l"
+	.string "Geef hier die PokéNav!$"
 
 Route121_Text_CristinRematchIntro:
-	.string "I have this new routine.\n"
-	.string "Defeat ten TRAINERS a day.\l"
-	.string "Guess what? You're number ten!$"
+	.string "Ik heb een nieuwe gewoonte.\n"
+	.string "Ik versla tien trainers per dag.\l"
+	.string "Raad eens? Jij bent nummer tien!$"
 
 Route121_Text_CristinRematchDefeat:
-	.string "Wait! That's nasty!\n"
-	.string "I demand a rematch!$"
+	.string "Wacht! Dat is gemeen!\n"
+	.string "Ik eis een rematch!$"
 
 Route121_Text_CristinPostRematch:
-	.string "An opponent I just can't beat…\n"
-	.string "Snivel…\l"
-	.string "I can't believe this is happening…$"
+	.string "Een tegenstander die ik maar\n"
+	.string "niet kan verslaan…\l"
+	.string "Snif… Dit kan toch niet waar zijn?$"
 
 Route121_Text_CaleIntro:
-	.string "Can't you see that I have all this\n"
-	.string "stuff with me?\p"
-	.string "Despite that, you still insist that\n"
-	.string "we battle?$"
+	.string "Zie je niet hoeveel spullen\n"
+	.string "ik bij me heb?\p"
+	.string "En toch wil je per se vechten?$"
 
 Route121_Text_CaleDefeat:
-	.string "Of course I lost!\n"
-	.string "I'm holding stuff in both hands!$"
+	.string "Natuurlijk heb ik verloren!\n"
+	.string "Ik heb allebei mijn handen vol!$"
 
 Route121_Text_CalePostBattle:
-	.string "I bought too much stuff at\n"
-	.string "the LILYCOVE DEPT. STORE.\p"
-	.string "It's up the road from here.\n"
-	.string "I wish I had a BAG like yours.$"
+	.string "Ik heb te veel gekocht in het\n"
+	.string "warenhuis van LILYCOVE.\p"
+	.string "Het is verderop langs deze weg.\n"
+	.string "Had ik maar zo'n tas als jij.$"
 
 Route121_Text_MylesIntro:
-	.string "There's nothing I love more than\n"
-	.string "checking out other people's POKéMON!$"
+	.string "Ik kijk het liefst naar de Pokémon\n"
+	.string "van andere trainers!$"
 
 Route121_Text_MylesDefeat:
-	.string "Super awesome!$"
+	.string "Echt fantastisch!$"
 
 Route121_Text_MylesPostBattle:
-	.string "They're great, your POKéMON!\n"
-	.string "How do you raise them?$"
+	.string "Wat zijn jouw Pokémon geweldig!\n"
+	.string "Hoe train je ze?$"
 
 Route121_Text_PatIntro:
-	.string "I want everybody to see the POKéMON\n"
-	.string "I've raised!$"
+	.string "Ik wil iedereen de Pokémon laten\n"
+	.string "zien die ik heb grootgebracht!$"
 
 Route121_Text_PatDefeat:
-	.string "Wow!\n"
-	.string "Spectacular!$"
+	.string "Wauw!\n"
+	.string "Spectaculair!$"
 
 Route121_Text_PatPostBattle:
-	.string "I raise every POKéMON with the same\n"
-	.string "love and care--I don't pick favorites.$"
+	.string "Ik verzorg al mijn Pokémon met\n"
+	.string "evenveel liefde. Geen favorieten!$"
 
 Route121_Text_MarcelIntro:
-	.string "My POKéMON have never tasted defeat!\n"
-	.string "On their next win, I'm entering them\l"
-	.string "in CONTESTS.$"
+	.string "Mijn Pokémon hebben nog nooit\n"
+	.string "verloren! Als ze nog eens winnen,\l"
+	.string "schrijf ik ze in voor concoursen.$"
 
 Route121_Text_MarcelDefeat:
-	.string "Oh, now what happened here?$"
+	.string "O, wat is hier nou gebeurd?$"
 
 Route121_Text_MarcelPostBattle:
-	.string "I may have to train my gang some more\n"
-	.string "before entering any CONTEST.$"
+	.string "Ik moet mijn team nog wat trainen\n"
+	.string "voor ik aan een concours meedoe.$"
 
 Route123_Text_WendyIntro:
 	.string "Wil je weten hoe sterk je bent?\n"
