@@ -247,87 +247,86 @@ SSTidalCorridor_Movement_SailorReturn:
 	step_end
 
 SSTidalCorridor_Text_ScottBattleFrontierInvite:
-	.string "SCOTT: Well, hi, hi!\n"
-	.string "{PLAYER}{KUN}, {PLAYER}{KUN}!\p"
-	.string "Something's come up, so I have to\n"
-	.string "disembark, but am I glad to see you!\p"
-	.string "Congratulations, LEAGUE CHAMPION!\p"
-	.string "There's a place I'd like to invite\n"
-	.string "someone like you.\p"
-	.string "It's the…\n"
+	.string "SCOTT: Hé, hallo, {PLAYER}!\p"
+	.string "Er is iets tussengekomen, dus ik\n"
+	.string "moet van boord. Fijn dat ik je zie!\p"
+	.string "Gefeliciteerd, kampioen van de Liga!\p"
+	.string "Ik wil je graag ergens voor\n"
+	.string "uitnodigen.\p"
+	.string "Het is de…\n"
 	.string "BATTLE FRONTIER!\p"
-	.string "What's the place like?\n"
-	.string "You'll understand when you see it!\p"
-	.string "I've spoken with the ship's CAPTAIN\n"
-	.string "about this.\p"
-	.string "The next time you take a ferry,\n"
-	.string "you should be able to sail to\l"
-	.string "the BATTLE FRONTIER.\p"
-	.string "Okay, {PLAYER}{KUN}, I'll be waiting for you\n"
-	.string "at the BATTLE FRONTIER!$"
+	.string "Hoe het er is?\n"
+	.string "Dat snap je zodra je het ziet!\p"
+	.string "Ik heb het met de kapitein\n"
+	.string "van dit schip besproken.\p"
+	.string "De volgende keer dat je de veerboot\n"
+	.string "neemt, kun je ook naar de\l"
+	.string "BATTLE FRONTIER varen.\p"
+	.string "Ik wacht daar op je, {PLAYER}!$"
 
 SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage:
-	.string "This ferry is built to plow through\n"
-	.string "fast-running currents.\p"
-	.string "We hope you enjoy your voyage with us.\n"
-	.string "Feel free to explore the ship.$"
+	.string "Deze veerboot kan door sterke\n"
+	.string "stromingen varen.\p"
+	.string "We wensen je een goede reis.\n"
+	.string "Kijk gerust rond op het schip.$"
 
 SSTidal_Text_HopeYouEnjoyVoyage:
-	.string "We hope you enjoy your voyage on\n"
-	.string "our ferry.$"
+	.string "We wensen je een goede reis\n"
+	.string "op onze veerboot.$"
 
 SSTidal_Text_MadeLandInSlateport:
-	.string "We have made land in SLATEPORT CITY.\n"
-	.string "Thank you for sailing with us.$"
+	.string "We zijn aangekomen in SLATEPORT CITY.\n"
+	.string "Bedankt dat je met ons meevoer.$"
 
 SSTidal_Text_MadeLandInLilycove:
-	.string "We have made land in LILYCOVE CITY.\n"
-	.string "Thank you for sailing with us.$"
+	.string "We zijn aangekomen in LILYCOVE CITY.\n"
+	.string "Bedankt dat je met ons meevoer.$"
 
 SSTidalCorridor_Text_CanRestInCabin2:
-	.string "It'll be some time before we make land,\n"
-	.string "I reckon.\p"
-	.string "You can rest up in your cabin if you'd\n"
-	.string "like. Your cabin's No. 2.\p"
-	.string "The bed in there is soft and plushy.\n"
-	.string "I can attest to how comfy it is!$"
+	.string "Het duurt nog wel even\n"
+	.string "voor we aankomen.\p"
+	.string "Je kunt intussen uitrusten\n"
+	.string "in je hut. Je hebt hut 2.\p"
+	.string "Het bed daar is heerlijk zacht.\n"
+	.string "Dat kan ik je verzekeren!$"
 
 SSTidalCorridor_Text_WeveArrived:
-	.string "We've arrived!$"
+	.string "We zijn aangekomen!$"
 
 SSTidalCorridor_Text_VisitOtherCabins:
-	.string "Go visit other cabins.\n"
-	.string "TRAINERS bored of the boat trip will\l"
-	.string "be itching to battle.$"
+	.string "Kijk gerust in de andere hutten.\n"
+	.string "Trainers die zich vervelen,\l"
+	.string "staan te popelen om te vechten.$"
 
 SSTidalCorridor_Text_EnjoyYourCruise:
-	.string "Enjoy your cruise!$"
+	.string "Veel plezier aan boord!$"
 
 SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole:
-	.string "The horizon spreads beyond\n"
-	.string "the porthole.$"
+	.string "Door de patrijspoort zie je\n"
+	.string "in de verte de horizon.$"
 
 SSTidalCorridor_Text_BrineyWelcomeAboard:
-	.string "MR. BRINEY: Welcome aboard, {PLAYER}{KUN}!\p"
-	.string "They made me honorary captain of\n"
-	.string "the S.S. TIDAL!\p"
-	.string "You can call me CAPTAIN BRINEY now!\p"
-	.string "You know, I retired once before,\n"
-	.string "but when I saw this majestic ship…\p"
-	.string "Let me just say, it stirred my sleeping\n"
-	.string "soul as a sailor!$"
+	.string "MENEER BRINEY: Welkom aan boord,\n"
+	.string "{PLAYER}!\p"
+	.string "Ze hebben me erekapitein gemaakt\n"
+	.string "van de S.S. TIDAL!\p"
+	.string "Je mag nu KAPITEIN BRINEY zeggen!\p"
+	.string "Ik was al met pensioen,\n"
+	.string "maar toen ik dit prachtige schip zag…\p"
+	.string "Daar ging mijn zeemanshart\n"
+	.string "weer sneller van kloppen!$"
 
 SSTidalCorridor_Text_Peeko:
 	.string "PEEKO: Pihyo pihyohyo…$"
 
 SSTidalCorridor_Text_Cabin1:
-	.string "Cabin 1$"
+	.string "Hut 1$"
 
 SSTidalCorridor_Text_Cabin2:
-	.string "Cabin 2$"
+	.string "Hut 2$"
 
 SSTidalCorridor_Text_Cabin3:
-	.string "Cabin 3$"
+	.string "Hut 3$"
 
 SSTidalCorridor_Text_Cabin4:
-	.string "Cabin 4$"
+	.string "Hut 4$"

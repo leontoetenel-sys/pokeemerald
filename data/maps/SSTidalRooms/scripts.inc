@@ -63,113 +63,119 @@ SSTidalRooms_EventScript_Naomi::
 	end
 
 SSTidalRooms_Text_TakeRestOnBed:
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+	.string "Er staat een bed…\n"
+	.string "Even uitrusten.$"
 
 SSTidalRooms_Text_ColtonIntro:
-	.string "I often sail to LILYCOVE CITY.\p"
-	.string "I enjoy attending CONTESTS,\n"
-	.string "you see.$"
+	.string "Ik vaar vaak naar LILYCOVE CITY.\p"
+	.string "Ik ga graag naar concoursen,\n"
+	.string "zie je.$"
 
 SSTidalRooms_Text_ColtonDefeat:
-	.string "That was an enjoyable match!$"
+	.string "Dat was een leuk gevecht!$"
 
 SSTidalRooms_Text_ColtonPostBattle:
-	.string "I get so excited imagining what kinds\n"
-	.string "of POKéMON I'll get to see in the next\l"
-	.string "CONTEST. The anticipation of it thrills!$"
+	.string "Ik ben nu al benieuwd welke\n"
+	.string "Pokémon ik bij het volgende\l"
+	.string "concours zal zien!$"
 
 SSTidalRooms_Text_MicahIntro:
-	.string "Are your friends strong?$"
+	.string "Zijn jouw vrienden sterk?$"
 
 SSTidalRooms_Text_MicahDefeat:
-	.string "Your friends are, indeed, strong.$"
+	.string "Jouw vrienden zijn inderdaad sterk.$"
 
 SSTidalRooms_Text_MicahPostBattle:
-	.string "Friends need not be human.\n"
-	.string "For me, POKéMON are treasured friends!$"
+	.string "Vrienden hoeven geen mensen te zijn.\n"
+	.string "Mijn Pokémon zijn me heel dierbaar!$"
 
 SSTidalRooms_Text_ThomasIntro:
-	.string "Child…\n"
-	.string "Did you knock on the door?$"
+	.string "Zeg, kind…\n"
+	.string "Heb je wel op de deur geklopt?$"
 
 SSTidalRooms_Text_ThomasDefeat:
-	.string "A loss is to be accepted without haste\n"
-	.string "or panic.$"
+	.string "Een nederlaag accepteer je rustig,\n"
+	.string "zonder haast of paniek.$"
 
 SSTidalRooms_Text_ThomasPostBattle:
-	.string "To be never ruffled in any situation is\n"
-	.string "the GENTLEMAN's code of conduct.$"
+	.string "Een heer raakt in geen enkele\n"
+	.string "situatie van zijn stuk.$"
 
 SSTidalRooms_Text_JedIntro:
-	.string "JED: I feel a little shy about this, but…\n"
-	.string "We'll show you our lovey-dovey power!$"
+	.string "JED: Ik schaam me er een beetje\n"
+	.string "voor, maar…\p"
+	.string "We laten je zien hoe sterk\n"
+	.string "onze liefde ons maakt!$"
 
 SSTidalRooms_Text_JedDefeat:
-	.string "JED: Sigh…$"
+	.string "JED: Zucht…$"
 
 SSTidalRooms_Text_JedPostBattle:
-	.string "JED: It's the first time that our lovey-\n"
-	.string "dovey power couldn't prevail!\l"
-	.string "You must be an awesome TRAINER!$"
+	.string "JED: Voor het eerst konden we ook\n"
+	.string "met onze liefde niet winnen!\p"
+	.string "Jij bent vast een geweldige trainer!$"
 
 SSTidalRooms_Text_JedNotEnoughMons:
-	.string "JED: You only have one POKéMON?\n"
-	.string "Isn't that just too lonesome?$"
+	.string "JED: Heb je maar één Pokémon?\n"
+	.string "Is dat niet eenzaam?$"
 
 SSTidalRooms_Text_LeaIntro:
-	.string "LEA: I feel a little silly, but…\n"
-	.string "We'll show you our lovey-dovey power!$"
+	.string "LEA: Ik voel me een beetje\n"
+	.string "onnozel, maar…\p"
+	.string "We laten je zien hoe sterk\n"
+	.string "onze liefde ons maakt!$"
 
 SSTidalRooms_Text_LeaDefeat:
-	.string "LEA: Oh, boo!$"
+	.string "LEA: O, balen!$"
 
 SSTidalRooms_Text_LeaPostBattle:
-	.string "LEA: I can't believe it!\n"
-	.string "Our lovey-dovey power failed…\l"
-	.string "You must be an awesome TRAINER!$"
+	.string "LEA: Ik kan het niet geloven!\n"
+	.string "Zelfs met onze liefde lukte het niet!\p"
+	.string "Jij bent vast een geweldige trainer!$"
 
 SSTidalRooms_Text_LeaNotEnoughMons:
-	.string "LEA: I wanted to battle…\n"
-	.string "But you don't even have two POKéMON…$"
+	.string "LEA: Ik wilde zo graag vechten…\n"
+	.string "Maar je hebt niet eens twee Pokémon.$"
 
 SSTidalRooms_Text_GarretIntro:
-	.string "Ah, you've come just in time.\p"
-	.string "I'm bored, you see.\n"
-	.string "You may entertain me.$"
+	.string "Ah, je komt precies op tijd.\p"
+	.string "Ik verveel me namelijk.\n"
+	.string "Vermaak me maar.$"
 
 SSTidalRooms_Text_GarretDefeat:
-	.string "…That will do.$"
+	.string "…Dat is wel genoeg.$"
 
 SSTidalRooms_Text_GarretPostBattle:
-	.string "Perhaps I shall get Father to acquire\n"
-	.string "a yacht for me.\l"
-	.string "A yacht for me and POKéMON!$"
+	.string "Misschien vraag ik vader wel\n"
+	.string "om een jacht.\p"
+	.string "Een jacht voor mij en mijn Pokémon!$"
 
 SSTidalRooms_Text_NaomiIntro:
-	.string "Oh, you're such an adorable TRAINER.\n"
-	.string "Would you like to have tea?\l"
-	.string "Or would you rather battle?$"
+	.string "O, wat ben jij een lieve trainer.\n"
+	.string "Wil je thee?\p"
+	.string "Of vecht je liever?$"
 
 SSTidalRooms_Text_NaomiDefeat:
-	.string "I see.\n"
-	.string "You're the active sort.$"
+	.string "Ik begrijp het.\n"
+	.string "Jij zit liever niet stil.$"
 
 SSTidalRooms_Text_NaomiPostBattle:
-	.string "A world cruise on a luxury liner has its\n"
-	.string "charms, I must say…\p"
-	.string "But, I will admit there is an appealing\n"
-	.string "side to touring HOENN by ferry.$"
+	.string "Een wereldreis op een luxe\n"
+	.string "cruiseschip heeft zijn charme…\p"
+	.string "Maar HOENN verkennen per veerboot\n"
+	.string "heeft ook wel iets.$"
 
 SSTidalRooms_Text_NotSuspiciousTakeThis:
-	.string "Uh… Hi! I… I'm not acting suspicious!\n"
-	.string "Uh… You can have this! For free!\p"
-	.string "It… Honestly, I didn't SNATCH it from\n"
-	.string "someone! I'd never do such a thing!\l"
-	.string "It's clean! You can use it!$"
+	.string "Eh… Hoi! Ik doe helemaal niet\n"
+	.string "verdacht!\p"
+	.string "Eh… Hier, die mag je hebben! Gratis!\p"
+	.string "Ik heb hem echt niet afgepakt!\n"
+	.string "Zoiets zou ik nooit doen.\p"
+	.string "Er is niks mis mee. Gebruik hem maar!$"
 
 SSTidalRooms_Text_ExplainSnatch:
-	.string "SNATCH steals the beneficial effects\n"
-	.string "of certain moves before they can be\l"
-	.string "used by a foe or ally.$"
+	.string "Met SNATCH pik je het gunstige\n"
+	.string "effect van bepaalde aanvallen in,\l"
+	.string "voordat een tegenstander of\l"
+	.string "bondgenoot ze kan gebruiken.$"
 
