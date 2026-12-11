@@ -39,7 +39,7 @@ PacifidlogTown_Text_NeatHousesOnWater:
 	.string "Ik ben hier geboren!$"
 
 PacifidlogTown_Text_SkyPillarTooScary:
-	.string "De SKY PILLAR?\p"
+	.string "De Hemelpilaar?\p"
 	.string "O, je bedoelt die torenhoge\n"
 	.string "toren een eindje verderop.\p"
 	.string "Ik zou hem niet beklimmen.\n"

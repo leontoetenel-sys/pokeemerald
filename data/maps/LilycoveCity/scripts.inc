@@ -720,7 +720,7 @@ LilycoveCity_Text_ExplainBerryBlender:
 LilycoveCity_Text_HeardTowerCalledSkyPillar:
 	.string "Ik hoor dat er ver op zee\n"
 	.string "ergens een toren staat.\p"
-	.string "Die heet blijkbaar SKY PILLAR.$"
+	.string "Die heet blijkbaar Hemelpilaar.$"
 
 LilycoveCity_Text_SawTallTowerOnRoute131:
 	.string "Ik zag een hoge toren\n"
