@@ -4591,196 +4591,198 @@ Route132_Text_DarcyPostBattle:
 	.string "old man and challenge that other team.$"
 
 Route133_Text_FranklinIntro:
-	.string "Did the currents carry you here, too?\n"
-	.string "This must have been fated.\l"
-	.string "Let's battle!$"
+	.string "Heeft de stroming jou ook hierheen\n"
+	.string "gebracht? Dat moet het lot zijn.\l"
+	.string "Laten we vechten!$"
 
 Route133_Text_FranklinDefeat:
-	.string "Strong!\n"
-	.string "Too much so!$"
+	.string "Sterk!\n"
+	.string "Veel te sterk!$"
 
 Route133_Text_FranklinPostBattle:
-	.string "It's just my luck that a tough TRAINER\n"
-	.string "like you would drift here…\l"
-	.string "I must be cursed…$"
+	.string "Typisch mijn geluk dat zo'n sterke\n"
+	.string "trainer hier aanspoelt…\l"
+	.string "Er rust vast een vloek op me…$"
 
 Route133_Text_DebraIntro:
-	.string "I've led a life of woe and misery…\n"
-	.string "I've been cast away, and this is where\l"
-	.string "I've drifted…$"
+	.string "Mijn leven is één en al ellende…\n"
+	.string "Ik ben aan mijn lot overgelaten\l"
+	.string "en hier aangespoeld…$"
 
 Route133_Text_DebraDefeat:
-	.string "Another loss…$"
+	.string "Alweer verloren…$"
 
 Route133_Text_DebraPostBattle:
-	.string "A life adrift…\n"
-	.string "I don't want it anymore!$"
+	.string "Mijn hele leven maar ronddobberen…\n"
+	.string "Ik ben het zat!$"
 
 Route133_Text_LindaIntro:
-	.string "Welcome!\n"
-	.string "I've been expecting you!$"
+	.string "Welkom!\n"
+	.string "Ik verwachtte je al!$"
 
 Route133_Text_LindaDefeat:
-	.string "No! Please!$"
+	.string "Nee! Alsjeblieft!$"
 
 Route133_Text_LindaPostBattle:
-	.string "A strong child TRAINER…\n"
-	.string "That's so annoying!$"
+	.string "Zo'n jonge trainer en al zo sterk…\n"
+	.string "Wat irritant!$"
 
 Route133_Text_WarrenIntro:
-	.string "I want to win like everyone else, but I\n"
-	.string "won't raise POKéMON like everyone else.$"
+	.string "Ik wil net als iedereen winnen,\n"
+	.string "maar ik train mijn Pokémon\l"
+	.string "op mijn eigen manier.$"
 
 Route133_Text_WarrenDefeat:
-	.string "Darn it!\n"
-	.string "My way is still too slack!$"
+	.string "Verdorie!\n"
+	.string "Ik pak het nog te makkelijk aan!$"
 
 Route133_Text_WarrenPostBattle:
-	.string "It's way more fun to do things the way\n"
-	.string "I want than to be like everybody else.\l"
-	.string "I mean, that's obvious!$"
+	.string "Ik vind het veel leuker om dingen\n"
+	.string "op mijn eigen manier te doen.\l"
+	.string "Dat spreekt toch voor zich?$"
 
 Route133_Text_BeckIntro:
-	.string "I came all the way out here with my\n"
-	.string "BIRD POKéMON.$"
+	.string "Ik ben met mijn vogel-Pokémon\n"
+	.string "helemaal hierheen gevlogen.$"
 
 Route133_Text_BeckDefeat:
-	.string "You…\n"
-	.string "You're stunningly cool!$"
+	.string "Jij…\n"
+	.string "Jij bent echt ontzettend cool!$"
 
 Route133_Text_BeckPostBattle:
-	.string "I'd like to go back to FORTREE,\n"
-	.string "but I've grown to like this place, too.$"
+	.string "Ik wil wel terug naar FORTREE,\n"
+	.string "maar ik ben hier ook gehecht geraakt.$"
 
 Route133_Text_MollieIntro:
-	.string "I must have battled thousands\n"
-	.string "of times. I've lost count.$"
+	.string "Ik heb vast duizenden keren\n"
+	.string "gevochten. Ik ben de tel kwijt.$"
 
 Route133_Text_MollieDefeat:
-	.string "I may have lost thousands of times,\n"
-	.string "but a loss still stings.$"
+	.string "Ik heb misschien duizenden keren\n"
+	.string "verloren, maar het doet nog pijn.$"
 
 Route133_Text_MolliePostBattle:
-	.string "Keep at this, youngster. So you can\n"
-	.string "become like my husband and me.$"
+	.string "Hou vol, jonkie.\n"
+	.string "Dan word je net zo goed als\l"
+	.string "mijn man en ik.$"
 
 Route133_Text_ConorIntro:
-	.string "Young people are too happy to go with\n"
-	.string "the flow. They're without direction.$"
+	.string "Jongeren gaan te makkelijk mee\n"
+	.string "met de stroom. Ze missen richting.$"
 
 Route133_Text_ConorDefeat:
-	.string "You have a firm sense of purpose.$"
+	.string "Jij weet duidelijk waar je heen wilt.$"
 
 Route133_Text_ConorPostBattle:
-	.string "Don't let others lead you astray.\n"
-	.string "Don't lose direction as you grow older.$"
+	.string "Laat anderen je niet van je koers\n"
+	.string "afbrengen. Ook later niet.$"
 
 Route134_Text_JackIntro:
-	.string "Even those POKéMON that can swim are\n"
-	.string "carried along by the rapid currents.$"
+	.string "Zelfs Pokémon die kunnen zwemmen\n"
+	.string "worden door de stroming meegesleurd.$"
 
 Route134_Text_JackDefeat:
-	.string "Aiyeeeeh!$"
+	.string "Aieeee!$"
 
 Route134_Text_JackPostBattle:
-	.string "I think POKéMON enjoy the fast-running\n"
-	.string "currents around these parts.$"
+	.string "Volgens mij vinden Pokémon de\n"
+	.string "sterke stroming hier wel fijn.$"
 
 Route134_Text_LaurelIntro:
-	.string "My LUVDISC are looking for a fun\n"
-	.string "match. Will you join us?$"
+	.string "Mijn LUVDISC hebben zin in een\n"
+	.string "leuk gevecht. Doe je mee?$"
 
 Route134_Text_LaurelDefeat:
-	.string "Oopsie!$"
+	.string "Oeps!$"
 
 Route134_Text_LaurelPostBattle:
-	.string "There's a collector who's after\n"
-	.string "the SCALES of LUVDISC.$"
+	.string "Er is een verzamelaar die op zoek\n"
+	.string "is naar schubben van LUVDISC.$"
 
 Route134_Text_AlexIntro:
-	.string "Okeydokey! That's enough rest, gang!\n"
-	.string "It's time for a match!$"
+	.string "Goed, team! Genoeg gerust.\n"
+	.string "Tijd voor een gevecht!$"
 
 Route134_Text_AlexDefeat:
-	.string "Tuckered out again…$"
+	.string "Nu zijn we weer bekaf…$"
 
 Route134_Text_AlexPostBattle:
-	.string "My BIRD POKéMON get tired quickly after\n"
-	.string "a long flight…$"
+	.string "Mijn vogel-Pokémon worden snel moe\n"
+	.string "na een lange vlucht…$"
 
 Route134_Text_HitoshiIntro:
-	.string "You're a POKéMON TRAINER.\n"
-	.string "No need for words. We battle now.$"
+	.string "Jij bent een Pokémon-trainer.\n"
+	.string "Woorden zijn niet nodig. We vechten.$"
 
 Route134_Text_HitoshiDefeat:
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 Route134_Text_HitoshiPostBattle:
-	.string "It was I who challenged you, and yet\n"
-	.string "I lost. I am deeply shamed…$"
+	.string "Ik daagde jou uit en verloor toch.\n"
+	.string "Ik schaam me diep…$"
 
 Route134_Text_AaronIntro:
-	.string "The savage tide in this area serves to\n"
-	.string "make us stronger than ever.$"
+	.string "Door de wilde stroming hier\n"
+	.string "worden we sterker dan ooit.$"
 
 Route134_Text_AaronDefeat:
-	.string "I willingly concede defeat.$"
+	.string "Ik geef me gewonnen.$"
 
 Route134_Text_AaronPostBattle:
-	.string "We will return for more training at\n"
+	.string "We gaan verder trainen bij\n"
 	.string "METEOR FALLS.\p"
-	.string "If you'd like, you should go, too.\n"
-	.string "It will definitely toughen you up!$"
+	.string "Ga gerust ook eens die kant op.\n"
+	.string "Daar word je zeker sterker van!$"
 
 Route134_Text_KelvinIntro:
-	.string "O-our boat!\n"
-	.string "The tide carried it away!$"
+	.string "O-onze boot!\n"
+	.string "De stroming heeft hem meegenomen!$"
 
 Route134_Text_KelvinDefeat:
-	.string "Awawawawah!\n"
-	.string "Please, stop! Please!$"
+	.string "Waah!\n"
+	.string "Stop, alsjeblieft!$"
 
 Route134_Text_KelvinPostBattle:
-	.string "If we can't SURF, how are we supposed\n"
-	.string "to get home?\p"
-	.string "Actually, I know a fainted POKéMON\n"
-	.string "can still SURF, but it feels wrong.$"
+	.string "Hoe komen we thuis zonder SURF?\p"
+	.string "Ik weet dat een uitgeschakelde\n"
+	.string "Pokémon nog kan surfen, maar\l"
+	.string "dat voelt niet goed.$"
 
 Route134_Text_MarleyIntro:
-	.string "Can your POKéMON dodge our\n"
-	.string "lightning-quick attacks?$"
+	.string "Kunnen je Pokémon onze\n"
+	.string "bliksemsnelle aanvallen ontwijken?$"
 
 Route134_Text_MarleyDefeat:
-	.string "I never knew such a technique existed!\n"
-	.string "You've defeated us thoroughly.$"
+	.string "Ik wist niet dat zo'n techniek\n"
+	.string "bestond! Je hebt ons dik verslagen.$"
 
 Route134_Text_MarleyPostBattle:
-	.string "I haven't lost my passion for speed.\n"
-	.string "I will try harder.$"
+	.string "Mijn liefde voor snelheid blijft.\n"
+	.string "Ik ga harder trainen.$"
 
 Route134_Text_ReynaIntro:
-	.string "My POKéMON can't be taken down\n"
-	.string "easily!$"
+	.string "Mijn Pokémon krijg je niet zomaar\n"
+	.string "klein!$"
 
 Route134_Text_ReynaDefeat:
-	.string "You're kidding!\n"
-	.string "Explain how I lost!$"
+	.string "Dat meen je niet!\n"
+	.string "Leg uit hoe ik heb verloren!$"
 
 Route134_Text_ReynaPostBattle:
 	.string "Haha!\n"
-	.string "You won, all right!\p"
-	.string "I'll work my way back up by taking on\n"
-	.string "TRAINERS I happen to meet!$"
+	.string "Jij hebt echt gewonnen!\p"
+	.string "Ik kom weer op niveau door te\n"
+	.string "vechten tegen wie ik tegenkom!$"
 
 Route134_Text_HudsonIntro:
-	.string "Listen, have you seen another SAILOR\n"
-	.string "around here?$"
+	.string "Zeg, heb je hier nog een andere\n"
+	.string "zeeman gezien?$"
 
 Route134_Text_HudsonDefeat:
-	.string "Now, that's something!$"
+	.string "Nou, dat was me wat!$"
 
 Route134_Text_HudsonPostBattle:
-	.string "Our boat drifted out to sea.\p"
-	.string "My buddy's a timid fellow, so I'm\n"
-	.string "worried about him.$"
+	.string "Onze boot is de zee op gedreven.\p"
+	.string "Mijn maat schrikt nogal snel.\n"
+	.string "Ik maak me zorgen om hem.$"
