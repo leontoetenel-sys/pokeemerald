@@ -722,7 +722,7 @@ Route108_Text_JeromePostBattle:
 
 Route108_Text_MatthewIntro:
 	.string "Ahoy! Ga jij ook naar\n"
-	.string "het ABANDONED SHIP?$"
+	.string "het verlaten schip?$"
 
 Route108_Text_MatthewDefeated:
 	.string "Ik zink!\n"
@@ -730,7 +730,7 @@ Route108_Text_MatthewDefeated:
 
 Route108_Text_MatthewPostBattle:
 	.string "Sommige mensen gaan zelfs\n"
-	.string "het ABANDONED SHIP in.$"
+	.string "het verlaten schip in.$"
 
 Route108_Text_TaraIntro:
 	.string "Mijn vriendje zei dat ik er\n"
