@@ -289,219 +289,214 @@ BattleFrontier_OutsideWest_EventScript_PokefanF::
 	end
 
 BattleFrontier_OutsideWest_Text_BattleDomeSign:
-	.string "This is the BATTLE DOME!\n"
-	.string "Your path to the invincible superstar!$"
+	.string "Dit is de BATTLE DOME!\n"
+	.string "Word een onverslaanbare superster!$"
 
 BattleFrontier_OutsideWest_Text_BattleFactorySign:
-	.string "This is the BATTLE FACTORY!\n"
-	.string "Seek out the toughest POKéMON!$"
+	.string "Dit is de BATTLE FACTORY!\n"
+	.string "Ga op zoek naar de sterkste Pokémon!$"
 
 BattleFrontier_OutsideWest_Text_BattlePikeSign:
-	.string "This is the BATTLE PIKE!\n"
-	.string "Choose one of three paths!$"
+	.string "Dit is de BATTLE PIKE!\n"
+	.string "Kies één van drie doorgangen!$"
 
 BattleFrontier_OutsideWest_Text_ThisIsBattleTower:
-	.string "This is the BATTLE TOWER.\p"
-	.string "TRAINERS bring their best-raised\n"
-	.string "POKéMON for elimination-style matches.$"
+	.string "Dit is de BATTLE TOWER.\p"
+	.string "Trainers nemen hun best getrainde\n"
+	.string "Pokémon mee voor knock-outduels.$"
 
 BattleFrontier_OutsideWest_Text_MayISeeYourTicket:
-	.string "Hello, are you here for the ferry?\n"
-	.string "May I see your TICKET?$"
+	.string "Hallo, kom je voor de veerboot?\n"
+	.string "Mag ik je ticket zien?$"
 
 BattleFrontier_OutsideWest_Text_MustHaveTicketToBoard:
-	.string "{PLAYER} doesn't have the TICKET…\p"
-	.string "I'm terribly sorry.\p"
-	.string "You must have a TICKET to board\n"
-	.string "the ferry.$"
+	.string "{PLAYER} heeft geen ticket…\p"
+	.string "Het spijt me.\p"
+	.string "Je hebt een ticket nodig\n"
+	.string "om aan boord te gaan.$"
 
 BattleFrontier_OutsideWest_Text_WhereWouldYouLikeToGo:
-	.string "{PLAYER} flashed the TICKET.\p"
-	.string "Perfect! That's all you need!\p"
-	.string "And where would you like to go?$"
+	.string "{PLAYER} laat het ticket zien.\p"
+	.string "Prima, meer heb je niet nodig!\p"
+	.string "Waar wil je heen?$"
 
 BattleFrontier_OutsideWest_Text_SlateportItIs:
-	.string "SLATEPORT CITY it is, then!$"
+	.string "Naar SLATEPORT CITY dus!$"
 
 BattleFrontier_OutsideWest_Text_LilycoveItIs:
-	.string "LILYCOVE CITY it is, then!$"
+	.string "Naar LILYCOVE CITY dus!$"
 
 BattleFrontier_OutsideWest_Text_SailWithUsAnotherTime:
-	.string "Please sail with us another time!$"
+	.string "Vaar gerust een andere keer mee!$"
 
 BattleFrontier_OutsideWest_Text_PleaseBoardFerry:
-	.string "Please board the ferry and wait for\n"
-	.string "departure.$"
+	.string "Ga aan boord en wacht\n"
+	.string "tot de veerboot vertrekt.$"
 
 BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo:
-	.string "Then, where would you like to go?$"
+	.string "Waar wil je dan heen?$"
 
 BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends:
-	.string "I'm the best out of all my friends.\n"
-	.string "But here…\l"
-	.string "I've been useless!$"
+	.string "Van al mijn vrienden ben ik\n"
+	.string "de beste. Maar hier…\l"
+	.string "Hier bak ik er niks van!$"
 
 BattleFrontier_OutsideWest_Text_CantFindBattleTower:
-	.string "I want to go to the BATTLE TOWER,\n"
-	.string "but I can't find it even though I have\l"
-	.string "a map of the BATTLE FRONTIER.\p"
-	.string "This place is just too big!$"
+	.string "Ik wil naar de BATTLE TOWER,\n"
+	.string "maar zelfs met een kaart kan ik\l"
+	.string "hem niet vinden.\p"
+	.string "Dit terrein is veel te groot!$"
 
 BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere:
-	.string "I wanted to take a challenge as soon\n"
-	.string "as I arrived here.\p"
-	.string "But on the way, I got seasick…\n"
+	.string "Ik wilde meteen na aankomst\n"
+	.string "aan een uitdaging beginnen.\p"
+	.string "Maar onderweg werd ik zeeziek…\n"
 	.string "Urrrrp…$"
 
 BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere:
-	.string "It's not as if just anyone can come\n"
-	.string "here, you know?\p"
-	.string "Only those TRAINERS who've been\n"
-	.string "recognized as tough are brought here.\p"
-	.string "That's why many TRAINERS don't even\n"
-	.string "know about the BATTLE FRONTIER.$"
+	.string "Je komt hier niet zomaar, hoor.\p"
+	.string "Alleen trainers die hebben laten\n"
+	.string "zien hoe sterk ze zijn, worden\l"
+	.string "uitgenodigd.\p"
+	.string "Daarom weten veel trainers niet\n"
+	.string "eens dat de BATTLE FRONTIER bestaat.$"
 
 BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons:
-	.string "Hey, bro…\p"
-	.string "Are you sure we can make challenges\n"
-	.string "even if we don't have any POKéMON?$"
+	.string "Hé, broer…\p"
+	.string "Weet je zeker dat we ook zonder\n"
+	.string "Pokémon kunnen meedoen?$"
 
 BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons:
-	.string "Uh…\n"
-	.string "I'm sure it'll be okay.\p"
-	.string "I think…\p"
-	.string "But remember that big scary guy?\n"
-	.string "He said, “I'll lend you POKéMON!”$"
+	.string "Eh…\n"
+	.string "Het komt vast goed. Denk ik…\p"
+	.string "Weet je nog, die grote enge man?\n"
+	.string "Hij zei dat hij ons Pokémon leent!$"
 
 BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons:
-	.string "That's the BATTLE FACTORY.\n"
-	.string "You can rent strong POKéMON there.\p"
-	.string "But it makes me wonder.\n"
-	.string "Who's raising those rental POKéMON?$"
+	.string "Dat is de BATTLE FACTORY.\n"
+	.string "Daar kun je sterke Pokémon huren.\p"
+	.string "Maar wie heeft die huur-Pokémon\n"
+	.string "eigenlijk getraind?$"
 
 BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper:
-	.string "I'm scared of going into the BATTLE\n"
-	.string "PIKE because of SEVIPER…\p"
-	.string "B-but I came all the way here, so I will\n"
-	.string "try to conquer everything!\l"
-	.string "…Shudder…$"
+	.string "Ik durf de BATTLE PIKE bijna\n"
+	.string "niet in vanwege SEVIPER…\p"
+	.string "M-maar ik ben al zo ver gekomen.\n"
+	.string "Nu ga ik alles proberen!\l"
+	.string "Brrr…$"
 
 BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors:
-	.string "Let's play rock, paper, scissors!\n"
-	.string "One, two, three!\p"
+	.string "Steen, papier, schaar!\n"
+	.string "Eén, twee, drie!\p"
 	.string "… … … … … …$"
 
 BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge:
-	.string "Yay! I won!\n"
-	.string "I will take the BATTLE PIKE challenge!$"
+	.string "Hoera, ik heb gewonnen!\n"
+	.string "Ik ga de BATTLE PIKE proberen!$"
 
 BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge:
-	.string "Oh, no…\n"
-	.string "I lost.\p"
-	.string "I guess I'm not very lucky today.\n"
-	.string "I'll put off my BATTLE PIKE challenge\l"
-	.string "until tomorrow.$"
+	.string "O nee…\n"
+	.string "Ik heb verloren.\p"
+	.string "Ik heb vandaag geen geluk.\n"
+	.string "Ik wacht tot morgen met de\l"
+	.string "BATTLE PIKE.$"
 
 BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling:
-	.string "I believe I'm the only person here who,\n"
-	.string "for some unknown reason, would choose\l"
-	.string "fishing over battling.\p"
-	.string "Huh? You can't catch anything here?\n"
-	.string "That's disappointing…$"
+	.string "Volgens mij ben ik de enige hier\n"
+	.string "die liever vist dan vecht.\p"
+	.string "Hè? Je kunt hier niks vangen?\n"
+	.string "Wat jammer…$"
 
 BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol:
-	.string "Today, I'm going to keep battling, no\n"
-	.string "matter what, until I get a Symbol.$"
+	.string "Vandaag blijf ik vechten\n"
+	.string "tot ik een symbool heb!$"
 
 BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome:
-	.string "Oh? You're off to challenge\n"
-	.string "the BATTLE DOME?\p"
-	.string "I'll wish you the best of luck.\n"
-	.string "Let us both win our way up and meet\l"
-	.string "in challenges.$"
+	.string "O? Ga jij naar de BATTLE DOME?\p"
+	.string "Veel succes!\n"
+	.string "Hopelijk komen we allebei ver\l"
+	.string "en treffen we elkaar daar.$"
 
 BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa:
-	.string "Grandpa, over here!\n"
-	.string "The BATTLE DOME is here!\l"
-	.string "Go get 'em, Grandpa!$"
+	.string "Opa, hierheen!\n"
+	.string "Hier is de BATTLE DOME!\l"
+	.string "Zet hem op, opa!$"
 
 BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe:
-	.string "Ah, so this here is the BATTLE DOME?\n"
-	.string "I won't let GENTLEMEN beat me!\p"
-	.string "But where is the entrance?$"
+	.string "Ah, dus dit is de BATTLE DOME?\n"
+	.string "Ik laat me door geen heer verslaan!\p"
+	.string "Maar waar is de ingang?$"
 
 BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo:
-	.string "There used to be nothing here not all\n"
-	.string "that long ago.\p"
-	.string "But, now look at this place! Amazing!\n"
-	.string "I'll bring my mother out to see this.$"
+	.string "Nog niet zo lang geleden stond\n"
+	.string "hier helemaal niets.\p"
+	.string "Kijk nu eens! Geweldig!\n"
+	.string "Mijn moeder moet dit ook zien.$"
 
 BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier:
-	.string "I've finally arrived at the BATTLE\n"
-	.string "FRONTIER!\p"
-	.string "I'm sure to grab attention with\n"
-	.string "my looks and ability!$"
+	.string "Ik ben eindelijk bij de\n"
+	.string "BATTLE FRONTIER!\p"
+	.string "Met mijn uiterlijk en talent\n"
+	.string "val ik vast op!$"
 
 BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople:
-	.string "Munch, munch…\p"
-	.string "It looks like this square's filled with\n"
-	.string "tough people.\p"
-	.string "Munch, munch…$"
+	.string "Nom, nom…\p"
+	.string "Het plein staat vol met sterke\n"
+	.string "trainers, zo te zien.\p"
+	.string "Nom, nom…$"
 
 BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike:
-	.string "Crunch, munch…\p"
-	.string "A while back, I met this older girl\n"
-	.string "at the BATTLE PIKE.\p"
-	.string "She had these eyes that were scary\n"
-	.string "in a real ornery way.\p"
-	.string "Crunch, munch…\p"
-	.string "She got all furious: “Will you quit\n"
-	.string "eating!” Then she whaled on me.\p"
-	.string "It was a hair-raising kind of\n"
-	.string "scary experience, sure enough.\p"
-	.string "Crunch, munch…$"
+	.string "Knapper, knabbel…\p"
+	.string "Ik ontmoette eens een ouder meisje\n"
+	.string "bij de BATTLE PIKE.\p"
+	.string "Haar ogen keken zo nors\n"
+	.string "dat ik er bang van werd.\p"
+	.string "Knapper, knabbel…\p"
+	.string "Ze werd woest en riep dat ik moest\n"
+	.string "stoppen met eten. Toen maakte ze\l"
+	.string "me in met haar Pokémon.\p"
+	.string "De schrik zat er goed in, hoor.\p"
+	.string "Knapper, knabbel…$"
 
 BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet:
-	.string "Huh? Will you listen to yourself?\n"
-	.string "That's nothing!\p"
-	.string "Why, the last time I cheered for him,\n"
-	.string "our eyes met and sparks flew!$"
+	.string "Hè? Hoor jezelf eens!\n"
+	.string "Dat stelt niks voor!\p"
+	.string "De vorige keer dat ik juichte\n"
+	.string "keken we elkaar aan en het vonkte!$"
 
 BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering:
-	.string "Whaaaaaat?!\n"
+	.string "Wááát?!\n"
 	.string "Pfft!\p"
-	.string "That only happened because\n"
-	.string "I happened to be sitting next to you!\p"
-	.string "The DOME ACE only looked our way\n"
-	.string "because my cheering was so loud!$"
+	.string "Dat kwam alleen doordat ik\n"
+	.string "toevallig naast je zat!\p"
+	.string "De kampioen van de DOME keek\n"
+	.string "omdat ík zo hard juichte!$"
 
 BattleFrontier_OutsideWest_Text_DomeAceIsMine:
-	.string "Oh, shush!\n"
-	.string "Keep that racket down!\p"
-	.string "You fair-weather fans should stick\n"
-	.string "to cheering for some GYM LEADER!\p"
-	.string "The DOME ACE is mine!\n"
-	.string "The only idol for me!$"
+	.string "Stil toch!\n"
+	.string "Wat een lawaai!\p"
+	.string "Jullie juichen alleen als hij wint.\n"
+	.string "Ga maar achter een gymleider aan!\p"
+	.string "De kampioen van de DOME is van mij!\n"
+	.string "Hij is mijn enige idool!$"
 
 BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers:
-	.string "Those people squabbling over there…\p"
-	.string "It's hard to believe, but they once\n"
-	.string "were TRAINERS, and good ones, too.\p"
-	.string "They used to be incredibly tough,\n"
-	.string "and they were famous, too.\p"
-	.string "But they were obliterated by this\n"
-	.string "certain TRAINER at a tournament.\p"
-	.string "They were so thoroughly whipped,\n"
-	.string "they became smitten by the TRAINER.\p"
-	.string "Now they're just fans of the TRAINER.\n"
-	.string "They go cheer for their idol at the\l"
-	.string "BATTLE DOME every day now.$"
+	.string "Die mensen die daar ruziën…\p"
+	.string "Je zou het haast niet geloven,\n"
+	.string "maar het waren ooit goede trainers.\p"
+	.string "Ze waren beresterk en beroemd.\p"
+	.string "Tot één trainer ze tijdens een\n"
+	.string "toernooi allemaal versloeg.\p"
+	.string "Ze werden zo hard ingemaakt\n"
+	.string "dat ze fan van die trainer werden.\p"
+	.string "Nu moedigen ze hun idool elke dag\n"
+	.string "aan bij de BATTLE DOME.$"
 
 BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier:
-	.string "I heard a rumor that someone saw\n"
-	.string "a POKéMON with an unusually long tail\l"
-	.string "somewhere in the BATTLE FRONTIER.\p"
-	.string "It must be adorable. I'm sure of it…\p"
-	.string "Oh, challenges can wait. I feel driven\n"
-	.string "to find the delightful creature!$"
+	.string "Iemand zou een Pokémon met\n"
+	.string "een ongewoon lange staart hebben\l"
+	.string "gezien in de BATTLE FRONTIER.\p"
+	.string "Hij is vast ontzettend schattig…\p"
+	.string "Die uitdagingen kunnen wachten.\n"
+	.string "Ik wil hem vinden!$"
 
