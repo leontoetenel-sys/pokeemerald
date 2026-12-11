@@ -4374,120 +4374,123 @@ Route130_Text_SantiagoPostBattle:
 	.string "I'm one happy guy…$"
 
 Route131_Text_RichardIntro:
-	.string "The sea is teeming with POKéMON.\n"
-	.string "It's not easy swimming, I tell you.$"
+	.string "De zee krioelt van de Pokémon.\n"
+	.string "Zwemmen valt hier niet mee, hoor.$"
 
 Route131_Text_RichardDefeat:
-	.string "POKéMON raised by TRAINERS are\n"
-	.string "seriously tough…$"
+	.string "Pokémon die door trainers worden\n"
+	.string "opgevoed, zijn echt sterk…$"
 
 Route131_Text_RichardPostBattle:
-	.string "Gasp… Gasp…\n"
-	.string "I'm wiped out…\p"
-	.string "The going's easy. It's the leaving\n"
-	.string "that's the hard part.\p"
-	.string "Will I have any energy left to make\n"
-	.string "the return trip?$"
+	.string "Hijg… Hijg…\n"
+	.string "Ik ben bekaf…\p"
+	.string "De heenweg is makkelijk.\n"
+	.string "Terugkomen is het lastige.\p"
+	.string "Heb ik nog genoeg energie\n"
+	.string "om terug te zwemmen?$"
 
 Route131_Text_HermanIntro:
-	.string "The sea… The sea… The sea…\n"
-	.string "The sea as far as these eyes can see!\l"
-	.string "I'm sick and tired of the sea!$"
+	.string "De zee… De zee… De zee…\n"
+	.string "Zo ver ik kan kijken alleen zee!\l"
+	.string "Ik ben die zee helemaal zat!$"
 
 Route131_Text_HermanDefeat:
-	.string "Bleah!$"
+	.string "Bah!$"
 
 Route131_Text_HermanPostBattle:
-	.string "Bored I am by the sea, but swim I must.\p"
-	.string "I'm a born swimmer!\n"
-	.string "That's what I am.$"
+	.string "Die zee verveelt me, maar ik\n"
+	.string "moet zwemmen.\p"
+	.string "Ik ben een geboren zwemmer!\n"
+	.string "Zo zit ik in elkaar.$"
 
 Route131_Text_SusieIntro:
-	.string "Hi, sweetie, wait!\n"
-	.string "We should battle, you and I!$"
+	.string "Hé, schat, wacht even!\n"
+	.string "Jij en ik moeten eens vechten!$"
 
 Route131_Text_SusieDefeat:
-	.string "You're tough in spite of the way\n"
-	.string "you look!$"
+	.string "Je bent sterker dan je eruitziet!$"
 
 Route131_Text_SusiePostBattle:
-	.string "Did you see a guy over there who whines\n"
-	.string "that he's bored of the sea?\p"
-	.string "That's all talk.\n"
-	.string "He's hopelessly in love with the sea!$"
+	.string "Zag je die man die klaagt dat\n"
+	.string "hij de zee beu is?\p"
+	.string "Dat is maar praat.\n"
+	.string "Die man is smoor op de zee!$"
 
 Route131_Text_KaraIntro:
-	.string "Why do men love bathing suits so much?\p"
-	.string "They all ogle me!$"
+	.string "Waarom houden mannen toch zo\n"
+	.string "van badpakken?\p"
+	.string "Ze staren me allemaal aan!$"
 
 Route131_Text_KaraDefeat:
-	.string "I'm out of my depth!$"
+	.string "Dit gaat me boven de pet!$"
 
 Route131_Text_KaraPostBattle:
-	.string "Maybe it's not my bathing suit that\n"
-	.string "makes men look. It must be my beauty!$"
+	.string "Misschien staren ze niet\n"
+	.string "naar mijn badpak.\p"
+	.string "Dan moet het wel door mijn\n"
+	.string "schoonheid komen!$"
 
 Route131_Text_ReliIntro:
-	.string "RELI: We'll work together as siblings\n"
-	.string "to take you on!$"
+	.string "RELI: Samen zijn we sterk!\n"
+	.string "Als broer en zus dagen we je uit!$"
 
 Route131_Text_ReliDefeat:
-	.string "RELI: We couldn't win even though we\n"
-	.string "worked together…$"
+	.string "RELI: Zelfs samen lukte het\n"
+	.string "ons niet om te winnen…$"
 
 Route131_Text_ReliPostBattle:
-	.string "RELI: The people of PACIFIDLOG are\n"
-	.string "together with the sea and POKéMON from\l"
-	.string "the time they are born.$"
+	.string "RELI: Wie in PACIFIDLOG geboren\n"
+	.string "wordt, leeft van jongs af aan\l"
+	.string "met de zee en Pokémon.$"
 
 Route131_Text_ReliNotEnoughMons:
-	.string "RELI: You don't have two POKéMON?\n"
-	.string "We can't enjoy a battle, then.$"
+	.string "RELI: Heb je geen twee Pokémon?\n"
+	.string "Dan kunnen we niet vechten.$"
 
 Route131_Text_IanIntro:
-	.string "IAN: I'm doing my best together with\n"
-	.string "my sis!$"
+	.string "IAN: Ik doe samen met mijn zus\n"
+	.string "mijn uiterste best!$"
 
 Route131_Text_IanDefeat:
-	.string "IAN: I did my best with my sis,\n"
-	.string "but we still couldn't win…$"
+	.string "IAN: Mijn zus en ik deden ons best,\n"
+	.string "maar winnen lukte toch niet…$"
 
 Route131_Text_IanPostBattle:
-	.string "IAN: You know how PACIFIDLOG is\n"
-	.string "a floating town?\p"
-	.string "So, wherever there is the sea,\n"
-	.string "that's a part of PACIFIDLOG!$"
+	.string "IAN: Je weet toch dat PACIFIDLOG\n"
+	.string "een drijvend dorp is?\p"
+	.string "Dus overal waar zee is,\n"
+	.string "ligt een stukje PACIFIDLOG!$"
 
 Route131_Text_IanNotEnoughMons:
-	.string "IAN: If you have two POKéMON,\n"
-	.string "we'll take you on!$"
+	.string "IAN: Als je twee Pokémon bij je\n"
+	.string "hebt, dagen we je uit!$"
 
 Route131_Text_TaliaIntro:
-	.string "If you can beat me, I'll give you some\n"
-	.string "great information!$"
+	.string "Als je me verslaat, heb ik\n"
+	.string "een goede tip voor je!$"
 
 Route131_Text_TaliaDefeat:
-	.string "Oh?\n"
-	.string "Did I lose?$"
+	.string "Hè?\n"
+	.string "Heb ik verloren?$"
 
 Route131_Text_TaliaPostBattle:
-	.string "There is an odd place nearby.\n"
-	.string "There's a huge tower there.\l"
-	.string "Why don't you go take a look?$"
+	.string "Hier vlakbij ligt een vreemde plek.\n"
+	.string "Er staat een enorme toren.\l"
+	.string "Waarom ga je niet even kijken?$"
 
 Route131_Text_KevinIntro:
-	.string "The people of PACIFIDLOG are\n"
-	.string "a peaceful bunch.\p"
-	.string "They never get angry.\n"
-	.string "That goes for me, too.$"
+	.string "De mensen in PACIFIDLOG zijn\n"
+	.string "heel rustig.\p"
+	.string "Ze worden nooit boos.\n"
+	.string "Ik ook niet.$"
 
 Route131_Text_KevinDefeat:
-	.string "Oops!$"
+	.string "Oeps!$"
 
 Route131_Text_KevinPostBattle:
-	.string "Tch! …Oh, wait.\n"
-	.string "I'm not angry. Honestly!\p"
-	.string "But, boy, you're strong!\n"
+	.string "Tss! …O, wacht.\n"
+	.string "Ik ben niet boos. Echt niet!\p"
+	.string "Maar zeg, wat ben jij sterk!\n"
 	.string "Hahaha!$"
 
 Route132_Text_GilbertIntro:
