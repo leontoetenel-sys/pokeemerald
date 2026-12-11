@@ -1024,7 +1024,7 @@ static const u8 sBlueOrbDesc[] = _(
 
 static const u8 sScannerDesc[] = _(
     "Een apparaat uit\n"
-    "het ABANDONED SHIP.");
+    "het verlaten schip.");
 
 static const u8 sGoGogglesDesc[] = _(
     "Een bril die je\n"
@@ -1038,27 +1038,27 @@ static const u8 sMeteoriteDesc[] = _(
 static const u8 sRoom1KeyDesc[] = _(
     "Sleutel van een\n"
     "deur in het\n"
-    "ABANDONED SHIP.");
+    "verlaten schip.");
 
 static const u8 sRoom2KeyDesc[] = _(
     "Sleutel van een\n"
     "deur in het\n"
-    "ABANDONED SHIP.");
+    "verlaten schip.");
 
 static const u8 sRoom4KeyDesc[] = _(
     "Sleutel van een\n"
     "deur in het\n"
-    "ABANDONED SHIP.");
+    "verlaten schip.");
 
 static const u8 sRoom6KeyDesc[] = _(
     "Sleutel van een\n"
     "deur in het\n"
-    "ABANDONED SHIP.");
+    "verlaten schip.");
 
 static const u8 sStorageKeyDesc[] = _(
     "Sleutel van de\n"
     "opslagruimte in het\n"
-    "ABANDONED SHIP.");
+    "verlaten schip.");
 
 static const u8 sRootFossilDesc[] = _(
     "Fossiel van een\n"

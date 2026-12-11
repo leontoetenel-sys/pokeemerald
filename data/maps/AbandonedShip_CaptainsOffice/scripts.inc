@@ -24,13 +24,13 @@ AbandonedShip_CaptainsOffice_EventScript_ThisIsSSCactus::
 
 AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner:
 	.string "Ik onderzoek dit schip voor\n"
-	.string "CAPT. STERN.\p"
+	.string "kapitein STERN.\p"
 	.string "Hij vroeg me ook een SCANNER\n"
 	.string "te zoeken, maar zonder succes...$"
 
 AbandonedShip_CaptainsOffice_Text_OhCanYouDeliverScanner:
 	.string "O! Dat is een SCANNER!\p"
-	.string "Wil jij die naar CAPT. STERN\n"
+	.string "Wil jij die naar kapitein STERN\n"
 	.string "brengen?\p"
 	.string "Ik wil dit schip nog wat\n"
 	.string "verder onderzoeken.$"

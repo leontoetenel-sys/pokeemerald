@@ -148,8 +148,8 @@ AbandonedShip_HiddenFloorCorridors_Text_Rm6DoorIsLocked:
 	.string "Er staat “KAMER 6” op de deur.$"
 
 AbandonedShip_HiddenFloorCorridors_Text_InsertedKey:
-	.string "{PLAYER} steekt de KEY in het\n"
+	.string "{PLAYER} steekt de sleutel in het\n"
 	.string "slot en draait hem om.\p"
-	.string "De KEY blijft vastzitten,\n"
+	.string "De sleutel blijft vastzitten,\n"
 	.string "maar de deur gaat open.$"
 

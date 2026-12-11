@@ -76,9 +76,9 @@ AbandonedShip_Corridors_B1F_Text_DoorIsLocked:
 	.string "Er staat “OPSLAG” op de deur.$"
 
 AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
-	.string "{PLAYER} steekt de STORAGE KEY\n"
+	.string "{PLAYER} steekt de opslagsleutel\n"
 	.string "in het slot en draait hem om.\p"
-	.string "De KEY blijft vastzitten,\n"
+	.string "De sleutel blijft vastzitten,\n"
 	.string "maar de deur gaat open.$"
 
 AbandonedShip_Text_TheDoorIsOpen:
