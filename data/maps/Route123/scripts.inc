@@ -171,19 +171,19 @@ Route123_EventScript_RematchFernando::
 	end
 
 Route123_Text_LoveGrassMonsHaveAny:
-	.string "I love GRASS-type POKéMON!\p"
-	.string "Do you have any GRASS-type POKéMON?$"
+	.string "Ik ben dol op gras-Pokémon!\p"
+	.string "Heb jij er ook een?$"
 
 Route123_Text_YouLikeGrassMonsTooHaveThis:
-	.string "Oh?\p"
-	.string "You like GRASS-type POKéMON, too,\n"
-	.string "don't you?\p"
-	.string "I'm so happy, you can have this!\n"
-	.string "It's a token of our friendship.$"
+	.string "O?\p"
+	.string "Ben jij ook dol op gras-Pokémon?\p"
+	.string "Daar word ik zo blij van! Pak aan.\n"
+	.string "Een cadeautje voor onze vriendschap.$"
 
 Route123_Text_CheckTreesWithMyGrassMon:
-	.string "I check trees with my GRASS-type\n"
-	.string "POKéMON. I'm like a tree doctor.$"
+	.string "Met mijn gras-Pokémon kijk ik\n"
+	.string "of bomen gezond zijn. Ik ben\l"
+	.string "een soort boomdokter.$"
 
 Route123_Text_RouteSign:
 	.string "{RIGHT_ARROW} ROUTE 123\n"
@@ -191,8 +191,8 @@ Route123_Text_RouteSign:
 
 Route123_Text_RouteSignMtPyre:
 	.string "{UP_ARROW} MT. PYRE\n"
-	.string "“Forbidden to the faint of heart.”$"
+	.string "Wie bang is, kan beter omkeren.$"
 
 Route123_Text_BerryMastersHouse:
-	.string "BERRY MASTER'S HOUSE$"
+	.string "HUIS VAN DE BESSENMEESTER$"
 

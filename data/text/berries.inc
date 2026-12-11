@@ -89,47 +89,47 @@ LilycoveCity_Text_PokeblocksSuitPokemon:
 	.string "{POKEBLOCK}S perfectly suit POKéMON.$"
 
 Route123_BerryMastersHouse_Text_YoureDeservingOfBerry:
-	.string "You may call me the BERRY MASTER.\p"
-	.string "I dream of filling the world with\n"
-	.string "beautiful flowers, so I raise BERRIES\l"
-	.string "and hand them out to everyone.\p"
-	.string "You're deserving of one!$"
+	.string "Noem me maar de Bessenmeester.\p"
+	.string "Ik droom van een wereld vol bloemen.\n"
+	.string "Daarom kweek ik bessen en deel\l"
+	.string "ik ze uit aan iedereen.\p"
+	.string "Jij verdient er ook een!$"
 
 Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother:
-	.string "Why be stingy?\n"
-	.string "Take another!$"
+	.string "Waarom zou ik zuinig doen?\n"
+	.string "Neem er nog een!$"
 
 Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop:
-	.string "Be sure to visit the PRETTY PETAL\n"
-	.string "flower shop near RUSTBORO.\p"
-	.string "Let flowers fill the world!$"
+	.string "Ga ook eens langs bij bloemenwinkel\n"
+	.string "PRETTY PETAL, bij RUSTBORO.\p"
+	.string "Laat de hele wereld bloeien!$"
 
 Route123_BerryMastersHouse_Text_DoneForToday:
-	.string "I'm done for today.\n"
-	.string "Come again another day.\p"
-	.string "Let flowers fill the world!$"
+	.string "Ik ben klaar voor vandaag.\n"
+	.string "Kom een andere dag terug.\p"
+	.string "Laat de hele wereld bloeien!$"
 
 Route123_BerryMastersHouse_Text_HeardAGoodSayingLately:
-	.string "The way my husband grows BERRIES,\n"
-	.string "oh, he's the best in the world.\p"
-	.string "He makes me proud, that he does.\p"
-	.string "Incidentally, child, have you heard\n"
-	.string "a good saying lately?$"
+	.string "Mijn man kweekt de beste bessen\n"
+	.string "van de hele wereld.\p"
+	.string "Ik ben zo trots op hem.\p"
+	.string "Zeg, heb jij laatst nog\n"
+	.string "een mooie uitspraak gehoord?$"
 
 Route123_BerryMastersHouse_Text_InspirationalTakeThis:
-	.string "Ah! What a remarkable saying!\n"
-	.string "Inspirational, it is!\p"
-	.string "I want you to have this.$"
+	.string "Ah! Wat een bijzondere uitspraak!\n"
+	.string "Daar krijg ik inspiratie van.\p"
+	.string "Dit is voor jou.$"
 
 Route123_BerryMastersHouse_Text_GoodSayingTakeThis:
-	.string "Oh! A good saying it is.\n"
-	.string "You're quite remarkable.\p"
-	.string "I want you to have this.$"
+	.string "O! Dat is een mooie uitspraak.\n"
+	.string "Bijzonder hoor.\p"
+	.string "Dit is voor jou.$"
 
 Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife:
-	.string "Our four grandchildren should become\n"
-	.string "more accomplished than my husband.\p"
-	.string "Joy never goes out of my life!$"
+	.string "Onze vier kleinkinderen zullen\n"
+	.string "nog beter worden dan mijn man.\p"
+	.string "Ik blijf me maar verheugen!$"
 
 Route123_BerryMastersHouse_Text_Ah:
 	.string "Ah…$"

@@ -3356,97 +3356,94 @@ Route121_Text_MarcelPostBattle:
 	.string "before entering any CONTEST.$"
 
 Route123_Text_WendyIntro:
-	.string "Want to determine how strong you are?\n"
-	.string "I'll be the test!$"
+	.string "Wil je weten hoe sterk je bent?\n"
+	.string "Dan ben ik jouw proef!$"
 
 Route123_Text_WendyDefeat:
-	.string "You passed with flying colors!$"
+	.string "Je bent met vlag en wimpel geslaagd!$"
 
 Route123_Text_WendyPostBattle:
-	.string "To best even me…\n"
-	.string "Your strength is marvelous!$"
+	.string "Zelfs mij heb je verslagen…\n"
+	.string "Wat ben jij sterk!$"
 
 Route123_Text_BraxtonIntro:
-	.string "You seem to have a big collection\n"
-	.string "of GYM BADGES.\p"
-	.string "Let me see if you're actually worthy of\n"
-	.string "those BADGES!$"
+	.string "Je hebt al heel wat gymbadges.\p"
+	.string "Laat eens zien of je ze verdient!$"
 
 Route123_Text_BraxtonDefeat:
-	.string "Oh, you're worthy, all right!$"
+	.string "Jazeker, jij verdient ze!$"
 
 Route123_Text_BraxtonPostBattle:
-	.string "You did your BADGES proud in that\n"
-	.string "match!$"
+	.string "Dat gevecht deed je badges eer aan!$"
 
 Route123_Text_VioletIntro:
-	.string "They say that good times are filled\n"
-	.string "with good aromas.$"
+	.string "Ze zeggen dat mooie momenten\n"
+	.string "altijd lekker ruiken.$"
 
 Route123_Text_VioletDefeat:
-	.string "Oh…\n"
-	.string "I smell the bitter scent of misery…$"
+	.string "O…\n"
+	.string "Ik ruik de bittere geur van verlies…$"
 
 Route123_Text_VioletPostBattle:
-	.string "The BERRY MASTER's garden is filled\n"
-	.string "with uplifting fragrances.$"
+	.string "In de tuin van de Bessenmeester\n"
+	.string "ruikt het heerlijk.$"
 
 Route123_Text_CameronIntro:
-	.string "Being a psychic is about willpower.\p"
-	.string "I've willed myself not to lose to\n"
-	.string "anyone. That makes me strong!$"
+	.string "Paranormale kracht vraagt wilskracht.\p"
+	.string "Ik heb mezelf wijsgemaakt dat ik\n"
+	.string "van niemand verlies. Dat helpt!$"
 
 Route123_Text_CameronDefeat:
-	.string "I feel sad…$"
+	.string "Ik voel me verdrietig…$"
 
 Route123_Text_CameronPostBattle:
-	.string "Being a psychic is about willpower.\n"
-	.string "I thought I wouldn't lose to you…$"
+	.string "Paranormale kracht vraagt wilskracht.\n"
+	.string "Ik dacht dat ik niet zou verliezen…$"
 
 Route123_Text_CameronRegister:
-	.string "I sense it!\n"
-	.string "You and I shall battle again!\l"
-	.string "I can't tell if I'll win, though…\p"
-	.string "Let's see your POKéNAV.$"
+	.string "Ik voel het!\n"
+	.string "Jij en ik gaan weer vechten!\l"
+	.string "Of ik win, kan ik nog niet zien…\p"
+	.string "Laat je PokéNav eens zien.$"
 
 Route123_Text_CameronRematchIntro:
-	.string "I've convinced myself that I won't\n"
-	.string "lose anymore. That makes me strong!$"
+	.string "Ik heb mezelf overtuigd: verliezen\n"
+	.string "doe ik niet meer. Dat maakt me sterk!$"
 
 Route123_Text_CameronRematchDefeat:
-	.string "I feel sad…$"
+	.string "Ik voel me verdrietig…$"
 
 Route123_Text_CameronPostRematch:
-	.string "I should train at MT. PYRE…\n"
-	.string "I'll never beat you this way…$"
+	.string "Ik moet trainen op MT. PYRE…\n"
+	.string "Zo win ik nooit van je…$"
 
 Route123_Text_JackiIntro:
-	.string "Don't be too happy if your POKéMON\n"
-	.string "develop psychic powers.\p"
-	.string "You need to refine those powers to\n"
-	.string "make them really useful.$"
+	.string "Juich niet te vroeg als je Pokémon\n"
+	.string "paranormale krachten krijgen.\p"
+	.string "Pas met veel oefening worden\n"
+	.string "die krachten echt nuttig.$"
 
 Route123_Text_JackiDefeat:
-	.string "Overwhelmed!$"
+	.string "Overrompeld!$"
 
 Route123_Text_JackiPostBattle:
-	.string "We all have psychic powers.\n"
-	.string "We've just forgotten how to use them.$"
+	.string "We hebben allemaal zulke krachten.\n"
+	.string "We zijn vergeten hoe we ze gebruiken.$"
 
 Route123_Text_JackiRegister:
-	.string "I would like to face you again.\n"
-	.string "Is that okay with you?$"
+	.string "Ik zou graag weer tegen je vechten.\n"
+	.string "Vind je dat goed?$"
 
 Route123_Text_JackiRematchIntro:
-	.string "Have you awoken the psychic powers\n"
-	.string "within you?$"
+	.string "Heb je de paranormale krachten\n"
+	.string "in jezelf al gewekt?$"
 
 Route123_Text_JackiRematchDefeat:
-	.string "Astounding!$"
+	.string "Ongelooflijk!$"
 
 Route123_Text_JackiPostRematch:
-	.string "Your power with POKéMON…\n"
-	.string "That could be a psychic power, too.$"
+	.string "Hoe jij met Pokémon omgaat…\n"
+	.string "Dat is misschien ook een gave.$"
 
 Route123_Text_MiuIntro:
 	.string "JET: Mijn Haunter zegt Boo!$"
@@ -3480,133 +3477,131 @@ Route123_Text_YukiNotEnoughMons:
 
 Route123_Text_KindraIntro:
 	.string "MT. PYRE…\n"
-	.string "Where the spirits of POKéMON sleep…\l"
-	.string "Will your POKéMON sleep?$"
+	.string "Waar de geesten van Pokémon rusten…\l"
+	.string "Zullen jouw Pokémon ook slapen?$"
 
 Route123_Text_KindraDefeat:
-	.string "Overflowing with vitality…$"
+	.string "Ze bruisen van het leven…$"
 
 Route123_Text_KindraPostBattle:
 	.string "MT. PYRE…\n"
-	.string "Where the spirits of POKéMON sleep…\p"
-	.string "It must overflow with a power that\n"
-	.string "soothes spirits…$"
+	.string "Waar de geesten van Pokémon rusten…\p"
+	.string "Daar moet een kracht zijn\n"
+	.string "die geesten tot rust brengt…$"
 
 Route123_Text_FernandoIntro:
-	.string "I'll turn your lights out while\n"
-	.string "I rip through this tune!$"
+	.string "Ik laat bij jou het licht uitgaan\n"
+	.string "terwijl ik dit nummer speel!$"
 
 Route123_Text_FernandoDefeat:
-	.string "Hey, hold it!\n"
-	.string "I was still playing the intro!$"
+	.string "Hé, wacht even!\n"
+	.string "Ik zat nog in de intro!$"
 
 Route123_Text_FernandoPostBattle:
-	.string "You're rock steady.\n"
-	.string "I'd like to write a tune about you.$"
+	.string "Jij staat als een rots.\n"
+	.string "Ik wil een nummer over je schrijven.$"
 
 Route123_Text_FernandoRegister:
-	.string "The next time, lend your ears to\n"
-	.string "the full tune, will you?$"
+	.string "Luister je de volgende keer\n"
+	.string "naar het hele nummer?$"
 
 Route123_Text_FernandoRematchIntro:
-	.string "Today's the day I'm going to do it!\n"
-	.string "I'll turn out your lights before\l"
-	.string "I finish singing my song!$"
+	.string "Vandaag gaat het me lukken!\n"
+	.string "Bij jou gaat het licht uit\l"
+	.string "voordat ik klaar ben met zingen!$"
 
 Route123_Text_FernandoRematchDefeat:
-	.string "Hey, hold it!\n"
-	.string "I haven't even hit the chorus!$"
+	.string "Hé, wacht even!\n"
+	.string "Ik was nog niet bij het refrein!$"
 
 Route123_Text_FernandoPostRematch:
-	.string "I thought you'd be so enthralled\n"
-	.string "by my tune, you'd lose.$"
+	.string "Ik dacht dat je zo op zou gaan\n"
+	.string "in mijn nummer dat je zou verliezen.$"
 
 Route123_Text_DavisIntro:
-	.string "This is my awesome BUG POKéMON!\n"
-	.string "My big brother got it for me.$"
+	.string "Kijk, mijn sterke insect-Pokémon!\n"
+	.string "Mijn grote broer gaf hem aan mij.$"
 
 Route123_Text_DavisDefeat:
-	.string "Waaaah!\n"
-	.string "You meanie!$"
+	.string "Wèèèh!\n"
+	.string "Gemeen!$"
 
 Route123_Text_DavisPostBattle:
-	.string "Don't tell my brother I lost.\n"
-	.string "You have to keep it a secret!$"
+	.string "Zeg niet tegen mijn broer dat ik\n"
+	.string "verloren heb. Het is ons geheim!$"
 
 Route123_Text_JazmynIntro:
-	.string "My confidence will get a boost by\n"
-	.string "beating someone obviously strong!$"
+	.string "Als ik iemand versla die duidelijk\n"
+	.string "sterk is, krijg ik meer vertrouwen.$"
 
 Route123_Text_JazmynDefeat:
-	.string "There goes my confidence…$"
+	.string "Daar gaat mijn zelfvertrouwen…$"
 
 Route123_Text_JazmynPostBattle:
-	.string "They say that you can't judge a person\n"
-	.string "by their appearance.\p"
-	.string "But often, their looks don't lie…$"
+	.string "Ze zeggen dat je mensen niet op hun\n"
+	.string "uiterlijk kunt beoordelen.\p"
+	.string "Maar vaak liegt hun uiterlijk niet…$"
 
 Route123_Text_FrederickIntro:
-	.string "Hello, child!\n"
-	.string "Can you spare some time?$"
+	.string "Hallo daar!\n"
+	.string "Heb je even tijd?$"
 
 Route123_Text_FrederickDefeat:
-	.string "Ah, a mighty capable child!\n"
-	.string "Let me contribute to your allowance.$"
+	.string "Zo, jij kunt er wat van!\n"
+	.string "Hier, wat extra zakgeld.$"
 
 Route123_Text_FrederickPostBattle:
-	.string "Contribute to your allowance?\n"
-	.string "Wasn't the prize money enough?$"
+	.string "Extra zakgeld?\n"
+	.string "Was het prijzengeld niet genoeg?$"
 
 Route123_Text_AlbertoIntro:
-	.string "I have to tell you, BIRD POKéMON\n"
-	.string "are my obsession!\p"
-	.string "Birds are cool!\n"
-	.string "They're the best!$"
+	.string "Ik ben helemaal gek op vogel-Pokémon!\p"
+	.string "Vogels zijn geweldig!\n"
+	.string "Ze zijn de allerbeste!$"
 
 Route123_Text_AlbertoDefeat:
-	.string "Even in defeat, BIRD POKéMON are cool!$"
+	.string "Ook als ik verlies, blijven\n"
+	.string "vogel-Pokémon geweldig!$"
 
 Route123_Text_AlbertoPostBattle:
-	.string "I gather BIRD POKéMON feathers that\n"
-	.string "scatter during battles.\p"
-	.string "I'm going to make a hat with\n"
-	.string "BIRD POKéMON feathers.$"
+	.string "Ik raap veren op die vogel-Pokémon\n"
+	.string "tijdens gevechten verliezen.\p"
+	.string "Ik ga er een hoed van maken.$"
 
 Route123_Text_EdIntro:
-	.string "When there are no TRAINERS around,\n"
-	.string "I let my POKéMON battle each other.\l"
-	.string "I watch them.$"
+	.string "Als er geen trainers zijn, laat ik\n"
+	.string "mijn Pokémon met elkaar vechten.\l"
+	.string "Ik kijk dan toe.$"
 
 Route123_Text_EdDefeat:
-	.string "I kind of like your POKéMON.$"
+	.string "Jouw Pokémon bevallen me wel.$"
 
 Route123_Text_EdPostBattle:
-	.string "Hehe, I'm swiping your battling ideas!\n"
-	.string "I think they'll make me better.$"
+	.string "Hehe, ik pik je tactieken in!\n"
+	.string "Daar word ik vast beter van.$"
 
 Route123_Text_JonasIntro:
-	.string "I lay in ambush, and a TRAINER has\n"
-	.string "landed in my trap!$"
+	.string "Ik lag op de loer en nu is er\n"
+	.string "een trainer in mijn val gelopen!$"
 
 Route123_Text_JonasDefeat:
-	.string "If you don't lose, how am I supposed\n"
-	.string "to have fun playing ninja?$"
+	.string "Hoe kan ik nou leuk ninja spelen\n"
+	.string "als jij niet verliest?$"
 
 Route123_Text_JonasPostBattle:
-	.string "I'm going to ambush a weaker-looking\n"
-	.string "TRAINER next time.$"
+	.string "Volgende keer overval ik een trainer\n"
+	.string "die er wat minder sterk uitziet.$"
 
 Route123_Text_KayleyIntro:
-	.string "I just bought this parasol.\n"
-	.string "My cuteness should be up by a third!$"
+	.string "Ik heb net deze parasol gekocht.\n"
+	.string "Nu ben ik vast een derde schattiger!$"
 
 Route123_Text_KayleyDefeat:
-	.string "You're better than me by about\n"
-	.string "five times!$"
+	.string "Jij bent wel vijf keer zo goed!$"
 
 Route123_Text_KayleyPostBattle:
-	.string "Using accessories effectively is\n"
-	.string "the secret behind fashion appeal.$"
+	.string "Het geheim van een mooie outfit?\n"
+	.string "De juiste accessoires kiezen.$"
 
 Route124_Text_SpencerIntro:
 	.string "Hey, are you lost at sea?\p"
