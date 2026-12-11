@@ -4152,124 +4152,126 @@ Route127_Text_AthenaPostBattle:
 	.string "and sky, it feels as if time slows down.$"
 
 Route128_Text_IsaiahIntro:
-	.string "EVER GRANDE CITY is still a long ways\n"
-	.string "away…$"
+	.string "EVER GRANDE CITY is nog ver weg…$"
 
 Route128_Text_IsaiahDefeat:
-	.string "My first victory seems to be far\n"
-	.string "away, too…$"
+	.string "Mijn eerste overwinning lijkt\n"
+	.string "ook nog ver weg…$"
 
 Route128_Text_IsaiahPostBattle:
-	.string "My whole life has been about losing,\n"
-	.string "but I will never give up!$"
+	.string "Ik verlies al mijn hele leven,\n"
+	.string "maar ik geef nooit op!$"
 
 Route128_Text_IsaiahRegister:
-	.string "I know I'm not good now, but I think\n"
-	.string "I can win eventually.\p"
-	.string "Please register me in your POKéNAV.$"
+	.string "Ik ben nu nog niet zo goed, maar\n"
+	.string "ooit ga ik winnen.\p"
+	.string "Wil je me in je PokéNav zetten?$"
 
 Route128_Text_IsaiahRematchIntro:
-	.string "I'm still feeling good. I'll keep on\n"
-	.string "swimming to EVER GRANDE CITY.$"
+	.string "Ik voel me nog prima. Ik zwem\n"
+	.string "verder naar EVER GRANDE CITY.$"
 
 Route128_Text_IsaiahRematchDefeat:
-	.string "I've yet to taste my first victory…$"
+	.string "Ik heb nog altijd geen enkele\n"
+	.string "overwinning behaald…$"
 
 Route128_Text_IsaiahPostRematch:
-	.string "I'll eventually reach EVER GRANDE CITY\n"
-	.string "where I can eventually win…$"
+	.string "Ooit kom ik in EVER GRANDE CITY aan.\n"
+	.string "En dan ga ik eindelijk winnen…$"
 
 Route128_Text_KatelynIntro:
-	.string "You have to swim, cycle, and then run\n"
-	.string "a marathon in a triathlon.\p"
-	.string "It's a grueling race that consists\n"
-	.string "of three events.$"
+	.string "Bij een triatlon zwem je, fiets je\n"
+	.string "en loop je daarna een marathon.\p"
+	.string "Drie onderdelen, één zware race.$"
 
 Route128_Text_KatelynDefeat:
-	.string "A POKéMON battle is grueling, too…$"
+	.string "Een Pokémon-gevecht is ook zwaar…$"
 
 Route128_Text_KatelynPostBattle:
-	.string "I have to ride a BIKE next, but…\n"
-	.string "I'm about to throw in the towel…$"
+	.string "Hierna moet ik nog fietsen, maar…\n"
+	.string "Ik sta op het punt op te geven…$"
 
 Route128_Text_KatelynRegister:
-	.string "Well, I may as well make the best\n"
-	.string "of this. I'd like a rematch sometime.$"
+	.string "Ik maak er maar het beste van.\n"
+	.string "Zullen we later nog eens vechten?$"
 
 Route128_Text_KatelynRematchIntro:
-	.string "A triathlon is long. But I guess the\n"
-	.string "road to become the POKéMON CHAMPION\l"
-	.string "is also a long and grueling one.$"
+	.string "Een triatlon is lang, maar de weg\n"
+	.string "naar de kampioenstitel is ook\l"
+	.string "lang en zwaar, denk ik.$"
 
 Route128_Text_KatelynRematchDefeat:
-	.string "A POKéMON battle really is harsh\n"
-	.string "and unforgiving…$"
+	.string "Een Pokémon-gevecht is echt\n"
+	.string "hard en genadeloos…$"
 
 Route128_Text_KatelynPostRematch:
-	.string "You should give serious thought to\n"
-	.string "challenges on VICTORY ROAD.$"
+	.string "Denk goed na over de uitdagingen\n"
+	.string "die je op VICTORY ROAD tegenkomt.$"
 
 Route128_Text_AlexaIntro:
-	.string "We've been working so hard to mount\n"
-	.string "a POKéMON LEAGUE challenge…\p"
-	.string "We can't afford to lose now!$"
+	.string "We hebben zo hard getraind voor\n"
+	.string "de Pokémon League…\p"
+	.string "We kunnen het ons niet veroorloven\n"
+	.string "om nu te verliezen!$"
 
 Route128_Text_AlexaDefeat:
-	.string "Oh!\n"
-	.string "How could this happen?!$"
+	.string "O!\n"
+	.string "Hoe kan dat nou?!$"
 
 Route128_Text_AlexaPostBattle:
-	.string "After all I've done to get here,\n"
-	.string "I won't give up after one setback.$"
+	.string "Na alles wat ik heb gedaan om hier\n"
+	.string "te komen, geef ik na één tegenslag\l"
+	.string "niet op.$"
 
 Route128_Text_RubenIntro:
-	.string "There is no stronger TRAINER than I!$"
+	.string "Er is geen trainer sterker dan ik!$"
 
 Route128_Text_RubenDefeat:
-	.string "This can't be!$"
+	.string "Dit kan niet!$"
 
 Route128_Text_RubenPostBattle:
-	.string "There probably is no stronger TRAINER\n"
-	.string "than you!$"
+	.string "Er is vast geen trainer\n"
+	.string "sterker dan jij!$"
 
 Route128_Text_WayneIntro:
-	.string "I want to visit EVER GRANDE, so I\n"
-	.string "caught myself a POKéMON that knows\l"
-	.string "the move WATERFALL to crest the falls.$"
+	.string "Ik wil naar EVER GRANDE. Daarom\n"
+	.string "ving ik een Pokémon met WATERFALL,\l"
+	.string "zodat ik de waterval op kan.$"
 
 Route128_Text_WayneDefeat:
-	.string "I'm crestfallen!$"
+	.string "Nou zit ik aan de grond!$"
 
 Route128_Text_WaynePostBattle:
-	.string "Awww, phooey!\p"
-	.string "My POKéMON knows WATERFALL, but\n"
-	.string "I don't have the SOOTOPOLIS GYM BADGE!$"
+	.string "Bah, wat balen!\p"
+	.string "Mijn Pokémon kent WATERFALL,\n"
+	.string "maar ik heb de badge van\l"
+	.string "SOOTOPOLIS nog niet!$"
 
 Route128_Text_HarrisonIntro:
-	.string "You're looking awfully tough.\n"
-	.string "I wonder if I can win?$"
+	.string "Je ziet er erg sterk uit.\n"
+	.string "Zou ik kunnen winnen?$"
 
 Route128_Text_HarrisonDefeat:
-	.string "Ouch!\n"
-	.string "I guess it was impossible to win.$"
+	.string "Au!\n"
+	.string "Winnen zat er kennelijk niet in.$"
 
 Route128_Text_HarrisonPostBattle:
-	.string "There are tough TRAINERS galore\n"
-	.string "around EVER GRANDE.\p"
-	.string "Do you think I may be out\n"
-	.string "of my league?$"
+	.string "Bij EVER GRANDE wemelt het van\n"
+	.string "de sterke trainers.\p"
+	.string "Denk je dat ik hier boven\n"
+	.string "mijn niveau vecht?$"
 
 Route128_Text_CarleeIntro:
-	.string "The sunlight seems to be more harsh\n"
-	.string "in this area.$"
+	.string "De zon lijkt hier feller\n"
+	.string "te schijnen.$"
 
 Route128_Text_CarleeDefeat:
-	.string "I couldn't see very well because of\n"
-	.string "the sun's glare.$"
+	.string "Ik kon niet goed zien\n"
+	.string "door het felle zonlicht.$"
 
 Route128_Text_CarleePostBattle:
-	.string "I should go back soon.\n"
-	.string "I need to reapply my sunscreen.$"
+	.string "Ik moet maar gauw terug.\n"
+	.string "Ik moet me opnieuw insmeren.$"
 
 Route129_Text_ChaseIntro:
 	.string "Dit is mijn eerste triatlon.\n"
