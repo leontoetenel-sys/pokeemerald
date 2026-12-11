@@ -906,8 +906,8 @@ gText_PokerusExplanation::
 	.include "data/text/surf.inc"
 
 gText_DoorOpenedFarAway::
-	.string "It sounded as if a door opened\n"
-	.string "somewhere far away.$"
+	.string "Het klonk alsof ergens ver weg\n"
+	.string "een deur openging.$"
 
 gText_BigHoleInTheWall::
 	.string "Er zit een groot gat in de muur.$"
