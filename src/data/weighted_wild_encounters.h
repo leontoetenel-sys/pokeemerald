@@ -42,9 +42,8 @@ static const struct WeightedWildPokemon sWeighted_ROUTE101_land_mons[] = {
     {{2, 3, SPECIES_WURMPLE}, 45},
     {{2, 3, SPECIES_POOCHYENA}, 33},
     {{2, 3, SPECIES_ZIGZAGOON}, 10},
-    {{2, 3, SPECIES_RATTATA}, 4},
-    {{2, 3, SPECIES_SENTRET}, 4},
-    {{2, 3, SPECIES_PIDGEY}, 4},
+    {{2, 3, SPECIES_RATTATA}, 6},
+    {{2, 3, SPECIES_PIDGEY}, 6},
 };
 static const struct WildPokemonInfo gRoute101_land_mons_info = {
     .encounterRate = 20,
