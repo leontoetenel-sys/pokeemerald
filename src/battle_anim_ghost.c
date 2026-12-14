@@ -10,6 +10,8 @@
 #include "trig.h"
 #include "util.h"
 
+static void AnimLastResortOrb(struct Sprite *);
+static void AnimLastResortOrbImpact(struct Sprite *);
 static void AnimConfuseRayBallBounce(struct Sprite *);
 static void AnimConfuseRayBallBounce_Step1(struct Sprite *);
 static void AnimConfuseRayBallBounce_Step2(struct Sprite *);
@@ -52,6 +54,17 @@ static const union AffineAnimCmd sAffineAnim_ConfuseRayBallBounce[] =
 static const union AffineAnimCmd *const sAffineAnims_ConfuseRayBallBounce[] =
 {
     sAffineAnim_ConfuseRayBallBounce,
+};
+
+const struct SpriteTemplate gLastResortOrbSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_YELLOW_BALL,
+    .paletteTag = ANIM_TAG_YELLOW_BALL,
+    .oam = &gOamData_AffineOff_ObjNormal_16x16,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = AnimLastResortOrb,
 };
 
 const struct SpriteTemplate gConfuseRayBallBounceSpriteTemplate =
@@ -216,6 +229,23 @@ static const struct SpriteTemplate sMonMoveCircularSpriteTemplate =
     .affineAnims = gDummySpriteAffineAnimTable,
     .callback = AnimMonMoveCircular,
 };
+
+static void AnimLastResortOrb(struct Sprite *sprite)
+{
+    InitSpritePosToAnimAttacker(sprite, TRUE);
+    sprite->data[0] = gBattleAnimArgs[0];
+    sprite->data[2] = GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_X_2);
+    sprite->data[4] = GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_Y_PIC_OFFSET);
+    StoreSpriteCallbackInData6(sprite, AnimLastResortOrbImpact);
+    sprite->callback = StartAnimLinearTranslation;
+}
+
+static void AnimLastResortOrbImpact(struct Sprite *sprite)
+{
+    sprite->data[0] = 6;
+    StoreSpriteCallbackInData6(sprite, DestroyAnimSprite);
+    sprite->callback = WaitAnimForDuration;
+}
 
 static void AnimConfuseRayBallBounce(struct Sprite *sprite)
 {

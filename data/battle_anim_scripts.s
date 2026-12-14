@@ -5490,7 +5490,8 @@ Move_ICE_SHARD:
 	createsprite gIceBeamOuterCrystalSpriteTemplate, ANIM_ATTACKER, 2, 4, -5, -12, -6, 17
 	delay 8
 	playsewithpan SE_M_BRICK_BREAK, SOUND_PAN_TARGET
-	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, -8, -8, 0
+	simple_palette_blend selector=F_PAL_TARGET, delay=0, initial_blend_y=12, target_blend_y=0, color=RGB(20, 29, 31)
+	createsprite gIceCrystalHitLargeSpriteTemplate, ANIM_TARGET, 3, -8, -8, 0
 	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, 8, 7, 0
 	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 2, 0, 6, 1
 	waitforvisualfinish
@@ -5509,7 +5510,7 @@ Move_ICE_FANG:
 	create_sharp_teeth_sprite ANIM_ATTACKER, 2, x=0, y=32, animation=4, x_velocity=0, y_velocity=-32/10, half_duration=10
 	delay 10
 	create_basic_hitsplat_sprite ANIM_ATTACKER, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
-	createvisualtask AnimTask_BlendMonInAndOut, 5, ANIM_TARGET, RGB(8, 23, 31), 10, 0, 1
+	simple_palette_blend selector=F_PAL_TARGET, delay=0, initial_blend_y=14, target_blend_y=0, color=RGB(18, 27, 31)
 	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 0, 3, 5, 1
 	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, -12, -9, 0
 	delay 3
@@ -5522,15 +5523,26 @@ Move_ICE_FANG:
 	end
 
 Move_LAST_RESORT:
-	loadspritegfx ANIM_TAG_SHOCK_3
-	createvisualtask AnimTask_BlendMonInAndOut, 5, ANIM_ATTACKER, RGB_WHITE, 12, 1, 1
+	loadspritegfx ANIM_TAG_YELLOW_BALL
+	loadspritegfx ANIM_TAG_IMPACT
+	monbg ANIM_DEF_PARTNER
+	setalpha 12, 8
+	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_ATTACKER, 2, 0, 16, 1
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=1, initial_blend_y=0, target_blend_y=11, color=RGB(31, 29, 9)
+	waitforvisualfinish
+	delay 5
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=0, initial_blend_y=14, target_blend_y=0, color=RGB_WHITE
 	playsewithpan SE_M_SWIFT, SOUND_PAN_ATTACKER
-	waitforvisualfinish
+	createsprite gLastResortOrbSpriteTemplate, ANIM_ATTACKER, 5, 14
+	delay 14
 	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_TARGET
-	createsprite gThunderboltOrbSpriteTemplate, ANIM_TARGET, 4, 10, 0, 0, 12
-	createvisualtask AnimTask_BlendMonInAndOut, 5, ANIM_TARGET, RGB_YELLOW, 9, 1, 1
-	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 4, 0, 8, 1
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	simple_palette_blend selector=F_PAL_TARGET, delay=0, initial_blend_y=13, target_blend_y=0, color=RGB(31, 26, 10)
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 5, 0, 10, 1
 	waitforvisualfinish
+	clearmonbg ANIM_DEF_PARTNER
+	blendoff
 	end
 
 Move_BITE:
