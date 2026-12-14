@@ -4701,7 +4701,7 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_LAST_RESORT] =
     {
         .effect = EFFECT_LAST_RESORT,
-        .power = 120,
+        .power = 130,
         .type = TYPE_NORMAL,
         .accuracy = 100,
         .pp = 5,
