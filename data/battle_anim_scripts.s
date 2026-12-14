@@ -5520,24 +5520,27 @@ Move_ICE_FANG:
 Move_LAST_RESORT:
 	loadspritegfx ANIM_TAG_YELLOW_BALL
 	loadspritegfx ANIM_TAG_IMPACT
+	loadspritegfx ANIM_TAG_HANDS_AND_FEET
 	monbg ANIM_DEF_PARTNER
 	setalpha 12, 8
-	playsewithpan SE_M_CHARGE, SOUND_PAN_ATTACKER
-	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_ATTACKER, 2, 0, 16, 1
-	simple_palette_blend selector=F_PAL_ATTACKER, delay=1, initial_blend_y=0, target_blend_y=11, color=RGB(31, 29, 9)
+	playsewithpan SE_M_FAINT_ATTACK, SOUND_PAN_ATTACKER
+	createvisualtask AnimTask_TranslateMonEllipticalRespectSide, 2, ANIM_ATTACKER, 18, 6, 1, 3
 	waitforvisualfinish
-	delay 5
-	simple_palette_blend selector=F_PAL_ATTACKER, delay=0, initial_blend_y=14, target_blend_y=0, color=RGB_WHITE
-	playsewithpan SE_M_SWIFT, SOUND_PAN_ATTACKER
-	createsprite gLastResortOrbSpriteTemplate, ANIM_ATTACKER, 5, 14
-	delay 14
+	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 26, 0, 0, 5
+	waitforvisualfinish
+	call SetImpactBackground
 	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_TARGET
-	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=0
-	simple_palette_blend selector=F_PAL_TARGET, delay=0, initial_blend_y=13, target_blend_y=0, color=RGB(31, 26, 10)
-	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 5, 0, 10, 1
+	createsprite gLastResortOrbSpriteTemplate, ANIM_TARGET, 2, 8, 0
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-4, y=0, relative_to=ANIM_TARGET, animation=0
+	create_fist_sprite ANIM_TARGET, 4, x=-8, y=0, duration=10
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 5, 0, 12, 1
+	waitforvisualfinish
+	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 0, 5
 	waitforvisualfinish
 	clearmonbg ANIM_DEF_PARTNER
 	blendoff
+	restorebg
+	waitbgfadein
 	end
 
 Move_BITE:
