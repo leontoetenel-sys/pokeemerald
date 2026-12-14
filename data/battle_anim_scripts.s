@@ -5479,6 +5479,7 @@ Move_RAIN_DANCE:
 Move_ICE_SHARD:
 	loadspritegfx ANIM_TAG_ICE_CRYSTALS
 	monbg ANIM_TARGET
+	splitbgprio ANIM_TARGET
 	setalpha 12, 8
 	playsewithpan SE_M_ICY_WIND, SOUND_PAN_ATTACKER
 	createsprite gIceBeamInnerCrystalSpriteTemplate, ANIM_ATTACKER, 3, 16, 0, 0, 0, 15
@@ -5490,10 +5491,8 @@ Move_ICE_SHARD:
 	createsprite gIceBeamOuterCrystalSpriteTemplate, ANIM_ATTACKER, 2, 4, -5, -12, -6, 17
 	delay 8
 	playsewithpan SE_M_BRICK_BREAK, SOUND_PAN_TARGET
-	simple_palette_blend selector=F_PAL_TARGET, delay=0, initial_blend_y=12, target_blend_y=0, color=RGB(20, 29, 31)
-	createsprite gIceCrystalHitLargeSpriteTemplate, ANIM_TARGET, 3, -8, -8, 0
-	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, 8, 7, 0
 	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 2, 0, 6, 1
+	call IceCrystalEffectShort
 	waitforvisualfinish
 	clearmonbg ANIM_TARGET
 	blendoff
@@ -5504,19 +5503,15 @@ Move_ICE_FANG:
 	loadspritegfx ANIM_TAG_IMPACT
 	loadspritegfx ANIM_TAG_ICE_CRYSTALS
 	monbg ANIM_TARGET
+	splitbgprio ANIM_TARGET
 	setalpha 12, 8
 	playsewithpan SE_M_BITE, SOUND_PAN_TARGET
 	create_sharp_teeth_sprite ANIM_ATTACKER, 2, x=0, y=-32, animation=0, x_velocity=0, y_velocity=32/10, half_duration=10
 	create_sharp_teeth_sprite ANIM_ATTACKER, 2, x=0, y=32, animation=4, x_velocity=0, y_velocity=-32/10, half_duration=10
 	delay 10
 	create_basic_hitsplat_sprite ANIM_ATTACKER, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
-	simple_palette_blend selector=F_PAL_TARGET, delay=0, initial_blend_y=14, target_blend_y=0, color=RGB(18, 27, 31)
 	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 0, 3, 5, 1
-	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, -12, -9, 0
-	delay 3
-	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, 10, 7, 0
-	delay 3
-	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, 6, -13, 0
+	call IceCrystalEffectShort
 	waitforvisualfinish
 	clearmonbg ANIM_TARGET
 	blendoff
