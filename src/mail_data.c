@@ -192,7 +192,6 @@ bool8 ItemIsMail(u16 itemId)
     case ITEM_MECH_MAIL:
     case ITEM_WOOD_MAIL:
     case ITEM_WAVE_MAIL:
-    case ITEM_LEGACY_BEAD_MAIL:
     case ITEM_SHADOW_MAIL:
     case ITEM_TROPIC_MAIL:
     case ITEM_DREAM_MAIL:
