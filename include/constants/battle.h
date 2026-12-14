@@ -385,4 +385,6 @@ enum BattlerId
 // Indicator for the party summary bar to display an empty slot.
 #define HP_EMPTY_SLOT 0xFFFF
 
+
+#define LAST_RESORT_REQUIRED_TURNS 4
 #endif // GUARD_CONSTANTS_BATTLE_H

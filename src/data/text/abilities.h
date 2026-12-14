@@ -78,6 +78,9 @@ static const u8 sShellArmorDescription[] = _("Blokkeert kritieke treffers.");
 static const u8 sCacophonyDescription[] = _("Immuun voor geluidsaanvallen.");
 static const u8 sAirLockDescription[] = _("Schakelt weereffecten uit.");
 
+static const u8 sLeafGuardDescription[] = _("Zon weert statusproblemen.");
+static const u8 sSnowCloakDescription[] = _("Ontwijkt beter bij hagel.");
+
 const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
 {
     [ABILITY_NONE] = _("-------"),
@@ -159,6 +162,8 @@ const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
     [ABILITY_CACOPHONY] = _("CACOPHONY"),
     [ABILITY_AIR_LOCK] = _("AIR LOCK"),
     [ABILITY_MOTOR_DRIVE] = _("MOTOR DRIVE"),
+    [ABILITY_LEAF_GUARD] = _("LEAF GUARD"),
+    [ABILITY_SNOW_CLOAK] = _("SNOW CLOAK"),
 };
 
 const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
@@ -242,4 +247,6 @@ const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
     [ABILITY_CACOPHONY] = sCacophonyDescription,
     [ABILITY_AIR_LOCK] = sAirLockDescription,
     [ABILITY_MOTOR_DRIVE] = sMotorDriveDescription,
+    [ABILITY_LEAF_GUARD] = sLeafGuardDescription,
+    [ABILITY_SNOW_CLOAK] = sSnowCloakDescription,
 };

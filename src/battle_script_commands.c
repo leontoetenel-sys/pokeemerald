@@ -324,6 +324,7 @@ static void Cmd_subattackerhpbydmg(void);
 static void Cmd_removeattackerstatus1(void);
 static void Cmd_finishaction(void);
 static void Cmd_finishturn(void);
+static void Cmd_jumpiflastresortnotready(void);
 static void Cmd_trainerslideout(void);
 
 void (*const gBattleScriptingCommandsTable[])(void) =
@@ -576,7 +577,8 @@ void (*const gBattleScriptingCommandsTable[])(void) =
     [B_SCR_OP_REMOVEATTACKERSTATUS1]           = Cmd_removeattackerstatus1,                   //0xF5
     [B_SCR_OP_FINISHACTION]                    = Cmd_finishaction,                            //0xF6
     [B_SCR_OP_FINISHTURN]                      = Cmd_finishturn,                              //0xF7
-    [B_SCR_OP_TRAINERSLIDEOUT]                 = Cmd_trainerslideout                          //0xF8
+    [B_SCR_OP_TRAINERSLIDEOUT]                 = Cmd_trainerslideout,                         //0xF8
+    [B_SCR_OP_JUMPIFLASTRESORTNOTREADY]        = Cmd_jumpiflastresortnotready,
 };
 
 struct StatFractions
@@ -1151,6 +1153,9 @@ static void Cmd_accuracycheck(void)
             calc = (calc * 130) / 100; // 1.3 compound eyes boost
         if (WEATHER_HAS_EFFECT && gBattleMons[gBattlerTarget].ability == ABILITY_SAND_VEIL && gBattleWeather & B_WEATHER_SANDSTORM)
             calc = (calc * 80) / 100; // 1.2 sand veil loss
+        if (WEATHER_HAS_EFFECT && gBattleMons[gBattlerTarget].ability == ABILITY_SNOW_CLOAK
+            && gBattleWeather & B_WEATHER_HAIL)
+            calc = (calc * 80) / 100;
         if (gBattleMons[gBattlerAttacker].ability == ABILITY_HUSTLE && IS_MOVE_PHYSICAL(move))
             calc = (calc * 80) / 100; // 1.2 hustle loss
 
@@ -2254,6 +2259,9 @@ void SetMoveEffect(bool8 primary, u8 certain)
 
     if (gBattleCommunication[MOVE_EFFECT_BYTE] <= PRIMARY_STATUS_MOVE_EFFECT)
     {
+        if (IsLeafGuardActive(gEffectBattler))
+            INCREMENT_RESET_RETURN
+
         switch (sStatusFlagsForMoveEffects[gBattleCommunication[MOVE_EFFECT_BYTE]])
         {
         case STATUS1_SLEEP:
@@ -6785,6 +6793,14 @@ static void Cmd_jumpifnotfirstturn(void)
         gBattlescriptCurrInstr = failJump;
 }
 
+static void Cmd_jumpiflastresortnotready(void)
+{
+    if (gDisableStructs[gBattlerAttacker].completedActiveTurns < LAST_RESORT_REQUIRED_TURNS)
+        gBattlescriptCurrInstr = T1_READ_PTR(gBattlescriptCurrInstr + 1);
+    else
+        gBattlescriptCurrInstr += 5;
+}
+
 static void Cmd_nop(void)
 {
     gBattlescriptCurrInstr++;
@@ -9346,7 +9362,8 @@ static void Cmd_doubledamagedealtifdamaged(void)
 static void Cmd_setyawn(void)
 {
     if (gStatuses3[gBattlerTarget] & STATUS3_YAWN
-        || gBattleMons[gBattlerTarget].status1 & STATUS1_ANY)
+        || gBattleMons[gBattlerTarget].status1 & STATUS1_ANY
+        || IsLeafGuardActive(gBattlerTarget))
     {
         gBattlescriptCurrInstr = T1_READ_PTR(gBattlescriptCurrInstr + 1);
     }

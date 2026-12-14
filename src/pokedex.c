@@ -4428,10 +4428,11 @@ bool16 HasAllMons(void)
             return FALSE;
     }
 
-    // -2 excludes Jirachi and Deoxys
-    for (i = JOHTO_DEX_COUNT; i < NATIONAL_DEX_COUNT - 2; i++)
+    for (i = JOHTO_DEX_COUNT + 1; i <= NATIONAL_DEX_COUNT; i++)
     {
-        if (!GetSetPokedexFlag(i + 1, FLAG_GET_CAUGHT))
+        if (i == NATIONAL_DEX_JIRACHI || i == NATIONAL_DEX_DEOXYS)
+            continue;
+        if (!GetSetPokedexFlag(i, FLAG_GET_CAUGHT))
             return FALSE;
     }
     return TRUE;

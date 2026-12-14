@@ -377,6 +377,9 @@ gBattleAnims_Moves::
 	.4byte Move_DISCHARGE
 	.4byte Move_GIGA_IMPACT
 	.4byte Move_RADIOACTIVE_BEAM
+	.4byte Move_QUICK_ATTACK @ ICE_SHARD
+	.4byte Move_BITE @ ICE_FANG
+	.4byte Move_TAKE_DOWN @ LAST_RESORT
 	.4byte Move_COUNT @ sentinel
 
 	.align 2

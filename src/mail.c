@@ -180,7 +180,7 @@ static const struct MailGraphics sMailGraphics[] = {
         .textColor = RGB(10, 10, 10),
         .textShadow = RGB(25, 25, 25),
     },
-    [ITEM_TO_MAIL(ITEM_BEAD_MAIL)] = {
+    [ITEM_TO_MAIL(ITEM_LEGACY_BEAD_MAIL)] = {
         .palette = gMailPalette_Bead,
         .tiles = gMailTiles_Bead,
         .tileMap = gMailTilemap_Bead,
@@ -285,7 +285,7 @@ static const struct MailLayout sMailLayouts_Wide[] = {
         .wordsXPos = 4,
         .lines = sLineLayouts_Wide,
     },
-    [ITEM_TO_MAIL(ITEM_BEAD_MAIL)] = {
+    [ITEM_TO_MAIL(ITEM_LEGACY_BEAD_MAIL)] = {
         .numLines = ARRAY_COUNT(sLineLayouts_Wide),
         .signatureYPos = 0,
         .signatureWidth = 0,
@@ -392,7 +392,7 @@ static const struct MailLayout sMailLayouts_Tall[] = {
         .wordsXPos = 30,
         .lines = sLineLayouts_Tall,
     },
-    [ITEM_TO_MAIL(ITEM_BEAD_MAIL)] = {
+    [ITEM_TO_MAIL(ITEM_LEGACY_BEAD_MAIL)] = {
         .numLines = ARRAY_COUNT(sLineLayouts_Tall),
         .signatureYPos = 12,
         .signatureWidth = 104,
@@ -480,7 +480,7 @@ void ReadMail(struct Mail *mail, MainCallback exitCallback, bool8 hasText)
         default:
             sMailRead->iconType = ICON_TYPE_NONE;
             break;
-        case ITEM_TO_MAIL(ITEM_BEAD_MAIL):
+        case ITEM_TO_MAIL(ITEM_LEGACY_BEAD_MAIL):
             sMailRead->iconType = ICON_TYPE_BEAD;
             break;
         case ITEM_TO_MAIL(ITEM_DREAM_MAIL):

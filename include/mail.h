@@ -3,13 +3,14 @@
 
 #include "main.h"
 
+#define ITEM_LEGACY_BEAD_MAIL ITEM_FROST_STONE
+
 #define IS_ITEM_MAIL(itemId) ((itemId == ITEM_ORANGE_MAIL           \
                               || itemId == ITEM_HARBOR_MAIL         \
                               || itemId == ITEM_GLITTER_MAIL        \
                               || itemId == ITEM_MECH_MAIL           \
                               || itemId == ITEM_WOOD_MAIL           \
                               || itemId == ITEM_WAVE_MAIL           \
-                              || itemId == ITEM_BEAD_MAIL           \
                               || itemId == ITEM_SHADOW_MAIL         \
                               || itemId == ITEM_TROPIC_MAIL         \
                               || itemId == ITEM_DREAM_MAIL          \

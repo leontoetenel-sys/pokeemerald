@@ -4674,6 +4674,42 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
         .priority = 0,
         .flags = FLAG_PROTECT_AFFECTED | FLAG_MIRROR_MOVE_AFFECTED,
     },
+    [MOVE_ICE_SHARD] =
+    {
+        .effect = EFFECT_HIT,
+        .power = 40,
+        .type = TYPE_ICE,
+        .accuracy = 100,
+        .pp = 30,
+        .secondaryEffectChance = 0,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 1,
+        .flags = FLAG_PROTECT_AFFECTED | FLAG_MIRROR_MOVE_AFFECTED | FLAG_KINGS_ROCK_AFFECTED,
+    },
+    [MOVE_ICE_FANG] =
+    {
+        .effect = EFFECT_ICE_FANG,
+        .power = 65,
+        .type = TYPE_ICE,
+        .accuracy = 95,
+        .pp = 15,
+        .secondaryEffectChance = 10,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .flags = FLAG_PROTECT_AFFECTED | FLAG_MIRROR_MOVE_AFFECTED | FLAG_KINGS_ROCK_AFFECTED | FLAG_MAKES_CONTACT,
+    },
+    [MOVE_LAST_RESORT] =
+    {
+        .effect = EFFECT_LAST_RESORT,
+        .power = 120,
+        .type = TYPE_NORMAL,
+        .accuracy = 100,
+        .pp = 5,
+        .secondaryEffectChance = 0,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .flags = FLAG_PROTECT_AFFECTED | FLAG_MIRROR_MOVE_AFFECTED | FLAG_KINGS_ROCK_AFFECTED | FLAG_MAKES_CONTACT,
+    },
 };
 
 // Generation IV move categories, independent of elemental type.
@@ -5039,4 +5075,7 @@ const u8 gMoveCategories[MOVES_COUNT] =
     [MOVE_DISCHARGE] = MOVE_CATEGORY_SPECIAL,
     [MOVE_GIGA_IMPACT] = MOVE_CATEGORY_PHYSICAL,
     [MOVE_RADIOACTIVE_BEAM] = MOVE_CATEGORY_SPECIAL,
+    [MOVE_LAST_RESORT] = MOVE_CATEGORY_PHYSICAL,
+    [MOVE_ICE_FANG] = MOVE_CATEGORY_PHYSICAL,
+    [MOVE_ICE_SHARD] = MOVE_CATEGORY_PHYSICAL,
 };

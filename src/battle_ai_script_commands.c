@@ -336,7 +336,9 @@ void BattleAI_SetupAIData(u8 defaultScoreMoves)
     // Ignore moves that aren't possible to use.
     for (i = 0; i < MAX_MON_MOVES; i++)
     {
-        if (gBitTable[i] & moveLimitations)
+        if ((gBitTable[i] & moveLimitations)
+            || (gBattleMons[gActiveBattler].moves[i] == MOVE_LAST_RESORT
+                && gDisableStructs[gActiveBattler].completedActiveTurns < LAST_RESORT_REQUIRED_TURNS))
             AI_THINKING_STRUCT->score[i] = 0;
 
         AI_THINKING_STRUCT->simulatedRNG[i] = 100 - (Random() % 16);
@@ -580,7 +582,9 @@ static void BattleAI_DoAIProcessing(void)
                 break;
             case AIState_SettingUp:
                 gAIScriptPtr = gBattleAI_ScriptsTable[AI_THINKING_STRUCT->aiLogicId]; // set AI ptr to logic ID.
-                if (gBattleMons[sBattler_AI].pp[AI_THINKING_STRUCT->movesetIndex] == 0)
+                if (gBattleMons[sBattler_AI].pp[AI_THINKING_STRUCT->movesetIndex] == 0
+                    || (gBattleMons[sBattler_AI].moves[AI_THINKING_STRUCT->movesetIndex] == MOVE_LAST_RESORT
+                        && gDisableStructs[sBattler_AI].completedActiveTurns < LAST_RESORT_REQUIRED_TURNS))
                 {
                     AI_THINKING_STRUCT->moveConsidered = 0;
                 }

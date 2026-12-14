@@ -1438,6 +1438,18 @@ static const u8 sRadioactiveBeamDescription[] = _(
     "Terugslag zonder KO.");
 
 // MOVE_NONE is ignored in this table. Make sure to always subtract 1 before getting the right pointer.
+static const u8 sIceShardDescription[] = _(
+    "IJs raakt de vijand\n"
+    "als eerste.");
+
+static const u8 sIceFangDescription[] = _(
+    "Kan de vijand bevriezen\n"
+    "of laten terugdeinzen.");
+
+static const u8 sLastResortDescription[] = _(
+    "Werkt vanaf de vijfde\n"
+    "beurt op het veld.");
+
 const u8 *const gMoveDescriptionPointers[MOVES_COUNT - 1] =
 {
     [MOVE_POUND - 1] = sPoundDescription,
@@ -1799,4 +1811,7 @@ const u8 *const gMoveDescriptionPointers[MOVES_COUNT - 1] =
     [MOVE_DISCHARGE - 1] = sDischargeDescription,
     [MOVE_GIGA_IMPACT - 1] = sGigaImpactDescription,
     [MOVE_RADIOACTIVE_BEAM - 1] = sRadioactiveBeamDescription,
+    [MOVE_LAST_RESORT - 1] = sLastResortDescription,
+    [MOVE_ICE_FANG - 1] = sIceFangDescription,
+    [MOVE_ICE_SHARD - 1] = sIceShardDescription,
 };

@@ -100,4 +100,6 @@ void HandleAction_RunBattleScript(void);
 u8 GetMoveTarget(u16 move, u8 setTarget);
 u8 IsMonDisobedient(void);
 
+bool32 IsLeafGuardActive(u8 battler);
+
 #endif // GUARD_BATTLE_UTIL_H

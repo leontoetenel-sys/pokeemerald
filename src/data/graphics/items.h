@@ -240,8 +240,8 @@ const u32 gItemIconPalette_WoodMail[] = INCGFX_U32("graphics/items/icon_palettes
 const u32 gItemIcon_WaveMail[] = INCGFX_U32("graphics/items/icons/wave_mail.png", ".4bpp.lz");
 const u32 gItemIconPalette_WaveMail[] = INCGFX_U32("graphics/items/icon_palettes/wave_mail.pal", ".gbapal.lz");
 
-const u32 gItemIcon_BeadMail[] = INCGFX_U32("graphics/items/icons/bead_mail.png", ".4bpp.lz");
-const u32 gItemIconPalette_BeadMail[] = INCGFX_U32("graphics/items/icon_palettes/bead_mail.pal", ".gbapal.lz");
+const u32 gItemIcon_FrostStone[] = INCGFX_U32("graphics/items/icons/frost_stone.png", ".4bpp.lz");
+const u32 gItemIconPalette_FrostStone[] = INCGFX_U32("graphics/items/icon_palettes/frost_stone.pal", ".gbapal.lz");
 
 const u32 gItemIcon_ShadowMail[] = INCGFX_U32("graphics/items/icons/shadow_mail.png", ".4bpp.lz");
 const u32 gItemIconPalette_ShadowMail[] = INCGFX_U32("graphics/items/icon_palettes/shadow_mail.pal", ".gbapal.lz");

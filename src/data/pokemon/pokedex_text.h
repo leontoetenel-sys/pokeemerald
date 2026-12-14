@@ -2319,3 +2319,7 @@ const u8 gDeoxysPokedexText[] = _(
     "een virus uit de ruimte trof. Door\n"
     "die verandering kreeg DEOXYS\n"
     "een snel en wendbaar lichaam.");
+
+const u8 gLeafeonPokedexText[] = _("Zijn bladeren nemen zonlicht op.\nIn de zon maakt hij zelf zijn energie.");
+
+const u8 gGlaceonPokedexText[] = _("Hij laat zijn vacht bevriezen.\nDe haren worden scherpe ijsnaalden.");

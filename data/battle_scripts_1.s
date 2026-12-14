@@ -233,6 +233,8 @@ gBattleScriptsForMoveEffects::
 	.4byte BattleScript_EffectDragonDance            @ EFFECT_DRAGON_DANCE
 	.4byte BattleScript_EffectCamouflage             @ EFFECT_CAMOUFLAGE
 	.4byte BattleScript_EffectRadioactiveBeam        @ EFFECT_RADIOACTIVE_BEAM
+	.4byte BattleScript_EffectIceFang
+	.4byte BattleScript_EffectLastResort
 
 BattleScript_EffectHit::
 	jumpifnotmove MOVE_SURF, BattleScript_HitFromAtkCanceler
@@ -264,6 +266,10 @@ BattleScript_HitFromAtkAnimation::
 	resultmessage
 	waitmessage B_WAIT_TIME_LONG
 	seteffectwithchance
+	jumpifnotmove MOVE_ICE_FANG, BattleScript_HitTryFaint
+	setmoveeffect MOVE_EFFECT_FLINCH
+	seteffectwithchance
+BattleScript_HitTryFaint::
 	tryfaintmon BS_TARGET
 BattleScript_MoveEnd::
 	moveendall
@@ -2090,6 +2096,15 @@ BattleScript_AlreadyAtFullHp::
 	printstring STRINGID_PKMNHPFULL
 	waitmessage B_WAIT_TIME_LONG
 	goto BattleScript_MoveEnd
+
+BattleScript_EffectIceFang::
+	setmoveeffect MOVE_EFFECT_FREEZE
+	goto BattleScript_EffectHit
+
+BattleScript_EffectLastResort::
+	attackcanceler
+	jumpiflastresortnotready BattleScript_FailedFromAtkString
+	goto BattleScript_HitFromAccCheck
 
 BattleScript_EffectFakeOut::
 	attackcanceler

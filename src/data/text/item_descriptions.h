@@ -433,10 +433,9 @@ static const u8 sWaveMailDesc[] = _(
     "die een POKéMON\n"
     "kan vasthouden.");
 
-static const u8 sBeadMailDesc[] = _(
-    "Post met een plaatje\n"
-    "van de POKéMON\n"
-    "die het draagt.");
+static const u8 sFrostStoneDesc[] = _(
+    "Een ijskoude steen.\n"
+    "Laat EEVEE evolueren.");
 
 static const u8 sShadowMailDesc[] = _(
     "Post met DUSKULL\n"

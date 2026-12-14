@@ -1438,3 +1438,8 @@
 	.macro jumpifnotbattletype flags:req, jumpptr:req
 	jumpifword CMP_NO_COMMON_BITS, gBattleTypeFlags, \flags, \jumpptr
 	.endm
+
+	.macro jumpiflastresortnotready jumpptr:req
+	.byte B_SCR_OP_JUMPIFLASTRESORTNOTREADY
+	.4byte \jumpptr
+	.endm

@@ -366,7 +366,10 @@
 #define MOVE_GIGA_IMPACT 358
 
 #define MOVE_RADIOACTIVE_BEAM 359
-#define MOVES_COUNT 360
+#define MOVE_ICE_SHARD 360
+#define MOVE_ICE_FANG 361
+#define MOVE_LAST_RESORT 362
+#define MOVES_COUNT 363
 
 // Used for checks for moves affected by Disable, Mimic, etc.
 #define MOVE_UNAVAILABLE 0xFFFF

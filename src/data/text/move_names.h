@@ -360,4 +360,7 @@ const u8 gMoveNames[MOVES_COUNT][MOVE_NAME_LENGTH + 1] =
     [MOVE_DISCHARGE] = _("DISCHARGE"),
     [MOVE_GIGA_IMPACT] = _("GIGA IMPACT"),
     [MOVE_RADIOACTIVE_BEAM] = _("Radioactive Beam"),
+    [MOVE_ICE_SHARD] = _("ICE SHARD"),
+    [MOVE_ICE_FANG] = _("ICE FANG"),
+    [MOVE_LAST_RESORT] = _("LAST RESORT"),
 };

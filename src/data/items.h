@@ -1542,16 +1542,15 @@ const struct Item gItems[] =
         .secondaryId = ITEM_TO_MAIL(ITEM_WAVE_MAIL),
     },
 
-    [ITEM_BEAD_MAIL] =
+    [ITEM_FROST_STONE] =
     {
-        .name = _("BEAD MAIL"),
-        .itemId = ITEM_BEAD_MAIL,
-        .price = 50,
-        .description = sBeadMailDesc,
+        .name = _("FROST STONE"),
+        .itemId = ITEM_FROST_STONE,
+        .price = 2100,
+        .description = sFrostStoneDesc,
         .pocket = POCKET_ITEMS,
-        .type = ITEM_USE_MAIL,
-        .fieldUseFunc = ItemUseOutOfBattle_Mail,
-        .secondaryId = ITEM_TO_MAIL(ITEM_BEAD_MAIL),
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
     },
 
     [ITEM_SHADOW_MAIL] =
