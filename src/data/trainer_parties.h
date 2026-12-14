@@ -367,22 +367,35 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ShellySeafloorCavern[] =
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_Archie[] = {
+static const struct TrainerMonItemCustomMoves sParty_Archie[] = {
     {
     .iv = 150,
     .lvl = 41,
     .species = SPECIES_MIGHTYENA,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_ROAR, MOVE_SWAGGER, MOVE_SCARY_FACE, MOVE_TAKE_DOWN},
     },
     {
     .iv = 150,
     .lvl = 41,
     .species = SPECIES_CROBAT,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_BITE, MOVE_WING_ATTACK, MOVE_CONFUSE_RAY, MOVE_AIR_CUTTER},
     },
     {
     .iv = 150,
     .lvl = 43,
     .species = SPECIES_SHARPEDO,
-    }
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_SCREECH, MOVE_SLASH, MOVE_TAUNT, MOVE_SWAGGER},
+    },
+    {
+    .iv = 150,
+    .lvl = 43,
+    .species = SPECIES_PINSIR,
+    .heldItem = ITEM_PECHA_BERRY,
+    .moves = {MOVE_SWORDS_DANCE, MOVE_GIGA_IMPACT, MOVE_REVENGE, MOVE_FACADE},
+    },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Leah[] = {
