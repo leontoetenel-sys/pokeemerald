@@ -377,9 +377,9 @@ gBattleAnims_Moves::
 	.4byte Move_DISCHARGE
 	.4byte Move_GIGA_IMPACT
 	.4byte Move_RADIOACTIVE_BEAM
-	.4byte Move_QUICK_ATTACK @ ICE_SHARD
-	.4byte Move_BITE @ ICE_FANG
-	.4byte Move_TAKE_DOWN @ LAST_RESORT
+	.4byte Move_ICE_SHARD
+	.4byte Move_ICE_FANG
+	.4byte Move_LAST_RESORT
 	.4byte Move_COUNT @ sentinel
 
 	.align 2
@@ -5473,6 +5473,63 @@ Move_RAIN_DANCE:
 	delay 30
 	waitforvisualfinish
 	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG | F_PAL_BATTLERS_2, 2, 4, 0, RGB_BLACK
+	waitforvisualfinish
+	end
+
+Move_ICE_SHARD:
+	loadspritegfx ANIM_TAG_ICE_CRYSTALS
+	monbg ANIM_TARGET
+	setalpha 12, 8
+	playsewithpan SE_M_ICY_WIND, SOUND_PAN_ATTACKER
+	createsprite gIceBeamInnerCrystalSpriteTemplate, ANIM_ATTACKER, 3, 16, 0, 0, 0, 15
+	delay 3
+	createsprite gIceBeamOuterCrystalSpriteTemplate, ANIM_ATTACKER, 2, 12, -3, -4, -4, 17
+	delay 2
+	createsprite gIceBeamOuterCrystalSpriteTemplate, ANIM_ATTACKER, 2, 8, 4, -8, 5, 17
+	delay 2
+	createsprite gIceBeamOuterCrystalSpriteTemplate, ANIM_ATTACKER, 2, 4, -5, -12, -6, 17
+	delay 8
+	playsewithpan SE_M_BRICK_BREAK, SOUND_PAN_TARGET
+	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, -8, -8, 0
+	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, 8, 7, 0
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 2, 0, 6, 1
+	waitforvisualfinish
+	clearmonbg ANIM_TARGET
+	blendoff
+	end
+
+Move_ICE_FANG:
+	loadspritegfx ANIM_TAG_SHARP_TEETH
+	loadspritegfx ANIM_TAG_IMPACT
+	loadspritegfx ANIM_TAG_ICE_CRYSTALS
+	monbg ANIM_TARGET
+	setalpha 12, 8
+	playsewithpan SE_M_BITE, SOUND_PAN_TARGET
+	create_sharp_teeth_sprite ANIM_ATTACKER, 2, x=0, y=-32, animation=0, x_velocity=0, y_velocity=32/10, half_duration=10
+	create_sharp_teeth_sprite ANIM_ATTACKER, 2, x=0, y=32, animation=4, x_velocity=0, y_velocity=-32/10, half_duration=10
+	delay 10
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
+	createvisualtask AnimTask_BlendMonInAndOut, 5, ANIM_TARGET, RGB(8, 23, 31), 10, 0, 1
+	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 0, 3, 5, 1
+	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, -12, -9, 0
+	delay 3
+	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, 10, 7, 0
+	delay 3
+	createsprite gIceCrystalHitSmallSpriteTemplate, ANIM_TARGET, 3, 6, -13, 0
+	waitforvisualfinish
+	clearmonbg ANIM_TARGET
+	blendoff
+	end
+
+Move_LAST_RESORT:
+	loadspritegfx ANIM_TAG_SHOCK_3
+	createvisualtask AnimTask_BlendMonInAndOut, 5, ANIM_ATTACKER, RGB_WHITE, 12, 1, 1
+	playsewithpan SE_M_SWIFT, SOUND_PAN_ATTACKER
+	waitforvisualfinish
+	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_TARGET
+	createsprite gThunderboltOrbSpriteTemplate, ANIM_TARGET, 4, 10, 0, 0, 12
+	createvisualtask AnimTask_BlendMonInAndOut, 5, ANIM_TARGET, RGB_YELLOW, 9, 1, 1
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 4, 0, 8, 1
 	waitforvisualfinish
 	end
 
