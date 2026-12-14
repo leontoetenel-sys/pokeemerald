@@ -4049,3 +4049,26 @@ bool32 IsLeafGuardActive(u8 battler)
         && (gBattleWeather & B_WEATHER_SUN)
         && WEATHER_HAS_EFFECT;
 }
+
+bool32 CanUseLastResort(u8 battler)
+{
+    u32 slot;
+    u32 moveCount = 0;
+    bool32 hasOtherMove = FALSE;
+
+    for (slot = 0; slot < MAX_MON_MOVES; slot++)
+    {
+        u16 move = gBattleMons[battler].moves[slot];
+
+        if (move == MOVE_NONE)
+            continue;
+        moveCount++;
+        if (gBattleMoves[move].effect == EFFECT_LAST_RESORT)
+            continue;
+        if (!(gDisableStructs[battler].usedMoveSlots & (1u << slot)))
+            return FALSE;
+        hasOtherMove = TRUE;
+    }
+
+    return moveCount >= 2 && hasOtherMove;
+}

@@ -1198,6 +1198,10 @@ static void Cmd_attackstring(void)
 
     if (!(gHitMarker & (HITMARKER_NO_ATTACKSTRING | HITMARKER_ATTACKSTRING_PRINTED)))
     {
+        // Count actual uses, even if the move subsequently misses.
+        if (gCurrentMove != MOVE_NONE && gCurrentMove == gBattleMons[gBattlerAttacker].moves[gCurrMovePos]
+            && gBattleMoves[gCurrentMove].effect != EFFECT_LAST_RESORT)
+            gDisableStructs[gBattlerAttacker].usedMoveSlots |= 1u << gCurrMovePos;
         PrepareStringBattle(STRINGID_USEDMOVE, gBattlerAttacker);
         gHitMarker |= HITMARKER_ATTACKSTRING_PRINTED;
     }
@@ -6795,10 +6799,16 @@ static void Cmd_jumpifnotfirstturn(void)
 
 static void Cmd_jumpiflastresortnotready(void)
 {
-    if (gDisableStructs[gBattlerAttacker].completedActiveTurns < LAST_RESORT_REQUIRED_TURNS)
+    if (!CanUseLastResort(gBattlerAttacker))
+    {
         gBattlescriptCurrInstr = T1_READ_PTR(gBattlescriptCurrInstr + 1);
+    }
     else
+    {
+        // Emerald-NL requires a fresh cycle after each use.
+        gDisableStructs[gBattlerAttacker].usedMoveSlots = 0;
         gBattlescriptCurrInstr += 5;
+    }
 }
 
 static void Cmd_nop(void)
@@ -7789,6 +7799,7 @@ static void Cmd_transformdataexecution(void)
         gDisableStructs[gBattlerAttacker].disableTimer = 0;
         gDisableStructs[gBattlerAttacker].transformedMonPersonality = gBattleMons[gBattlerTarget].personality;
         gDisableStructs[gBattlerAttacker].mimickedMoves = 0;
+        gDisableStructs[gBattlerAttacker].usedMoveSlots = 0;
 
         PREPARE_SPECIES_BUFFER(gBattleTextBuff1, gBattleMons[gBattlerTarget].species)
 
@@ -7873,6 +7884,7 @@ static void Cmd_mimicattackcopy(void)
         if (i == MAX_MON_MOVES)
         {
             gBattleMons[gBattlerAttacker].moves[gCurrMovePos] = gLastMoves[gBattlerTarget];
+            gDisableStructs[gBattlerAttacker].usedMoveSlots &= ~(1u << gCurrMovePos);
             if (gBattleMoves[gLastMoves[gBattlerTarget]].pp < 5)
                 gBattleMons[gBattlerAttacker].pp[gCurrMovePos] = gBattleMoves[gLastMoves[gBattlerTarget]].pp;
             else
@@ -8177,6 +8189,7 @@ static void Cmd_copymovepermanently(void)
             struct MovePPInfo movePPData;
 
             gBattleMons[gBattlerAttacker].moves[gCurrMovePos] = gLastPrintedMoves[gBattlerTarget];
+            gDisableStructs[gBattlerAttacker].usedMoveSlots &= ~(1u << gCurrMovePos);
             gBattleMons[gBattlerAttacker].pp[gCurrMovePos] = gBattleMoves[gLastPrintedMoves[gBattlerTarget]].pp;
             gActiveBattler = gBattlerAttacker;
 

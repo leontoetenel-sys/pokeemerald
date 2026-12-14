@@ -1447,8 +1447,8 @@ static const u8 sIceFangDescription[] = _(
     "of laten terugdeinzen.");
 
 static const u8 sLastResortDescription[] = _(
-    "Werkt vanaf de vijfde\n"
-    "beurt op het veld.");
+    "Gebruik eerst alle andere\n"
+    "moves. Elke keer opnieuw.");
 
 const u8 *const gMoveDescriptionPointers[MOVES_COUNT - 1] =
 {
