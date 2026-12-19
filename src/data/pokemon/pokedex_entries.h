@@ -5038,6 +5038,7 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonScale = 305,
         .pokemonOffset = 8,
         .trainerScale = 257,
+        .smogonRating = SMOGON_RATING_GOOD,
     },
     [NATIONAL_DEX_GLACEON] =
     {
@@ -5048,5 +5049,6 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonScale = 366,
         .pokemonOffset = 10,
         .trainerScale = 257,
+        .smogonRating = SMOGON_RATING_WEAK,
     },
 };
