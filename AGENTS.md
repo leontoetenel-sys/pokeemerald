@@ -22,11 +22,18 @@ Read `src/wild_encounter.c` for mechanics such as Static, Magnet Pull, Repel, ou
 
 ## Natural outdoor routes (Route135 reference)
 
-- Before drawing, compare Route135 at 7ee01493 and 77485b86 on GitHub. Use the finished map as a tile reference with matching tilesets. Read small patches including their neighbors, then adapt them to the new terrain.
+- Before drawing, compare Route135 at 7ee01493 and 77485b86 on GitHub. Use these revisions as visual references with matching tilesets. Apply the playtest corrections below. Read small patches including their neighbors, then adapt them to the new terrain.
 - Fix the playable skeleton first on paper. Mark crossings, stairs, cave approaches and required grass. Keep these anchors stable while shaping scenery. Place short bridges at narrow stretches with clear landings on both banks.
 - Build hills as continuous masses. Draw the top surface, visible front wall, side faces, corners and foot together. Embed stairs in the face. Let the dirt trail stop at the steps and resume beyond the rock. See x34–42, y5–11 (zero-based).
 - Trace both riverbanks. Pick straight, inner and outer corners for each bend. Match waterfall lips, sides, splash and downstream water. Inspect the joins at bridges and cliffs. See x44–51, y4–16.
 - Break straight forest edges with small clearings and overlapping groups. Use full crowns on exposed trees and matching lower variants behind them. Cluster stones at cliff feet and flowers along verges. Leave quiet ground between groups.
 - Trim grass corners around the trail and landmarks. Keep the cave mouth readable. Render the whole route and inspect 15×10-tile views around transitions before assigning collision and elevation.
-- Check tile behavior separately from walkability. Validate ledge landing tiles, doors, stairs, grass and both directions of travel. Route135 x50–54, y13 uses MB_JUMP_SOUTH above water. Avoid copying this as decorative shoreline.
+- Check tile behavior separately from walkability. Validate ledge landing tiles, doors, stairs, grass and both directions of travel. Route135 x50–54, y13 originally used MB_JUMP_SOUTH above water. Use the non-jumping Fortree variant 0x318 added in 19688e62 for this shoreline.
 - Test each required bridge and grass patch by blocking it individually. Block all optional grass together and verify a path remains. Recheck cave access and exits before adding events.
+
+### Route135 playtest lessons
+
+- Match rocks to the ground. Reserve the gray General boulders (0x194) for shallow, wadeable water. On grass, select a dry-land rock with a matching base and shadow. Check the rendered result and collision.
+- Check bridge visibility in game from both banks and in both lanes. On Route135 the player disappeared behind the deck despite passing collision tests. For these Fortree bridges, reference Route119 as a complete crossing. Its approaches use elevation 4 and its multi-level deck uses 15, retaining the incoming sprite priority. Route135 used 3 for both. Account for transitions from the surrounding path. Changing only the deck to 15 retains the wrong incoming priority.
+- Design the outer rows together with the repeating border and any connected maps. Render several repetitions beyond all four sides and corners. Match the terrain or finish it with a visible transition inside the map. Route135's northern cliffs currently run straight into the tree border.
+- Keep Léon's current mountain formations as drawn for now. Treat them as a work in progress. For future routes check cliff ends, corners and height changes against original Emerald formations before reusing them.
