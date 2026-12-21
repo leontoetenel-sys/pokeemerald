@@ -927,3 +927,11 @@ Route110_Text_KeepAnEyeOutForRival:
 	.string "Ik moet weer verder.\n"
 	.string "Tot ziens, {PLAYER}!$"
 
+
+Route110_EventScript_LittlerootSign::
+	msgbox Route110_Text_LittlerootSign, MSGBOX_SIGN
+	end
+
+Route110_Text_LittlerootSign:
+	.string "{LEFT_ARROW} ROUTE 101\n"
+	.string "Naar LITTLEROOT TOWN$"

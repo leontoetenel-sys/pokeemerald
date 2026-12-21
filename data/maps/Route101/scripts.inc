@@ -5,6 +5,7 @@ Route101_MapScripts::
 
 Route101_OnTransition:
 	call ProfBirch_EventScript_UpdateLocation
+	call_if_defeated TRAINER_ROUTE101_RANGER, Route101_EventScript_OpenPassage
 	end
 
 Route101_OnFrame:
@@ -288,3 +289,120 @@ Route101_Text_RouteSign:
 	.string "ROUTE 101\n"
 	.string "{UP_ARROW} OLDALE TOWN$"
 
+
+Route101_EventScript_ItemPPUp::
+	finditem ITEM_PP_UP
+	end
+
+Route101_EventScript_Finn::
+	trainerbattle_single TRAINER_ROUTE101_FINN, Route101_Text_FinnIntro, Route101_Text_FinnLost
+	msgbox Route101_Text_FinnAfter, MSGBOX_AUTOCLOSE
+	end
+
+@ Disable all three step triggers once the ranger has been beaten.
+Route101_EventScript_OpenPassage:
+	setvar VAR_TEMP_F, 1
+	return
+
+Route101_EventScript_CheckPassage::
+	lockall
+	setvar VAR_LAST_TALKED, LOCALID_ROUTE101_RANGER
+	goto Route101_EventScript_CheckBadges
+
+Route101_EventScript_Ranger::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_ROUTE101_RANGER, Route101_EventScript_RangerAfter
+Route101_EventScript_CheckBadges:
+	specialvar VAR_0x8005, GetPlayerFacingDirection
+	msgbox Route101_Text_RangerIntro, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_0x8004, 0
+	call_if_set FLAG_BADGE01_GET, Route101_EventScript_CountBadge
+	call_if_set FLAG_BADGE02_GET, Route101_EventScript_CountBadge
+	call_if_set FLAG_BADGE03_GET, Route101_EventScript_CountBadge
+	call_if_set FLAG_BADGE04_GET, Route101_EventScript_CountBadge
+	call_if_set FLAG_BADGE05_GET, Route101_EventScript_CountBadge
+	call_if_set FLAG_BADGE06_GET, Route101_EventScript_CountBadge
+	call_if_set FLAG_BADGE07_GET, Route101_EventScript_CountBadge
+	call_if_set FLAG_BADGE08_GET, Route101_EventScript_CountBadge
+	goto_if_lt VAR_0x8004, 2, Route101_EventScript_TurnBack
+	msgbox Route101_Text_RangerChallenge, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_ROUTE101_RANGER, Route101_Text_RangerLost
+	call Route101_EventScript_OpenPassage
+Route101_EventScript_RangerAfter:
+	msgbox Route101_Text_RangerAfter, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Route101_EventScript_CountBadge:
+	addvar VAR_0x8004, 1
+	return
+
+Route101_EventScript_TurnBack:
+	msgbox Route101_Text_TurnBack, MSGBOX_DEFAULT
+	closemessage
+	goto_if_eq VAR_0x8005, DIR_WEST, Route101_EventScript_StepEast
+	goto_if_eq VAR_0x8005, DIR_SOUTH, Route101_EventScript_StepNorth
+	goto_if_eq VAR_0x8005, DIR_NORTH, Route101_EventScript_StepSouth
+	applywaitmovement LOCALID_PLAYER, Route101_Movement_StepWest
+	releaseall
+	end
+
+Route101_EventScript_StepEast:
+	applywaitmovement LOCALID_PLAYER, Route101_Movement_PreventExitWest
+	releaseall
+	end
+
+Route101_EventScript_StepNorth:
+	applywaitmovement LOCALID_PLAYER, Route101_Movement_PreventExitSouth
+	releaseall
+	end
+
+Route101_EventScript_StepSouth:
+	applywaitmovement LOCALID_PLAYER, Route101_Movement_PreventExitNorth
+	releaseall
+	end
+
+Route101_Movement_StepWest:
+	walk_left
+	step_end
+
+Route101_Text_FinnIntro:
+	.string "Ik ben net de wijde wereld in!\p"
+	.string "Mijn huis kan ik nog zien als ik\n"
+	.string "op mijn tenen sta.\p"
+	.string "Zullen we vechten? Het is mijn\n"
+	.string "eerste keer!$"
+
+Route101_Text_FinnLost:
+	.string "Oei! Dat ging wel erg snel!$"
+
+Route101_Text_FinnAfter:
+	.string "Mijn moeder zei dat ik voor het\n"
+	.string "eten thuis moest zijn.\p"
+	.string "Dan kan ik best nog even met\n"
+	.string "PIDGEY en RATTATA trainen!$"
+
+Route101_Text_RangerIntro:
+	.string "Jij ziet eruit alsof je net op\n"
+	.string "avontuur bent.\p"
+	.string "Ik zorg dat jonge trainers niet\n"
+	.string "te snel de wijde wereld ingaan.\p"
+	.string "Heb jij al twee badges?$"
+
+Route101_Text_TurnBack:
+	.string "Dan moet je eerst nog even\n"
+	.string "trainen voordat je door mag.$"
+
+Route101_Text_RangerChallenge:
+	.string "Mooi, je hebt genoeg badges!\n"
+	.string "Laat maar zien wat je kunt!$"
+
+Route101_Text_RangerLost:
+	.string "Je hebt me verslagen!$"
+
+Route101_Text_RangerAfter:
+	.string "Ik denk dat je klaar bent om\n"
+	.string "de wijde wereld in te trekken.$"

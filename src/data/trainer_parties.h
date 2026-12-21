@@ -12537,3 +12537,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeonVictoryRoad[] = {
     .moves = {MOVE_EARTHQUAKE, MOVE_RADIOACTIVE_BEAM, MOVE_CRUNCH, MOVE_ROCK_SLIDE}
     }
 };
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Route101Finn[] = {
+    { .iv = 0, .lvl = 2, .species = SPECIES_PIDGEY },
+    { .iv = 0, .lvl = 3, .species = SPECIES_RATTATA },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Route101Ranger[] = {
+    { .iv = 0, .lvl = 18, .species = SPECIES_PIDGEOTTO },
+    { .iv = 0, .lvl = 21, .species = SPECIES_RATTATA },
+};
