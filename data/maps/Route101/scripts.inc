@@ -307,14 +307,22 @@ Route101_EventScript_OpenPassage:
 Route101_EventScript_CheckPassage::
 	lockall
 	setvar VAR_LAST_TALKED, LOCALID_ROUTE101_RANGER
+	specialvar VAR_0x8005, GetPlayerFacingDirection
+	getplayerxy VAR_0x8007, VAR_0x8008
+	applywaitmovement LOCALID_ROUTE101_RANGER, Common_Movement_ExclamationMark
+	delay 48
+	call_if_ge VAR_0x8008, 8, Route101_EventScript_RangerStepDown
+	call_if_eq VAR_0x8008, 9, Route101_EventScript_RangerStepDown
+	applywaitmovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	goto Route101_EventScript_CheckBadges
 
 Route101_EventScript_Ranger::
 	lock
 	faceplayer
 	goto_if_defeated TRAINER_ROUTE101_RANGER, Route101_EventScript_RangerAfter
-Route101_EventScript_CheckBadges:
 	specialvar VAR_0x8005, GetPlayerFacingDirection
+	setvar VAR_0x8008, 0
+Route101_EventScript_CheckBadges:
 	msgbox Route101_Text_RangerIntro, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_0x8004, 0
@@ -329,6 +337,7 @@ Route101_EventScript_CheckBadges:
 	goto_if_lt VAR_0x8004, 2, Route101_EventScript_TurnBack
 	msgbox Route101_Text_RangerChallenge, MSGBOX_DEFAULT
 	closemessage
+	call Route101_EventScript_RangerReturn
 	trainerbattle_no_intro TRAINER_ROUTE101_RANGER, Route101_Text_RangerLost
 	call Route101_EventScript_OpenPassage
 Route101_EventScript_RangerAfter:
@@ -343,6 +352,7 @@ Route101_EventScript_CountBadge:
 Route101_EventScript_TurnBack:
 	msgbox Route101_Text_TurnBack, MSGBOX_DEFAULT
 	closemessage
+	call Route101_EventScript_RangerReturn
 	goto_if_eq VAR_0x8005, DIR_WEST, Route101_EventScript_StepEast
 	goto_if_eq VAR_0x8005, DIR_SOUTH, Route101_EventScript_StepNorth
 	goto_if_eq VAR_0x8005, DIR_NORTH, Route101_EventScript_StepSouth
@@ -364,6 +374,21 @@ Route101_EventScript_StepSouth:
 	applywaitmovement LOCALID_PLAYER, Route101_Movement_PreventExitNorth
 	releaseall
 	end
+
+Route101_EventScript_RangerStepDown:
+	applywaitmovement LOCALID_ROUTE101_RANGER, Route101_Movement_PreventExitNorth
+	return
+
+@ Row 7 is adjacent. From rows 8 and 9 the ranger walked one or two steps.
+Route101_EventScript_RangerReturn:
+	call_if_eq VAR_0x8008, 9, Route101_EventScript_RangerStepUp
+	call_if_ge VAR_0x8008, 8, Route101_EventScript_RangerStepUp
+	applywaitmovement LOCALID_ROUTE101_RANGER, Common_Movement_WalkInPlaceFasterDown
+	return
+
+Route101_EventScript_RangerStepUp:
+	applywaitmovement LOCALID_ROUTE101_RANGER, Route101_Movement_PreventExitSouth
+	return
 
 Route101_Movement_StepWest:
 	walk_left
