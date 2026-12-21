@@ -19,3 +19,14 @@ Read `src/wild_encounter.c` for mechanics such as Static, Magnet Pull, Repel, ou
 
 - Finish the graphics first, then collision and elevation, then NPCs, items, triggers and scripts. Close Porymap before pulling changes and reopen the updated project afterward. Review the diff before committing to catch stale map data.
 - Route101 and Route110 are finished. Leave their layouts, events, scripts and region map entries unchanged unless Léon explicitly requests a new edit. Read-only inspection is fine.
+
+## Natural outdoor routes (Route135 reference)
+
+- Before drawing, compare Route135 at 7ee01493 and 77485b86 on GitHub. Use the finished map as a tile reference with matching tilesets. Read small patches including their neighbors, then adapt them to the new terrain.
+- Fix the playable skeleton first on paper. Mark crossings, stairs, cave approaches and required grass. Keep these anchors stable while shaping scenery. Place short bridges at narrow stretches with clear landings on both banks.
+- Build hills as continuous masses. Draw the top surface, visible front wall, side faces, corners and foot together. Embed stairs in the face. Let the dirt trail stop at the steps and resume beyond the rock. See x34–42, y5–11 (zero-based).
+- Trace both riverbanks. Pick straight, inner and outer corners for each bend. Match waterfall lips, sides, splash and downstream water. Inspect the joins at bridges and cliffs. See x44–51, y4–16.
+- Break straight forest edges with small clearings and overlapping groups. Use full crowns on exposed trees and matching lower variants behind them. Cluster stones at cliff feet and flowers along verges. Leave quiet ground between groups.
+- Trim grass corners around the trail and landmarks. Keep the cave mouth readable. Render the whole route and inspect 15×10-tile views around transitions before assigning collision and elevation.
+- Check tile behavior separately from walkability. Validate ledge landing tiles, doors, stairs, grass and both directions of travel. Route135 x50–54, y13 uses MB_JUMP_SOUTH above water. Avoid copying this as decorative shoreline.
+- Test each required bridge and grass patch by blocking it individually. Block all optional grass together and verify a path remains. Recheck cave access and exits before adding events.
