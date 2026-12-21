@@ -32,6 +32,11 @@
       "map": "MAP_ROUTE101",
       "offset": 80,
       "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE135",
+      "offset": 77,
+      "direction": "left"
     }
   ],
   "object_events": [

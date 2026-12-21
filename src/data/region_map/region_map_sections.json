@@ -1234,9 +1234,9 @@
     {
       "id": "MAPSEC_ROUTE_135",
       "name": "ROUTE 135",
-      "x": 13,
-      "y": 0,
-      "width": 1,
+      "x": 5,
+      "y": 10,
+      "width": 3,
       "height": 1
     }
   ]
