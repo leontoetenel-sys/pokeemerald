@@ -1303,7 +1303,7 @@
 #define FLAG_MOM_QUEST_INTRO 0x4E1
 #define FLAG_MOM_QUEST_DONE 0x4E2
 #define FLAG_MOM_QUEST_NIDORAN_F 0x4E3
-#define FLAG_UNUSED_0x4E4                                           0x4E4 // Unused Flag
+#define FLAG_ITEM_ROUTE_101_PP_UP                                   0x4E4
 #define FLAG_UNUSED_0x4E5                                           0x4E5 // Unused Flag
 #define FLAG_UNUSED_0x4E6                                           0x4E6 // Unused Flag
 #define FLAG_UNUSED_0x4E7                                           0x4E7 // Unused Flag
@@ -1334,7 +1334,7 @@
 #define FLAG_DEFEATED_ELITE_4_GLACIA                                0x4FD
 #define FLAG_DEFEATED_ELITE_4_DRAKE                                 0x4FE
 
-#define FLAG_ITEM_ROUTE_101_PP_UP                                   0x4FF
+#define FLAG_UNUSED_0x4FF                                           0x4FF // Granite Cave B2F Metal Coat (legacy name)
 
 // Trainer Flags
 // Trainer flags occupy 0x500 - 0x85F, the last 9 of which are unused
