@@ -311,8 +311,9 @@ Route101_EventScript_CheckPassage::
 	getplayerxy VAR_0x8007, VAR_0x8008
 	applywaitmovement LOCALID_ROUTE101_RANGER, Common_Movement_ExclamationMark
 	delay 48
-	call_if_ge VAR_0x8008, 8, Route101_EventScript_RangerStepDown
-	call_if_eq VAR_0x8008, 9, Route101_EventScript_RangerStepDown
+	call_if_ge VAR_0x8008, 5, Route101_EventScript_RangerStepDown
+	call_if_ge VAR_0x8008, 6, Route101_EventScript_RangerStepDown
+	call_if_ge VAR_0x8008, 7, Route101_EventScript_RangerStepDown
 	applywaitmovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	goto Route101_EventScript_CheckBadges
 
@@ -379,10 +380,11 @@ Route101_EventScript_RangerStepDown:
 	applywaitmovement LOCALID_ROUTE101_RANGER, Route101_Movement_PreventExitNorth
 	return
 
-@ Row 7 is adjacent. From rows 8 and 9 the ranger walked one or two steps.
+@ Row 4 is adjacent. Return one step per extra row walked.
 Route101_EventScript_RangerReturn:
-	call_if_eq VAR_0x8008, 9, Route101_EventScript_RangerStepUp
-	call_if_ge VAR_0x8008, 8, Route101_EventScript_RangerStepUp
+	call_if_ge VAR_0x8008, 7, Route101_EventScript_RangerStepUp
+	call_if_ge VAR_0x8008, 6, Route101_EventScript_RangerStepUp
+	call_if_ge VAR_0x8008, 5, Route101_EventScript_RangerStepUp
 	applywaitmovement LOCALID_ROUTE101_RANGER, Common_Movement_WalkInPlaceFasterDown
 	return
 
