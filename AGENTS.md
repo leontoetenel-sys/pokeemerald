@@ -14,3 +14,8 @@ Read `src/wild_encounter.c` for mechanics such as Static, Magnet Pull, Repel, ou
 - Trainers need free IDs in `include/constants/opponents.h`, updated `TRAINERS_COUNT` within capacity, and entries in `src/data/{trainers,trainer_parties}.h`. Standard sight encounters use `TRAINER_TYPE_NORMAL`, facing, sight range and `trainerbattle_single` first. The engine supplies the ! and approach.
 - Scripted guards use `TRAINER_TYPE_NONE` and triggers across every lane. Save approach direction before turning, show `Common_Movement_ExclamationMark`, approach and return. Count all badges, push back one tile on refusal and disable triggers after victory using the trainer flag.
 - Build and test both directions, bypasses, refusal, defeat, victory and reload. If stale tiles appear, enter a building and return. Emerald restores saved map tiles on load.
+
+## Map editing order and finished routes
+
+- Finish the graphics first, then collision and elevation, then NPCs, items, triggers and scripts. Close Porymap before pulling changes and reopen the updated project afterward. Review the diff before committing to catch stale map data.
+- Route101 and Route110 are finished. Leave their layouts, events, scripts and region map entries unchanged unless Léon explicitly requests a new edit. Read-only inspection is fine.

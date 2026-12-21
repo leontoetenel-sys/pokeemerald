@@ -311,10 +311,14 @@ Route101_EventScript_CheckPassage::
 	getplayerxy VAR_0x8007, VAR_0x8008
 	applywaitmovement LOCALID_ROUTE101_RANGER, Common_Movement_ExclamationMark
 	delay 48
+	@ Walk around the trees to (39,3), then follow the player's row.
+	applywaitmovement LOCALID_ROUTE101_RANGER, Route101_Movement_ToLane
+	call_if_ge VAR_0x8008, 4, Route101_EventScript_RangerStepDown
 	call_if_ge VAR_0x8008, 5, Route101_EventScript_RangerStepDown
 	call_if_ge VAR_0x8008, 6, Route101_EventScript_RangerStepDown
 	call_if_ge VAR_0x8008, 7, Route101_EventScript_RangerStepDown
-	applywaitmovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applywaitmovement LOCALID_ROUTE101_RANGER, Route101_Movement_FaceRight
+	applywaitmovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	goto Route101_EventScript_CheckBadges
 
 Route101_EventScript_Ranger::
@@ -354,25 +358,15 @@ Route101_EventScript_TurnBack:
 	msgbox Route101_Text_TurnBack, MSGBOX_DEFAULT
 	closemessage
 	call Route101_EventScript_RangerReturn
+	@ A conversation at his post did not cross a lane. Never push into a tree.
+	goto_if_eq VAR_0x8008, 0, Route101_EventScript_EndCheck
 	goto_if_eq VAR_0x8005, DIR_WEST, Route101_EventScript_StepEast
-	goto_if_eq VAR_0x8005, DIR_SOUTH, Route101_EventScript_StepNorth
-	goto_if_eq VAR_0x8005, DIR_NORTH, Route101_EventScript_StepSouth
 	applywaitmovement LOCALID_PLAYER, Route101_Movement_StepWest
-	releaseall
-	end
+	goto Route101_EventScript_EndCheck
 
 Route101_EventScript_StepEast:
 	applywaitmovement LOCALID_PLAYER, Route101_Movement_PreventExitWest
-	releaseall
-	end
-
-Route101_EventScript_StepNorth:
-	applywaitmovement LOCALID_PLAYER, Route101_Movement_PreventExitSouth
-	releaseall
-	end
-
-Route101_EventScript_StepSouth:
-	applywaitmovement LOCALID_PLAYER, Route101_Movement_PreventExitNorth
+Route101_EventScript_EndCheck:
 	releaseall
 	end
 
@@ -380,17 +374,36 @@ Route101_EventScript_RangerStepDown:
 	applywaitmovement LOCALID_ROUTE101_RANGER, Route101_Movement_PreventExitNorth
 	return
 
-@ Row 4 is adjacent. Return one step per extra row walked.
 Route101_EventScript_RangerReturn:
+	goto_if_eq VAR_0x8008, 0, Route101_EventScript_RangerAtPost
 	call_if_ge VAR_0x8008, 7, Route101_EventScript_RangerStepUp
 	call_if_ge VAR_0x8008, 6, Route101_EventScript_RangerStepUp
 	call_if_ge VAR_0x8008, 5, Route101_EventScript_RangerStepUp
-	applywaitmovement LOCALID_ROUTE101_RANGER, Common_Movement_WalkInPlaceFasterDown
+	call_if_ge VAR_0x8008, 4, Route101_EventScript_RangerStepUp
+	applywaitmovement LOCALID_ROUTE101_RANGER, Route101_Movement_BackToPost
+Route101_EventScript_RangerAtPost:
 	return
 
 Route101_EventScript_RangerStepUp:
 	applywaitmovement LOCALID_ROUTE101_RANGER, Route101_Movement_PreventExitSouth
 	return
+
+Route101_Movement_ToLane:
+	walk_right
+	walk_down
+	walk_right
+	step_end
+
+Route101_Movement_FaceRight:
+	face_right
+	step_end
+
+Route101_Movement_BackToPost:
+	walk_left
+	walk_up
+	walk_left
+	face_down
+	step_end
 
 Route101_Movement_StepWest:
 	walk_left
