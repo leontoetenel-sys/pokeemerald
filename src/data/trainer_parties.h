@@ -12549,7 +12549,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Route101Ranger[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Route135Boris[] = {
-    { .iv = 0, .lvl = 13, .species = SPECIES_TEDDIURSA },
+    { .iv = 0, .lvl = 16, .species = SPECIES_TEDDIURSA },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Route135Koen[] = {
@@ -12559,10 +12559,10 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Route135Koen[] = {
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Route135Milo[] = {
     { .iv = 0, .lvl = 9, .species = SPECIES_WURMPLE },
-    { .iv = 0, .lvl = 13, .species = SPECIES_DUSTOX },
+    { .iv = 0, .lvl = 15, .species = SPECIES_DUSTOX },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Route135Sem[] = {
     { .iv = 0, .lvl = 10, .species = SPECIES_WURMPLE },
-    { .iv = 0, .lvl = 12, .species = SPECIES_BEAUTIFLY },
+    { .iv = 0, .lvl = 14, .species = SPECIES_BEAUTIFLY },
 };

@@ -1687,9 +1687,9 @@ static const struct WildPokemonInfo sDuskcaveLandInfo = {
 
 // MAP_ROUTE135
 static const struct WeightedWildPokemon sWeighted_ROUTE135_land_mons[] = {
-    {{7, 11, SPECIES_WURMPLE}, 20},
-    {{7, 11, SPECIES_POOCHYENA}, 30},
-    {{8, 13, SPECIES_TEDDIURSA}, 15},
+    {{8, 12, SPECIES_WURMPLE}, 20},
+    {{9, 13, SPECIES_POOCHYENA}, 30},
+    {{9, 15, SPECIES_TEDDIURSA}, 15},
     {{8, 10, SPECIES_CASCOON}, 10},
     {{8, 10, SPECIES_SILCOON}, 10},
     {{10, 13, SPECIES_BEAUTIFLY}, 8},
