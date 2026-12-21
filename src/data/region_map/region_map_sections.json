@@ -133,7 +133,7 @@
       "name": "ROUTE 101",
       "x": 4,
       "y": 10,
-      "width": 4,
+      "width": 1,
       "height": 1
     },
     {
@@ -1237,6 +1237,14 @@
       "x": 5,
       "y": 10,
       "width": 3,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_DUSKCAVE",
+      "name": "DUSKCAVE",
+      "x": 7,
+      "y": 10,
+      "width": 1,
       "height": 1
     }
   ]

@@ -1304,9 +1304,9 @@
 #define FLAG_MOM_QUEST_DONE 0x4E2
 #define FLAG_MOM_QUEST_NIDORAN_F 0x4E3
 #define FLAG_ITEM_ROUTE_101_PP_UP                                   0x4E4
-#define FLAG_UNUSED_0x4E5                                           0x4E5 // Unused Flag
-#define FLAG_UNUSED_0x4E6                                           0x4E6 // Unused Flag
-#define FLAG_UNUSED_0x4E7                                           0x4E7 // Unused Flag
+#define FLAG_ITEM_ROUTE135_SUPER_POTION                             0x4E5
+#define FLAG_ITEM_ROUTE135_RARE_CANDY                               0x4E6
+#define FLAG_RECEIVED_ROUTE135_SUPER_REPEL                          0x4E7
 #define FLAG_UNUSED_0x4E8                                           0x4E8 // Unused Flag
 #define FLAG_UNUSED_0x4E9                                           0x4E9 // Unused Flag
 #define FLAG_UNUSED_0x4EA                                           0x4EA // Unused Flag

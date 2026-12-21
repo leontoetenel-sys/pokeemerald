@@ -34,6 +34,14 @@ static const struct FishingEncounterOverride sRoute115Fishing[] =
     {{20, 25, SPECIES_LAPRAS}, 10, ROD_MASK(SUPER_ROD)},
 };
 
+// Route 135 uses Magikarp as the base for every Old and Super Rod slot.
+static const struct FishingEncounterOverride sRoute135Fishing[] =
+{
+    {{9, 15, SPECIES_CARVANHA}, 10, ROD_MASK(OLD_ROD)},
+    {{15, 20, SPECIES_CARVANHA}, 30, ROD_MASK(SUPER_ROD)},
+    {{28, 34, SPECIES_SHARPEDO}, 20, ROD_MASK(SUPER_ROD)},
+};
+
 #undef BASIC_RODS
 #undef ROD_MASK
 
@@ -1668,15 +1676,47 @@ static const struct WildPokemonInfo gRoute133_fishing_mons_info = {
 
 // MAP_ROUTE135
 static const struct WeightedWildPokemon sWeighted_ROUTE135_land_mons[] = {
-    {{23, 26, SPECIES_TEDDIURSA}, 40},
-    {{23, 26, SPECIES_POOCHYENA}, 30},
-    {{26, 29, SPECIES_MIGHTYENA}, 20},
-    {{30, 31, SPECIES_URSARING}, 10},
+    {{7, 11, SPECIES_WURMPLE}, 20},
+    {{7, 11, SPECIES_POOCHYENA}, 30},
+    {{8, 13, SPECIES_TEDDIURSA}, 15},
+    {{8, 10, SPECIES_CASCOON}, 10},
+    {{8, 10, SPECIES_SILCOON}, 10},
+    {{10, 13, SPECIES_BEAUTIFLY}, 8},
+    {{10, 13, SPECIES_DUSTOX}, 7},
 };
 static const struct WildPokemonInfo gRoute135_land_mons_info = {
     .encounterRate = 20,
     .count = ARRAY_COUNT(sWeighted_ROUTE135_land_mons),
     .weightedPokemon = sWeighted_ROUTE135_land_mons,
+};
+static const struct WeightedWildPokemon sWeighted_ROUTE135_water_mons[] = {
+    {{9, 18, SPECIES_MAGIKARP}, 80},
+    {{9, 18, SPECIES_CARVANHA}, 20},
+};
+static const struct WildPokemonInfo gRoute135_water_mons_info = {
+    .encounterRate = 4,
+    .count = ARRAY_COUNT(sWeighted_ROUTE135_water_mons),
+    .weightedPokemon = sWeighted_ROUTE135_water_mons,
+};
+static const struct WildPokemon gRoute135_fishing_mons[] = {
+    { 7, 11, SPECIES_MAGIKARP },
+    { 7, 11, SPECIES_MAGIKARP },
+    { 11, 16, SPECIES_MAGIKARP },
+    { 12, 18, SPECIES_CARVANHA },
+    { 12, 18, SPECIES_CARVANHA },
+    { 15, 20, SPECIES_MAGIKARP },
+    { 15, 20, SPECIES_MAGIKARP },
+    { 15, 20, SPECIES_MAGIKARP },
+    { 15, 20, SPECIES_MAGIKARP },
+    { 15, 20, SPECIES_MAGIKARP },
+};
+static const struct WildPokemonInfo gRoute135_fishing_mons_info = {
+    .encounterRate = 30,
+    .count = ARRAY_COUNT(gRoute135_fishing_mons),
+    .wildPokemon = gRoute135_fishing_mons,
+    .fishingOverrides = sRoute135Fishing,
+    .fishingOverrideCount = ARRAY_COUNT(sRoute135Fishing),
+    .fishingOverrideRods = (1 << OLD_ROD) | (1 << SUPER_ROD),
 };
 
 // MAP_ROUTE134
@@ -3631,7 +3671,7 @@ const struct WildPokemonHeader gWildMonHeaders[] = {
     { .mapGroup = MAP_GROUP(MAP_ROUTE132), .mapNum = MAP_NUM(MAP_ROUTE132), .waterMonsInfo = &gRoute132_water_mons_info, .fishingMonsInfo = &gRoute132_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ROUTE133), .mapNum = MAP_NUM(MAP_ROUTE133), .waterMonsInfo = &gRoute133_water_mons_info, .fishingMonsInfo = &gRoute133_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ROUTE134), .mapNum = MAP_NUM(MAP_ROUTE134), .waterMonsInfo = &gRoute134_water_mons_info, .fishingMonsInfo = &gRoute134_fishing_mons_info },
-    { .mapGroup = MAP_GROUP(MAP_ROUTE135), .mapNum = MAP_NUM(MAP_ROUTE135), .landMonsInfo = &gRoute135_land_mons_info },
+    { .mapGroup = MAP_GROUP(MAP_ROUTE135), .mapNum = MAP_NUM(MAP_ROUTE135), .landMonsInfo = &gRoute135_land_mons_info, .waterMonsInfo = &gRoute135_water_mons_info, .fishingMonsInfo = &gRoute135_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS), .mapNum = MAP_NUM(MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS), .waterMonsInfo = &gAbandonedShip_HiddenFloorCorridors_water_mons_info, .fishingMonsInfo = &gAbandonedShip_HiddenFloorCorridors_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_SEAFLOOR_CAVERN_ROOM1), .mapNum = MAP_NUM(MAP_SEAFLOOR_CAVERN_ROOM1), .landMonsInfo = &gSeafloorCavern_Room1_land_mons_info },
     { .mapGroup = MAP_GROUP(MAP_SEAFLOOR_CAVERN_ROOM2), .mapNum = MAP_NUM(MAP_SEAFLOOR_CAVERN_ROOM2), .landMonsInfo = &gSeafloorCavern_Room2_land_mons_info },

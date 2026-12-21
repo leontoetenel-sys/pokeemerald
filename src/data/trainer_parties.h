@@ -12539,11 +12539,30 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeonVictoryRoad[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Route101Finn[] = {
-    { .iv = 0, .lvl = 2, .species = SPECIES_PIDGEY },
-    { .iv = 0, .lvl = 3, .species = SPECIES_RATTATA },
+    { .iv = 0, .lvl = 12, .species = SPECIES_PIDGEY },
+    { .iv = 0, .lvl = 14, .species = SPECIES_TEDDIURSA },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Route101Ranger[] = {
     { .iv = 0, .lvl = 18, .species = SPECIES_PIDGEOTTO },
     { .iv = 0, .lvl = 21, .species = SPECIES_RATTATA },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Route135Boris[] = {
+    { .iv = 0, .lvl = 13, .species = SPECIES_TEDDIURSA },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Route135Koen[] = {
+    { .iv = 0, .lvl = 11, .species = SPECIES_ZIGZAGOON },
+    { .iv = 0, .lvl = 15, .species = SPECIES_POOCHYENA },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Route135Milo[] = {
+    { .iv = 0, .lvl = 9, .species = SPECIES_WURMPLE },
+    { .iv = 0, .lvl = 13, .species = SPECIES_DUSTOX },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Route135Sem[] = {
+    { .iv = 0, .lvl = 10, .species = SPECIES_WURMPLE },
+    { .iv = 0, .lvl = 12, .species = SPECIES_BEAUTIFLY },
 };

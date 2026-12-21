@@ -933,5 +933,5 @@ Route110_EventScript_LittlerootSign::
 	end
 
 Route110_Text_LittlerootSign:
-	.string "{LEFT_ARROW} ROUTE 101\n"
+	.string "{LEFT_ARROW} ROUTE 135\n"
 	.string "Naar LITTLEROOT TOWN$"

@@ -376,24 +376,8 @@ LittlerootTown_EventScript_GoSaveBirchTrigger::
 	end
 
 LittlerootTown_EventScript_TownSign::
-	goto_if_unset FLAG_SYS_POKEMON_GET, LittlerootTown_EventScript_ReadTownSign
-	lockall
-	msgbox LittlerootTown_Text_TestRoute135, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, FALSE, LittlerootTown_EventScript_DeclineRoute135
-	warp MAP_ROUTE135, 1, 10
-	waitstate
-	releaseall
-	end
-
-LittlerootTown_EventScript_DeclineRoute135:
-	releaseall
-LittlerootTown_EventScript_ReadTownSign:
 	msgbox LittlerootTown_Text_TownSign, MSGBOX_SIGN
 	end
-
-LittlerootTown_Text_TestRoute135:
-	.string "Wil je naar ROUTE 135?\n"
-	.string "Wilde POKéMON van lv. 23 tot 31!$"
 
 LittlerootTown_EventScript_BirchsLabSign::
 	msgbox LittlerootTown_Text_ProfBirchsLab, MSGBOX_SIGN
