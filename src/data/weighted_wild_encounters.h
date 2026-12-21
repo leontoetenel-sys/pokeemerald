@@ -1666,6 +1666,19 @@ static const struct WildPokemonInfo gRoute133_fishing_mons_info = {
     .wildPokemon = gRoute133_fishing_mons,
 };
 
+// MAP_ROUTE135
+static const struct WeightedWildPokemon sWeighted_ROUTE135_land_mons[] = {
+    {{23, 26, SPECIES_TEDDIURSA}, 40},
+    {{23, 26, SPECIES_POOCHYENA}, 30},
+    {{26, 29, SPECIES_MIGHTYENA}, 20},
+    {{30, 31, SPECIES_URSARING}, 10},
+};
+static const struct WildPokemonInfo gRoute135_land_mons_info = {
+    .encounterRate = 20,
+    .count = ARRAY_COUNT(sWeighted_ROUTE135_land_mons),
+    .weightedPokemon = sWeighted_ROUTE135_land_mons,
+};
+
 // MAP_ROUTE134
 static const struct WeightedWildPokemon sWeighted_ROUTE134_water_mons[] = {
     {{5, 35, SPECIES_TENTACOOL}, 60},
@@ -3618,6 +3631,7 @@ const struct WildPokemonHeader gWildMonHeaders[] = {
     { .mapGroup = MAP_GROUP(MAP_ROUTE132), .mapNum = MAP_NUM(MAP_ROUTE132), .waterMonsInfo = &gRoute132_water_mons_info, .fishingMonsInfo = &gRoute132_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ROUTE133), .mapNum = MAP_NUM(MAP_ROUTE133), .waterMonsInfo = &gRoute133_water_mons_info, .fishingMonsInfo = &gRoute133_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ROUTE134), .mapNum = MAP_NUM(MAP_ROUTE134), .waterMonsInfo = &gRoute134_water_mons_info, .fishingMonsInfo = &gRoute134_fishing_mons_info },
+    { .mapGroup = MAP_GROUP(MAP_ROUTE135), .mapNum = MAP_NUM(MAP_ROUTE135), .landMonsInfo = &gRoute135_land_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS), .mapNum = MAP_NUM(MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS), .waterMonsInfo = &gAbandonedShip_HiddenFloorCorridors_water_mons_info, .fishingMonsInfo = &gAbandonedShip_HiddenFloorCorridors_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_SEAFLOOR_CAVERN_ROOM1), .mapNum = MAP_NUM(MAP_SEAFLOOR_CAVERN_ROOM1), .landMonsInfo = &gSeafloorCavern_Room1_land_mons_info },
     { .mapGroup = MAP_GROUP(MAP_SEAFLOOR_CAVERN_ROOM2), .mapNum = MAP_NUM(MAP_SEAFLOOR_CAVERN_ROOM2), .landMonsInfo = &gSeafloorCavern_Room2_land_mons_info },
