@@ -20,6 +20,7 @@
 #include "constants/game_stat.h"
 #include "constants/items.h"
 #include "constants/layouts.h"
+#include "constants/moves.h"
 #include "constants/weather.h"
 
 extern const u8 EventScript_RepelWoreOff[];
@@ -371,6 +372,15 @@ static u8 PickWildMonNature(void)
 
     // random nature
     return Random() % NUM_NATURES;
+}
+
+// Called only after setwildbattle has created Duskcave's guardian.
+void SetDuskcaveUrsaringMoves(void)
+{
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_SCARY_FACE, 0);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_LICK, 1);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_FAINT_ATTACK, 2);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_SLASH, 3);
 }
 
 static void CreateWildMon(u16 species, u8 level)

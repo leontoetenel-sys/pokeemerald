@@ -1674,6 +1674,17 @@ static const struct WildPokemonInfo gRoute133_fishing_mons_info = {
     .wildPokemon = gRoute133_fishing_mons,
 };
 
+// MAP_ROUTE135_BEAR_DEN (Duskcave)
+static const struct WeightedWildPokemon sDuskcaveLandMons[] = {
+    {{18, 22, SPECIES_ZUBAT}, 80},
+    {{16, 21, SPECIES_TEDDIURSA}, 20},
+};
+static const struct WildPokemonInfo sDuskcaveLandInfo = {
+    .encounterRate = 10,
+    .count = ARRAY_COUNT(sDuskcaveLandMons),
+    .weightedPokemon = sDuskcaveLandMons,
+};
+
 // MAP_ROUTE135
 static const struct WeightedWildPokemon sWeighted_ROUTE135_land_mons[] = {
     {{7, 11, SPECIES_WURMPLE}, 20},
@@ -3671,6 +3682,7 @@ const struct WildPokemonHeader gWildMonHeaders[] = {
     { .mapGroup = MAP_GROUP(MAP_ROUTE132), .mapNum = MAP_NUM(MAP_ROUTE132), .waterMonsInfo = &gRoute132_water_mons_info, .fishingMonsInfo = &gRoute132_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ROUTE133), .mapNum = MAP_NUM(MAP_ROUTE133), .waterMonsInfo = &gRoute133_water_mons_info, .fishingMonsInfo = &gRoute133_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ROUTE134), .mapNum = MAP_NUM(MAP_ROUTE134), .waterMonsInfo = &gRoute134_water_mons_info, .fishingMonsInfo = &gRoute134_fishing_mons_info },
+    { .mapGroup = MAP_GROUP(MAP_ROUTE135_BEAR_DEN), .mapNum = MAP_NUM(MAP_ROUTE135_BEAR_DEN), .landMonsInfo = &sDuskcaveLandInfo },
     { .mapGroup = MAP_GROUP(MAP_ROUTE135), .mapNum = MAP_NUM(MAP_ROUTE135), .landMonsInfo = &gRoute135_land_mons_info, .waterMonsInfo = &gRoute135_water_mons_info, .fishingMonsInfo = &gRoute135_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS), .mapNum = MAP_NUM(MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS), .waterMonsInfo = &gAbandonedShip_HiddenFloorCorridors_water_mons_info, .fishingMonsInfo = &gAbandonedShip_HiddenFloorCorridors_fishing_mons_info },
     { .mapGroup = MAP_GROUP(MAP_SEAFLOOR_CAVERN_ROOM1), .mapNum = MAP_NUM(MAP_SEAFLOOR_CAVERN_ROOM1), .landMonsInfo = &gSeafloorCavern_Room1_land_mons_info },

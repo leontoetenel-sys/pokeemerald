@@ -543,3 +543,4 @@ gSpecials::
 	def_special MomQuestConfigurePet
 	def_special MomQuestHasNidoran
 	def_special MomQuestTrade
+	def_special SetDuskcaveUrsaringMoves

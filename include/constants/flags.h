@@ -1307,8 +1307,8 @@
 #define FLAG_ITEM_ROUTE135_SUPER_POTION                             0x4E5
 #define FLAG_ITEM_ROUTE135_RARE_CANDY                               0x4E6
 #define FLAG_RECEIVED_ROUTE135_SUPER_REPEL                          0x4E7
-#define FLAG_UNUSED_0x4E8                                           0x4E8 // Unused Flag
-#define FLAG_UNUSED_0x4E9                                           0x4E9 // Unused Flag
+#define FLAG_ITEM_DUSKCAVE_SUN_STONE                                0x4E8
+#define FLAG_DUSKCAVE_URSARING_RESOLVED                             0x4E9
 #define FLAG_UNUSED_0x4EA                                           0x4EA // Unused Flag
 #define FLAG_UNUSED_0x4EB                                           0x4EB // Unused Flag
 #define FLAG_UNUSED_0x4EC                                           0x4EC // Unused Flag
