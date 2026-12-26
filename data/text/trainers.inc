@@ -3596,195 +3596,202 @@ Route123_Text_KayleyPostBattle:
 	.string "De juiste accessoires kiezen.$"
 
 Route124_Text_SpencerIntro:
-	.string "Hey, are you lost at sea?\p"
-	.string "If you can beat my POKéMON,\n"
-	.string "I can serve as your pilot.$"
+	.string "Hé, ben je verdwaald op zee?\p"
+	.string "Versla mijn Pokémon en ik wijs je\n"
+	.string "de weg.$"
 
 Route124_Text_SpencerDefeat:
-	.string "I lost my bearings in battle!$"
+	.string "Nu ben ik zelf de weg kwijt!$"
 
 Route124_Text_SpencerPostBattle:
-	.string "Many people lose their bearings at sea.\p"
-	.string "If you're that sort, you should refer\n"
-	.string "to the POKéNAV's MAP.$"
+	.string "Op zee raak je zo de weg kwijt.\p"
+	.string "Gebeurt dat jou ook? Kijk dan op\n"
+	.string "de kaart van je PokéNav.$"
 
 Route124_Text_RolandIntro:
-	.string "Hm! You're riding a POKéMON instead\n"
-	.string "of swimming yourself…\p"
-	.string "I am envious!$"
+	.string "Hé! Jij zit lekker op een Pokémon\n"
+	.string "en ik moet zelf zwemmen…\p"
+	.string "Ik ben jaloers!$"
 
 Route124_Text_RolandDefeat:
-	.string "Oh!\n"
-	.string "I can't…$"
+	.string "O! Ik kan niet meer…$"
 
 Route124_Text_RolandPostBattle:
-	.string "I'm getting chilled…\n"
-	.string "I've been in the water too long…\p"
-	.string "I wish I could ride a POKéMON like you…$"
+	.string "Ik krijg het koud… Ik lig al te\n"
+	.string "lang in het water…\p"
+	.string "Kon ik ook maar op een Pokémon\n"
+	.string "zitten, net als jij…$"
 
 Route124_Text_JennyIntro:
-	.string "If you just float in the sea like\n"
-	.string "this, POKéMON come around to play.$"
+	.string "Als je zo op zee blijft drijven,\n"
+	.string "komen er Pokémon met je spelen.$"
 
 Route124_Text_JennyDefeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "O nee, nu heb ik verloren.$"
 
 Route124_Text_JennyPostBattle:
-	.string "While swimming, I noticed that some\n"
-	.string "POKéMON attack, and some just watch.\p"
-	.string "I guess POKéMON have personalities\n"
-	.string "of their own.$"
+	.string "Tijdens het zwemmen zag ik dat\n"
+	.string "sommige Pokémon aanvallen en\l"
+	.string "andere alleen maar kijken.\p"
+	.string "Elke Pokémon heeft blijkbaar een\n"
+	.string "eigen karakter.$"
 
 Route124_Text_JennyRegister:
-	.string "It's only on a whim, but maybe I'll get\n"
-	.string "you to register me in your POKéNAV.$"
+	.string "Weet je wat? Zet mij maar in je\n"
+	.string "PokéNav!$"
 
 Route124_Text_JennyRematchIntro:
-	.string "If you just float in the sea like this,\n"
-	.string "TRAINERS challenge you!$"
+	.string "Als je zo op zee blijft drijven,\n"
+	.string "dagen trainers je uit!$"
 
 Route124_Text_JennyRematchDefeat:
-	.string "That's strange…\n"
-	.string "I lost again…$"
+	.string "Wat gek… Alweer verloren…$"
 
 Route124_Text_JennyPostRematch:
-	.string "This has nothing to do with anything,\n"
-	.string "but maybe I'll visit the TRICK HOUSE.$"
+	.string "Dit heeft er niks mee te maken,\n"
+	.string "maar misschien ga ik eens naar\l"
+	.string "het TRICK HOUSE.$"
 
 Route124_Text_GraceIntro:
-	.string "I'm growing bored of swimming…\n"
-	.string "How about a battle?$"
+	.string "Ik ben het zwemmen een beetje\n"
+	.string "beu… Zin in een gevecht?$"
 
 Route124_Text_GraceDefeat:
-	.string "I had no idea that you were\n"
-	.string "this strong!$"
+	.string "Ik wist niet dat je zo sterk was!$"
 
 Route124_Text_GracePostBattle:
-	.string "All the effort you put in must have\n"
-	.string "made you this strong.$"
+	.string "Jij hebt vast hard getraind om zo\n"
+	.string "sterk te worden.$"
 
 Route124_Text_ChadIntro:
-	.string "Fufufufu… I dive deep underwater\n"
-	.string "to go deep under cover.\l"
-	.string "Plumbing the depths is where I excel!$"
+	.string "Hihihi… Ik duik diep onder om me\n"
+	.string "te verstoppen. Ik ben een echte\l"
+	.string "onderduiker!$"
 
 Route124_Text_ChadDefeat:
-	.string "Glub, glub, glub…\n"
-	.string "I'm sinking…$"
+	.string "Blub, blub, blub… Ik zink…$"
 
 Route124_Text_ChadPostBattle:
-	.string "I have it on good authority that\n"
-	.string "there's a DIVE spot around here.\p"
-	.string "It gives me the urge to go deep\n"
-	.string "again…$"
+	.string "Ik hoorde dat je hier ergens met\n"
+	.string "DIVE kunt duiken.\p"
+	.string "Ik krijg meteen weer zin om de\n"
+	.string "diepte in te gaan…$"
 
 Route124_Text_LilaIntro:
-	.string "LILA: Sigh…\p"
-	.string "Here I am in the sea, but who's with me?\n"
-	.string "My little brother!\p"
-	.string "Let's battle so I won't have to dwell\n"
-	.string "on that!$"
+	.string "LILA: Zucht…\p"
+	.string "Lig ik lekker in zee, wie zwemt\n"
+	.string "er naast me? Mijn broertje!\p"
+	.string "Zullen we vechten? Dan denk ik\n"
+	.string "even aan iets anders!$"
 
 Route124_Text_LilaDefeat:
-	.string "LILA: ROY! It's your fault we lost!\n"
-	.string "You're in for it later!$"
+	.string "LILA: ROY! Door jou hebben we\n"
+	.string "verloren! Ik krijg je straks nog\l"
+	.string "wel!$"
 
 Route124_Text_LilaPostBattle:
-	.string "LILA: Sigh…\p"
-	.string "If only it wasn't my little brother\n"
-	.string "next to me, but a nice boyfriend…$"
+	.string "LILA: Zucht…\p"
+	.string "Zwom er maar een leuk vriendje\n"
+	.string "naast me in plaats van mijn\l"
+	.string "broertje…$"
 
 Route124_Text_LilaNotEnoughMons:
-	.string "LILA: You're planning to battle us?\n"
-	.string "Not unless you have two POKéMON.$"
+	.string "LILA: Wil je tegen ons vechten?\n"
+	.string "Dan heb je twee Pokémon nodig.$"
 
 Route124_Text_RoyIntro:
-	.string "ROY: My big sister is tough at POKéMON!\p"
-	.string "Don't cry when you lose!$"
+	.string "ROY: Mijn grote zus is heel goed\n"
+	.string "in Pokémon-gevechten!\p"
+	.string "Niet huilen als je verliest, hè!$"
 
 Route124_Text_RoyDefeat:
-	.string "ROY: Uh-oh…\n"
-	.string "My big sister will chew me out…$"
+	.string "ROY: O jee… Straks krijg ik op\n"
+	.string "mijn kop van mijn zus…$"
 
 Route124_Text_RoyPostBattle:
-	.string "ROY: My big sister is really scary\n"
-	.string "when she gets angry.\p"
-	.string "That's why she doesn't have a\n"
-	.string "boyfriend.$"
+	.string "ROY: Mijn grote zus is doodeng\n"
+	.string "als ze boos wordt.\p"
+	.string "Daarom heeft ze geen vriendje.$"
 
 Route124_Text_LilaRoyRegister:
-	.string "ROY: Will you battle with us again?\n"
-	.string "But take it easy next time, okay?$"
+	.string "ROY: Vecht je nog eens tegen ons?\n"
+	.string "Doe dan wel een beetje rustig\l"
+	.string "aan, oké?$"
 
 Route124_Text_RoyNotEnoughMons:
-	.string "ROY: Did you want to battle us?\n"
-	.string "Bring two POKéMON, then.$"
+	.string "ROY: Wil je tegen ons vechten?\n"
+	.string "Neem dan twee Pokémon mee.$"
 
 Route124_Text_LilaRematchIntro:
-	.string "LILA: Sigh…\p"
-	.string "Here I am in the sea, but who's with me?\n"
-	.string "My little brother!\p"
-	.string "Oh, hi, it's been a while. Let's battle\n"
-	.string "so I won't have to dwell on things!$"
+	.string "LILA: Zucht…\p"
+	.string "Lig ik lekker in zee, wie zwemt\n"
+	.string "er naast me? Mijn broertje!\p"
+	.string "O, hoi! Lang niet gezien! Zullen\n"
+	.string "we vechten? Ik kan wel wat\l"
+	.string "afleiding gebruiken!$"
 
 Route124_Text_LilaRematchDefeat:
-	.string "LILA: ROY!\n"
-	.string "It's your fault we lost again!\p"
-	.string "We're having a training session later!$"
+	.string "LILA: ROY! Door jou hebben we\n"
+	.string "alweer verloren!\p"
+	.string "Straks gaan we trainen!$"
 
 Route124_Text_LilaPostRematch:
-	.string "LILA: Sigh…\p"
-	.string "If I had a nice boyfriend, we'd beat\n"
-	.string "anyone with lovely combinations…$"
+	.string "LILA: Zucht…\p"
+	.string "Met een leuk vriendje zou ik zo\n"
+	.string "goed samenwerken dat we iedereen\l"
+	.string "aankonden…$"
 
 Route124_Text_LilaRematchNotEnoughMons:
-	.string "LILA: You're planning to battle us?\n"
-	.string "Not unless you have two POKéMON.$"
+	.string "LILA: Wil je tegen ons vechten?\n"
+	.string "Dan heb je twee Pokémon nodig.$"
 
 Route124_Text_RoyRematchIntro:
-	.string "ROY: If we lose, I'll catch heck.\n"
-	.string "I'm going to go totally all out!$"
+	.string "ROY: Als we verliezen, krijg ik\n"
+	.string "op mijn kop. Ik ga dus alles\l"
+	.string "geven!$"
 
 Route124_Text_RoyRematchDefeat:
-	.string "ROY: Uh-oh…\n"
-	.string "My big sister will chew me out again.$"
+	.string "ROY: O jee… Straks krijg ik weer\n"
+	.string "op mijn kop van mijn zus.$"
 
 Route124_Text_RoyPostRematch:
-	.string "ROY: My big sister is really scary\n"
-	.string "when she gets angry.\p"
-	.string "She's going to make me train really\n"
-	.string "hard with POKéMON later…$"
+	.string "ROY: Mijn grote zus is doodeng\n"
+	.string "als ze boos wordt.\p"
+	.string "Straks moet ik van haar keihard\n"
+	.string "trainen met mijn Pokémon…$"
 
 Route124_Text_RoyRematchNotEnoughMons:
-	.string "ROY: Did you want to battle us?\n"
-	.string "Bring two POKéMON, then.$"
+	.string "ROY: Wil je tegen ons vechten?\n"
+	.string "Neem dan twee Pokémon mee.$"
 
 Route124_Text_DeclanIntro:
-	.string "Here I am swimming by my lonesome\n"
-	.string "on this wide, beautiful sea.\p"
-	.string "There's no other word for it.\n"
-	.string "This is pathetic!$"
+	.string "Hier zwem ik dan, helemaal alleen\n"
+	.string "in die prachtige, eindeloze zee.\p"
+	.string "Daar is maar één woord voor…\n"
+	.string "Triest!$"
 
 Route124_Text_DeclanDefeat:
-	.string "I'm feeling blue.\n"
-	.string "Blue as the sky…$"
+	.string "Ik voel me zo somber. Was mijn\n"
+	.string "humeur maar zo zonnig als de\l"
+	.string "lucht…$"
 
 Route124_Text_DeclanPostBattle:
-	.string "I should chat up lady SWIMMERS\n"
-	.string "and invite them on a long swim.$"
+	.string "Ik moet eens een zwemster\n"
+	.string "aanspreken en vragen of ze een\l"
+	.string "flink eind mee wil zwemmen.$"
 
 Route124_Text_IsabellaIntro:
-	.string "I'm not going to lose to some\n"
-	.string "surfer TRAINER.$"
+	.string "Ik laat me toch niet verslaan\n"
+	.string "door een trainer op een surfende\l"
+	.string "Pokémon!$"
 
 Route124_Text_IsabellaDefeat:
-	.string "I've only got sweat in my eyes!\n"
-	.string "I am not crying!$"
+	.string "Ik heb gewoon zweet in mijn ogen!\n"
+	.string "Ik huil niet!$"
 
 Route124_Text_IsabellaPostBattle:
-	.string "You can find pretty colored shards\n"
-	.string "of things around here.$"
+	.string "Hier in de buurt kun je mooie\n"
+	.string "gekleurde scherven vinden.$"
 
 Route125_Text_NolenIntro:
 	.string "I heard you approaching, so I hung\n"

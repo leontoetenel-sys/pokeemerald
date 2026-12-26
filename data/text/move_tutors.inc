@@ -164,29 +164,29 @@ MoveTutor_Text_SubstituteTaught:
 	.string "I hope you'll get that way, too!$"
 
 MoveTutor_Text_DynamicPunchTeach:
-	.string "I can't do this anymore!\p"
-	.string "It's utterly hopeless!\p"
-	.string "I'm a FIGHTING-type TRAINER,\n"
-	.string "so I can't win at the MOSSDEEP GYM\l"
-	.string "no matter how hard I try!\p"
-	.string "Argh! Punch! Punch! Punch!\n"
-	.string "Punch! Punch! Punch!\p"
-	.string "What, don't look at me that way!\n"
-	.string "I'm only hitting the ground!\p"
-	.string "Or do you want me to teach your\n"
-	.string "POKéMON DYNAMICPUNCH?$"
+	.string "Ik kan niet meer!\p"
+	.string "Het is hopeloos!\p"
+	.string "Ik train Pokémon van het type\n"
+	.string "FIGHTING. Hoe hard ik ook oefen,\l"
+	.string "ik verlies altijd in deze gym!\p"
+	.string "Argh! Boem! Pats! Boem! Pats!\n"
+	.string "Boem! Pats!\p"
+	.string "Wat kijk je nou? Ik sla alleen\n"
+	.string "maar op de grond!\p"
+	.string "Of wil je dat ik je Pokémon\n"
+	.string "DYNAMICPUNCH leer?$"
 
 MoveTutor_Text_DynamicPunchDeclined:
-	.string "Darn! You're even making fun of me?\n"
-	.string "Punch! Punch! Punch!$"
+	.string "Verdorie! Lach jij me ook al uit?\n"
+	.string "Boem! Pats! Boem!$"
 
 MoveTutor_Text_DynamicPunchWhichMon:
-	.string "What? You do? You're a good person!\n"
-	.string "Which POKéMON should I teach?$"
+	.string "Echt? Wat aardig van je! Welke\n"
+	.string "Pokémon zal ik het leren?$"
 
 MoveTutor_Text_DynamicPunchTaught:
-	.string "I want you to win at the MOSSDEEP GYM\n"
-	.string "using that DYNAMICPUNCH!$"
+	.string "Win voor mij de gym van MOSSDEEP\n"
+	.string "met die DYNAMICPUNCH!$"
 
 MoveTutor_Text_DoubleEdgeTeach:
 	.string "Sigh…\p"

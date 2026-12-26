@@ -239,89 +239,89 @@ CableClub_Text_PlayerIsWaiting:
 	.string "Go for it!$"
 
 MossdeepCity_GameCorner_1F_Text_DescribeWhichGame:
-	.string "I can explain game rules to you,\n"
-	.string "if you'd like.\p"
-	.string "Which game should I describe?$"
+	.string "Ik kan je de spelregels\n"
+	.string "uitleggen.\p"
+	.string "Over welk spel wil je meer weten?$"
 
 MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo:
-	.string "“POKéMON JUMP”\p"
-	.string "Make your POKéMON skip the VINE WHIP\n"
-	.string "rope with the A Button.\p"
-	.string "Only mini POKéMON around 28 inches\n"
-	.string "or less may participate.\p"
-	.string "POKéMON that only swim, burrow,\n"
-	.string "or fly are not good at jumping.\p"
-	.string "As a result, those POKéMON may not\n"
-	.string "participate.\p"
-	.string "Good things happen if everyone\n"
-	.string "jumps in time.$"
+	.string "Pokémon touwtjespringen\p"
+	.string "Druk op A om je Pokémon over de\n"
+	.string "liaan van VINE WHIP te laten\l"
+	.string "springen.\p"
+	.string "Alleen kleine Pokémon van\n"
+	.string "ongeveer 70 cm of kleiner mogen\l"
+	.string "meedoen.\p"
+	.string "Pokémon die alleen zwemmen,\n"
+	.string "graven of vliegen, kunnen niet\l"
+	.string "goed springen.\p"
+	.string "Daarom mogen die niet meedoen.\p"
+	.string "Spring allemaal tegelijk voor een\n"
+	.string "leuke verrassing!$"
 
 MossdeepCity_GameCorner_1F_Text_DodrioBerryPickingInfo:
-	.string "“DODRIO BERRY-PICKING”\p"
-	.string "Command DODRIO's three heads to\n"
-	.string "catch falling BERRIES.\p"
-	.string "Press right, up, or left on the\n"
-	.string "{PLUS} Control Pad to move the heads.\p"
-	.string "To play this game, you must have\n"
-	.string "a DODRIO.$"
+	.string "Bessen plukken met DODRIO\p"
+	.string "Laat de drie koppen van DODRIO de\n"
+	.string "vallende bessen vangen.\p"
+	.string "Druk op {PLUS} naar rechts, boven\n"
+	.string "of links om de koppen te bewegen.\p"
+	.string "Je hebt een DODRIO nodig om mee\n"
+	.string "te doen.$"
 
 MossdeepCity_GameCorner_1F_Text_TalkToOldManToPlay:
-	.string "If you want to play a game,\n"
-	.string "please tell the old man beside me.$"
+	.string "Wil je een spelletje spelen?\n"
+	.string "Praat dan met de oude man naast\l"
+	.string "me.$"
 
 MossdeepCity_GameCorner_1F_Text_WelcomeCanYouWait:
-	.string "Hi, welcome!\n"
-	.string "Are you here to play games using\l"
-	.string "Wireless Communication?\p"
-	.string "Can you wait just a little bit?$"
+	.string "Hoi, welkom! Kom je draadloos\n"
+	.string "spelletjes spelen?\p"
+	.string "Kun je heel even wachten?$"
 
 MossdeepCity_GameCorner_1F_Text_ComeAgain:
-	.string "All right, come again!$"
+	.string "Goed, kom nog eens terug!$"
 
 MossdeepCity_GameCorner_1F_Text_AdapterNotConnected:
-	.string "The Wireless Adapter isn't connected.\n"
-	.string "Come back when it's hooked up!$"
+	.string "De draadloze adapter is niet\n"
+	.string "aangesloten. Sluit hem aan en kom\l"
+	.string "dan terug!$"
 
 MossdeepCity_GameCorner_1F_Text_PlayWhichGame:
-	.string "All right, which game did you want\n"
-	.string "to play?$"
+	.string "Welk spel wil je spelen?$"
 
 MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon:
-	.string "Which POKéMON would you like to\n"
-	.string "enter?$"
+	.string "Met welke Pokémon wil je meedoen?$"
 
 MossdeepCity_GameCorner_1F_Text_AllGoodToGo:
-	.string "Okay, you're all good to go.\n"
-	.string "Don't let the others beat you!$"
+	.string "Zo, je kunt beginnen. Laat je\n"
+	.string "niet verslaan!$"
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain:
-	.string "Are you leaving now?\n"
-	.string "Do come again!$"
+	.string "Ga je alweer? Kom gauw terug!$"
 
 MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon:
-	.string "It doesn't look like you have any\n"
-	.string "POKéMON that you can enter…\p"
-	.string "Would you like me to explain what\n"
-	.string "kinds of POKéMON can enter?$"
+	.string "Je hebt zo te zien geen Pokémon\n"
+	.string "die mee mag doen…\p"
+	.string "Zal ik uitleggen welke Pokémon\n"
+	.string "mee mogen doen?$"
 
 MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed:
-	.string "“POKéMON JUMP” is open to POKéMON\n"
-	.string "around 28 inches or less.\p"
-	.string "What you can't enter are those\n"
-	.string "POKéMON that can't jump.\p"
-	.string "You know, like POKéMON that only\n"
-	.string "swim, burrow, or fly.\p"
-	.string "That's all you need to know.$"
+	.string "Pokémon van ongeveer 70 cm of\n"
+	.string "kleiner mogen touwtjespringen.\p"
+	.string "Ze moeten wel kunnen springen.\p"
+	.string "Pokémon die alleen zwemmen,\n"
+	.string "graven of vliegen, mogen dus niet\l"
+	.string "meedoen.\p"
+	.string "Dat is alles!$"
 
 MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed:
-	.string "DODRIO BERRY-PICKING is a game that \n"
-	.string "only DODRIO may enter.$"
+	.string "Alleen DODRIO kan meedoen aan het\n"
+	.string "spel met de vallende bessen.$"
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_RetryPlease:
-	.string "Could you retry this from the start\n"
-	.string "again, please?$"
+	.string "Wil je het nog eens vanaf het\n"
+	.string "begin proberen?$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom:
 	.string "Welkom in de DIRECT CORNER.\p"
