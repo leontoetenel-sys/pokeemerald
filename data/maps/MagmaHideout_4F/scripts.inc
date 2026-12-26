@@ -119,99 +119,98 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "I want to see GROUDON, too, but they\n"
-	.string "won't let me see even its tail…\p"
-	.string "It's got me feeling really frustrated.\p"
-	.string "Oh, no!\n"
-	.string "I blabbed about GROUDON!$"
+	.string "Ik wil GROUDON ook zien! Maar ik\n"
+	.string "mag niet eens het puntje van zijn\l"
+	.string "staart zien…\p"
+	.string "Daar baal ik zo van!\p"
+	.string "O nee! Nu heb ik me versproken\n"
+	.string "over GROUDON!$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "I guess it's impossible to win if one\n"
-	.string "doesn't have a calm mind…$"
+	.string "Als je je hoofd niet koel houdt,\n"
+	.string "kun je ook niet winnen…$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
-	.string "I wonder if GROUDON even has a tail?$"
+	.string "Zou GROUDON eigenlijk wel een\n"
+	.string "staart hebben?$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
-	.string "Fuhahaha!\n"
-	.string "Soon! Very soon!\l"
-	.string "Our grand objective will be achieved!$"
+	.string "Hahaha! Nog even! Heel even maar!\n"
+	.string "Dan bereiken we ons grote doel!$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
-	.string "Grrr…\n"
-	.string "I've come so far, but now this?$"
+	.string "Grrr… Ben ik zo ver gekomen en\n"
+	.string "dan krijg je dit!$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "MAXIE, sir!\n"
-	.string "An intruder is headed your way!$"
+	.string "Meneer MAXIE! Er komt een\n"
+	.string "indringer uw kant op!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "You're not finished yet!\n"
-	.string "You're not getting by me easily!$"
+	.string "Je bent er nog niet! Mij kom je\n"
+	.string "niet zomaar voorbij!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "Was I that easy to knock down?$"
+	.string "Ging ik zo makkelijk onderuit?$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
-	.string "C-come on, one more match…$"
+	.string "K-kom op, nog één gevecht…$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "You made it this far, so I'll tell you!\p"
-	.string "That's right!\n"
-	.string "Up ahead, GROUDON is sleeping!\p"
-	.string "MAXIE went to GROUDON just seconds\n"
-	.string "ago!\p"
-	.string "It's going to awaken real soon!\n"
-	.string "Hehe! Hehehe!$"
+	.string "Hèhèhè! Je bent al zo ver\n"
+	.string "gekomen. Nu mag je het wel weten!\p"
+	.string "Even verderop ligt GROUDON te\n"
+	.string "slapen!\p"
+	.string "MAXIE is net naar GROUDON gegaan!\p"
+	.string "Nog heel even en dan wordt\n"
+	.string "GROUDON wakker! Hihi! Hahaha!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Taken down again…\n"
-	.string "Hehe…$"
+	.string "Alweer verslagen… Hèhè…$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…And while you wasted time with me,\n"
-	.string "MAXIE should have awakened GROUDON…$"
+	.string "En terwijl jij hier je tijd met\n"
+	.string "mij verprutste, heeft MAXIE vast\l"
+	.string "al GROUDON gewekt…$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
 	.string "MAXIE: GROUDON…\p"
-	.string "Nothing could awaken you from your\n"
-	.string "sleep bathed in magma…\p"
-	.string "This BLUE ORB is what you sought.\n"
-	.string "Wasn't it?\p"
-	.string "I have brought you the BLUE ORB.\n"
-	.string "Let its shine awaken you!\p"
-	.string "And show me…\n"
-	.string "Show me the full extent of your power!$"
+	.string "Je lag diep te slapen in het\n"
+	.string "magma. Niets kon je wekken…\p"
+	.string "Deze BLUE ORB… Die zocht je toch?\p"
+	.string "Ik heb de BLUE ORB voor je\n"
+	.string "meegebracht. Ontwaak in het licht\l"
+	.string "van de bol!\p"
+	.string "En laat me zien… Laat me zien hoe\n"
+	.string "machtig je werkelijk bent!$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "MAXIE: GROUDON!\n"
-	.string "What's wrong?\p"
-	.string "Wasn't the BLUE ORB the key?\p"
-	.string "GROUDON!\n"
-	.string "Where have you gone…$"
+	.string "MAXIE: GROUDON! Wat is er mis?\p"
+	.string "Was de BLUE ORB dan niet de\n"
+	.string "sleutel?\p"
+	.string "GROUDON! Waar ben je gebleven…?$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "MAXIE: Oh, so it was you?\p"
-	.string "I've seen you poking around uninvited\n"
-	.string "here and there…\p"
-	.string "I get it now!\n"
-	.string "You must have pulled a cheap stunt!$"
+	.string "MAXIE: O, dus jij was het!\p"
+	.string "Ik heb je al vaker zien\n"
+	.string "rondsnuffelen op plekken waar je\l"
+	.string "niks te zoeken had…\p"
+	.string "Nu snap ik het! Dit is vast een\n"
+	.string "gemene streek van jou!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "What makes you so adept at handling\n"
-	.string "POKéMON?$"
+	.string "Hoe komt het dat jij zo goed met\n"
+	.string "Pokémon om kunt gaan?$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "MAXIE: There has to be some reason\n"
-	.string "why GROUDON fled…\p"
-	.string "That's what you're trying to say,\n"
-	.string "aren't you?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "Humph…\n"
-	.string "You think I didn't know that?\p"
-	.string "With GROUDON gone, there is no longer\n"
-	.string "any need for this blasted volcano.\p"
-	.string "I am going after GROUDON, so this\n"
-	.string "is where we part!$"
+	.string "MAXIE: Er moet een reden zijn\n"
+	.string "waarom GROUDON is gevlucht…\p"
+	.string "Dat wil je toch zeggen?\p"
+	.string "… … …\p"
+	.string "Pfff… Denk je dat ik dat niet\n"
+	.string "wist?\p"
+	.string "Nu GROUDON weg is, heb ik die\n"
+	.string "vervloekte vulkaan niet meer\l"
+	.string "nodig.\p"
+	.string "Ik ga achter GROUDON aan. Hier\n"
+	.string "scheiden onze wegen!$"

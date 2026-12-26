@@ -12,32 +12,36 @@ MagmaHideout_3F_1R_EventScript_Grunt16::
 	end
 
 MagmaHideout_3F_1R_Text_Grunt9Intro:
-	.string "What did I do to deserve this guard\n"
-	.string "posting?\p"
-	.string "My left ear is burning up!$"
+	.string "Waar heb ik het aan verdiend dat\n"
+	.string "ik juist hier op wacht moet\l"
+	.string "staan?\p"
+	.string "Mijn linkeroor staat in brand!$"
 
 MagmaHideout_3F_1R_Text_Grunt9Defeat:
-	.string "I'm getting heat exhaustion…$"
+	.string "Ik val bijna om van de hitte…$"
 
 MagmaHideout_3F_1R_Text_Grunt9PostBattle:
-	.string "Do you think it's odd that we're wearing\n"
-	.string "hoods in this magma-filled volcano?$"
+	.string "Vind je het gek dat we hier met\n"
+	.string "een capuchon op lopen, in een\l"
+	.string "vulkaan vol magma?$"
 
 MagmaHideout_3F_1R_Text_Grunt16Intro:
-	.string "We joined so we can help our leader\n"
-	.string "achieve his fantastic vision.\p"
-	.string "I don't care if you're with TEAM AQUA\n"
-	.string "or if you're just some kid passing by.\p"
-	.string "No one interferes with us and gets\n"
-	.string "away with it!$"
+	.string "We zijn bij TEAM MAGMA gegaan om\n"
+	.string "de grote droom van onze baas waar\l"
+	.string "te maken.\p"
+	.string "Of je nou bij TEAM AQUA hoort of\n"
+	.string "gewoon een kind bent dat hier\l"
+	.string "toevallig langskomt…\p"
+	.string "Wie ons dwarszit, komt daar niet\n"
+	.string "zomaar mee weg!$"
 
 MagmaHideout_3F_1R_Text_Grunt16Defeat:
-	.string "Oh, no!\n"
-	.string "You're not to be trusted at all!$"
+	.string "O nee! Jij bent echt niet te\n"
+	.string "vertrouwen!$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:
-	.string "Listen to me.\n"
-	.string "TEAM MAGMA is right!\p"
-	.string "Don't listen to TEAM AQUA.\n"
-	.string "Don't believe their lies!$"
+	.string "Luister naar me. TEAM MAGMA heeft\n"
+	.string "gelijk!\p"
+	.string "Luister niet naar TEAM AQUA.\n"
+	.string "Geloof hun leugens niet!$"
 

@@ -22,57 +22,60 @@ MagmaHideout_2F_2R_EventScript_Grunt8::
 	end
 
 MagmaHideout_2F_2R_Text_Grunt15Intro:
-	.string "I don't have a bone to pick with you.\n"
-	.string "I'm just following orders!$"
+	.string "Ik heb niks tegen jou, hoor. Ik\n"
+	.string "doe alleen wat me is opgedragen!$"
 
 MagmaHideout_2F_2R_Text_Grunt15Defeat:
-	.string "I may have lost, but…$"
+	.string "Ik heb dan wel verloren, maar…$"
 
 MagmaHideout_2F_2R_Text_Grunt15PostBattle:
-	.string "We dug up something beyond belief!\n"
-	.string "And, we got the BLUE ORB!\p"
-	.string "All that's left is for our leader to…\n"
-	.string "Fufufu… Fwahahaha!$"
+	.string "Je gelooft nooit wat we hebben\n"
+	.string "opgegraven! En we hebben de BLUE\l"
+	.string "ORB!\p"
+	.string "Nu hoeft onze baas alleen nog\n"
+	.string "maar… Hihi… Hahaha!$"
 
 MagmaHideout_2F_2R_Text_Grunt6Intro:
-	.string "I can't stand heat. Maybe I should've\n"
-	.string "joined TEAM AQUA instead…$"
+	.string "Ik kan niet tegen de hitte. Had\n"
+	.string "ik me toch maar bij TEAM AQUA\l"
+	.string "aangesloten…$"
 
 MagmaHideout_2F_2R_Text_Grunt6Defeat:
-	.string "Yeah, I really may not be right for\n"
-	.string "TEAM MAGMA…$"
+	.string "Tja, misschien pas ik echt niet\n"
+	.string "bij TEAM MAGMA…$"
 
 MagmaHideout_2F_2R_Text_Grunt6PostBattle:
-	.string "Don't you get lonely for the sea\n"
-	.string "being in a place like this?$"
+	.string "Mis jij de zee niet op zo'n plek\n"
+	.string "als deze?$"
 
 MagmaHideout_2F_2R_Text_Grunt7Intro:
-	.string "You can hear tremors here sometimes.\p"
-	.string "Could it be the volcano rattling?\n"
-	.string "Or is it GROU…\p"
-	.string "Whoops!\n"
-	.string "No, no, never mind!$"
+	.string "Soms hoor je hier een diep\n"
+	.string "gerommel.\p"
+	.string "Zou dat de vulkaan zijn? Of is\n"
+	.string "het GROU…\p"
+	.string "Oeps! Nee, nee, laat maar!$"
 
 MagmaHideout_2F_2R_Text_Grunt7Defeat:
-	.string "You're a fiery battler.\n"
-	.string "Just like a volcano!$"
+	.string "Wat een vuur zit er in jou! Je\n"
+	.string "lijkt wel een vulkaan!$"
 
 MagmaHideout_2F_2R_Text_Grunt7PostBattle:
-	.string "You just happened to win this time,\n"
-	.string "but that doesn't matter.\p"
-	.string "TEAM MAGMA's goal is about to be\n"
-	.string "reached!$"
+	.string "Deze keer had je geluk. Maar dat\n"
+	.string "maakt niks meer uit.\p"
+	.string "TEAM MAGMA heeft zijn doel bijna\n"
+	.string "bereikt!$"
 
 MagmaHideout_2F_2R_Text_Grunt8Intro:
-	.string "One of our guys was freaking out that\n"
-	.string "he lost his MAGMA EMBLEM…\p"
-	.string "Wait a minute!\n"
-	.string "Was it you who found it?$"
+	.string "Een van onze mannen was in\n"
+	.string "paniek. Hij was zijn MAGMA EMBLEM\l"
+	.string "kwijt…\p"
+	.string "Wacht eens even! Heb jij het soms\n"
+	.string "gevonden?$"
 
 MagmaHideout_2F_2R_Text_Grunt8Defeat:
-	.string "I'm having trouble believing this…$"
+	.string "Ik kan het haast niet geloven…$"
 
 MagmaHideout_2F_2R_Text_Grunt8PostBattle:
-	.string "I'm getting this feeling that our plan\n"
-	.string "is going to end in failure…$"
+	.string "Ik heb zo'n gevoel dat ons plan\n"
+	.string "helemaal gaat mislukken…$"
 
