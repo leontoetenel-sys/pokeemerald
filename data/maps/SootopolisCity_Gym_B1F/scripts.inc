@@ -52,97 +52,104 @@ SootopolisCity_Gym_B1F_EventScript_Daphne::
 	end
 
 SootopolisCity_Gym_B1F_Text_AndreaIntro:
-	.string "I'll show you the sublime techniques\n"
-	.string "I learned from our LEADER JUAN!$"
+	.string "Ik laat je de prachtige\n"
+	.string "technieken zien die ik van\l"
+	.string "gymleider JUAN heb geleerd!$"
 
 SootopolisCity_Gym_B1F_Text_AndreaDefeat:
-	.string "Please forgive me, JUAN…$"
+	.string "Vergeef me, JUAN…$"
 
 SootopolisCity_Gym_B1F_Text_AndreaPostBattle:
-	.string "Watch what happens if you crack all\n"
-	.string "the floor tiles.$"
+	.string "Laat alle tegels in de vloer eens\n"
+	.string "barsten en kijk wat er gebeurt.$"
 
 SootopolisCity_Gym_B1F_Text_CrissyIntro:
-	.string "You came all the way here, but you won't\n"
-	.string "get to see JUAN.\p"
-	.string "Not if you lose to me, you won't!$"
+	.string "Je bent helemaal hierheen\n"
+	.string "gekomen, maar JUAN krijg je niet\l"
+	.string "te zien.\p"
+	.string "Tenminste, als je van mij\n"
+	.string "verliest!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyDefeat:
-	.string "You're strong!\n"
-	.string "I was fooled by your cute looks!$"
+	.string "Wat ben jij sterk! En je ziet er\n"
+	.string "nog wel zo schattig uit!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyPostBattle:
-	.string "You might be good enough to avoid\n"
-	.string "being wiped out in one hit by JUAN.$"
+	.string "Misschien ben je wel goed genoeg\n"
+	.string "om de eerste klap van JUAN te\l"
+	.string "overleven.$"
 
 SootopolisCity_Gym_B1F_Text_DaphneIntro:
-	.string "The sight of JUAN conducting\n"
-	.string "a battle…\p"
-	.string "The very beauty of it compelled me to\n"
-	.string "become a TRAINER.$"
+	.string "Ik zag JUAN ooit een gevecht\n"
+	.string "leiden…\p"
+	.string "Dat zag er zo mooi uit dat ik\n"
+	.string "zelf trainer wilde worden.$"
 
 SootopolisCity_Gym_B1F_Text_DaphneDefeat:
-	.string "You battled with more beauty than\n"
-	.string "I could muster…$"
+	.string "Jij vocht nog sierlijker dan ik…$"
 
 SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
-	.string "The grace you bring to battle is\n"
-	.string "fabulous.\p"
-	.string "Oh… I'm so fortunate to have found\n"
-	.string "POKéMON.$"
+	.string "Wat beweeg jij mooi tijdens een\n"
+	.string "gevecht!\p"
+	.string "O… Wat ben ik blij dat ik Pokémon\n"
+	.string "heb leren kennen.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieIntro:
-	.string "I should teach you how harsh battles\n"
-	.string "can be.$"
+	.string "Ik zal je eens laten voelen hoe\n"
+	.string "hard een gevecht kan zijn.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieDefeat:
-	.string "Oh.\n"
-	.string "You're strong.$"
+	.string "O. Jij bent sterk.$"
 
 SootopolisCity_Gym_B1F_Text_ConniePostBattle:
-	.string "I'll tell you something good.\p"
-	.string "If you want to reach JUAN, you\n"
-	.string "need to walk on each floor tile once.$"
+	.string "Ik heb een goede tip voor je.\p"
+	.string "Wil je bij JUAN komen? Stap dan\n"
+	.string "precies één keer op elke\l"
+	.string "ijstegel.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetIntro:
-	.string "The POKéMON GYM of the highest level\n"
-	.string "in the HOENN region…\p"
-	.string "That's the SOOTOPOLIS GYM.$"
+	.string "Weet je welke Pokémon-gym het\n"
+	.string "hoogste niveau van heel HOENN\l"
+	.string "heeft?\p"
+	.string "De gym van SOOTOPOLIS!$"
 
 SootopolisCity_Gym_B1F_Text_BridgetDefeat:
-	.string "What a high level you are!$"
+	.string "Jij bent ook van hoog niveau!$"
 
 SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
-	.string "Rather than being satisfied by being\n"
-	.string "in a strong GYM, I imagine training in\l"
-	.string "other places will make you stronger.\l"
-	.string "But above all, it looks more fun.$"
+	.string "Je kunt wel tevreden zijn met een\n"
+	.string "plekje in een sterke gym…\p"
+	.string "Maar volgens mij word je sterker\n"
+	.string "als je ook op andere plekken\l"
+	.string "traint. En het lijkt me vooral\l"
+	.string "veel leuker!$"
 
 SootopolisCity_Gym_B1F_Text_OliviaIntro:
-	.string "I train my POKéMON together with\n"
+	.string "Ik train mijn Pokémon samen met\n"
 	.string "JUAN.\p"
-	.string "Don't think I'm a pushover.$"
+	.string "Denk maar niet dat je zomaar van\n"
+	.string "me wint.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaDefeat:
-	.string "I was beaten…$"
+	.string "Verslagen…$"
 
 SootopolisCity_Gym_B1F_Text_OliviaPostBattle:
-	.string "I think you have potential.\n"
-	.string "Why don't you stay and train with us?$"
+	.string "Ik zie wel wat in jou. Blijf je\n"
+	.string "hier om met ons te trainen?$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyIntro:
-	.string "A graceful glide across the ice while\n"
-	.string "crossing no lines…\p"
-	.string "A TRAINER putting on that performance\n"
-	.string "would be elegantly beautiful!$"
+	.string "Sierlijk over het ijs glijden\n"
+	.string "zonder je eigen spoor te kruisen…\p"
+	.string "Wat zou het mooi zijn om een\n"
+	.string "trainer dat te zien doen!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyDefeat:
-	.string "Well, excuse me?!$"
+	.string "Nou zeg, pardon?!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyPostBattle:
-	.string "This is really obvious, but how strong\n"
-	.string "you are as a TRAINER has nothing to do\l"
-	.string "with how young or old you are.$"
+	.string "Dit spreekt vanzelf, maar hoe\n"
+	.string "sterk je bent als trainer heeft\l"
+	.string "niks met je leeftijd te maken.$"
 
 SootopolisCity_Gym_B1F_Text_BethanyIntro:
 	.string "Ooit was ik een gemengde\n"
@@ -158,28 +165,29 @@ SootopolisCity_Gym_B1F_Text_BethanyPostBattle:
 	.string "helemaal thuis in het water.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaIntro:
-	.string "I can battle with really rare POKéMON\n"
-	.string "if you'd like.$"
+	.string "Als je wilt, vecht ik met een\n"
+	.string "paar heel zeldzame Pokémon.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaDefeat:
-	.string "Oh, there now! Did you have a good look\n"
-	.string "at my POKéMON?$"
+	.string "Zo! Heb je mijn Pokémon goed\n"
+	.string "kunnen bekijken?$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaPostBattle:
-	.string "I came to this GYM because JUAN\n"
-	.string "praised me for my darling POKéMON.\p"
-	.string "Oh, if only I'd met JUAN years ago\n"
-	.string "when I was younger…$"
+	.string "Ik ben bij deze gym gekomen omdat\n"
+	.string "JUAN mijn lieve Pokémon zo mooi\l"
+	.string "vond.\p"
+	.string "Ach, had ik JUAN maar ontmoet\n"
+	.string "toen ik nog jong was…$"
 
 SootopolisCity_Gym_B1F_Text_BriannaIntro:
-	.string "Giggle…\n"
-	.string "Your grim look is so charming.$"
+	.string "Hihi… Wat schattig als je zo\n"
+	.string "ernstig kijkt.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaDefeat:
-	.string "Oh, dear.\n"
-	.string "I went much too easy on you.$"
+	.string "O jee. Ik ben veel te lief voor\n"
+	.string "je geweest.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaPostBattle:
-	.string "You couldn't lay a finger on JUAN,\n"
-	.string "I'm sure. Giggle…$"
+	.string "Bij JUAN krijg je vast geen\n"
+	.string "enkele klap raak. Hihi…$"
 

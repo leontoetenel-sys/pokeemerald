@@ -20,23 +20,26 @@ SootopolisCity_House3_EventScript_Girl::
 	end
 
 SootopolisCity_House3_Text_JuanHasManyFansDoYou:
-	.string "You're a POKéMON TRAINER, aren't you?\p"
-	.string "SOOTOPOLIS's JUAN has many fans.\n"
-	.string "Even more than his student WALLACE!\p"
-	.string "Do you have any?$"
+	.string "Jij bent toch een\n"
+	.string "Pokémon-trainer?\p"
+	.string "JUAN uit SOOTOPOLIS heeft heel\n"
+	.string "veel fans. Zelfs meer dan zijn\l"
+	.string "leerling WALLACE!\p"
+	.string "Heb jij ook fans?$"
 
 SootopolisCity_House3_Text_YouMustBePrettyStrong:
-	.string "Oh, then you must be pretty strong.$"
+	.string "O, dan ben je vast heel sterk.$"
 
 SootopolisCity_House3_Text_LonesomeTryWorkingHarder:
-	.string "Oh, dear…\n"
-	.string "That's a little lonesome.\p"
-	.string "Try working a little harder to get\n"
-	.string "a fan following.$"
+	.string "Ach… Dat is wel een beetje\n"
+	.string "eenzaam.\p"
+	.string "Doe nog wat beter je best, dan\n"
+	.string "krijg je vast ook fans!$"
 
 SootopolisCity_House3_Text_TrainerFanClubWasWild:
-	.string "Dedicated fans come over from even\n"
-	.string "outside of HOENN.\p"
-	.string "It was really wild when I went to the\n"
-	.string "TRAINER FAN CLUB in LILYCOVE.$"
+	.string "Sommige trouwe fans komen zelfs\n"
+	.string "van buiten HOENN.\p"
+	.string "Je had het moeten zien toen ik in\n"
+	.string "de fanclub voor trainers in\l"
+	.string "LILYCOVE was. Wat een gekkenhuis!$"
 

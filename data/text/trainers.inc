@@ -3933,230 +3933,239 @@ Route125_Text_AuronPostBattle:
 	.string "pollute the sea!$"
 
 Route126_Text_BarryIntro:
-	.string "Swimming is a full-body workout!\n"
-	.string "You will get fit!$"
+	.string "Met zwemmen train je je hele\n"
+	.string "lijf! Daar word je fit van!$"
 
 Route126_Text_BarryDefeat:
-	.string "I admit it!\n"
-	.string "You win!$"
+	.string "Ik geef het toe! Jij wint!$"
 
 Route126_Text_BarryPostBattle:
-	.string "Thanks to my daily swimming routine…\n"
-	.string "Look! Feast your eyes on this physique!$"
+	.string "Ik zwem elke dag en kijk eens wat\n"
+	.string "dat oplevert! Zie je die spieren?$"
 
 Route126_Text_DeanIntro:
-	.string "This towering white mountain of rock\n"
-	.string "is SOOTOPOLIS CITY.$"
+	.string "Die enorme witte rots die daar\n"
+	.string "boven zee uitsteekt, dat is\l"
+	.string "SOOTOPOLIS CITY.$"
 
 Route126_Text_DeanDefeat:
-	.string "I was done in?$"
+	.string "Heb ik nou verloren?$"
 
 Route126_Text_DeanPostBattle:
-	.string "I can't find the entrance to\n"
-	.string "SOOTOPOLIS. Where could it be?$"
+	.string "Ik kan de ingang van SOOTOPOLIS\n"
+	.string "niet vinden. Waar zou die toch\l"
+	.string "zijn?$"
 
 Route126_Text_NikkiIntro:
-	.string "Ufufufufu!\n"
-	.string "I'm a mermaid!$"
+	.string "Hihihi! Ik ben een zeemeermin!$"
 
 Route126_Text_NikkiDefeat:
-	.string "My fantasy burst as if it were a bubble!\n"
-	.string "Blub, blub, blub…$"
+	.string "Mijn droom spatte als een zeepbel\n"
+	.string "uit elkaar! Blub, blub, blub…$"
 
 Route126_Text_NikkiPostBattle:
-	.string "You thrashed me… I want to\n"
-	.string "disappear in a wave of despair…$"
+	.string "Je hebt me helemaal ingemaakt… Ik\n"
+	.string "zou wel in de golven willen\l"
+	.string "verdwijnen…$"
 
 Route126_Text_BrendaIntro:
-	.string "Hello, kiddo!\n"
-	.string "Want a battle with me?$"
+	.string "Hé, kleine! Zin in een gevecht?$"
 
 Route126_Text_BrendaDefeat:
-	.string "Oh, noooooh!$"
+	.string "O, neeeee!$"
 
 Route126_Text_BrendaPostBattle:
-	.string "I love frolicking with POKéMON in\n"
-	.string "the sea like this!$"
+	.string "Ik vind het heerlijk om zo met\n"
+	.string "Pokémon in zee te spelen!$"
 
 Route126_Text_PabloIntro:
-	.string "Check out this sculpted body!\n"
-	.string "I'm more cut than a BLACK BELT!$"
+	.string "Kijk eens naar die spieren! Zelfs\n"
+	.string "iemand met een zwarte band kan\l"
+	.string "daar niet aan tippen!$"
 
 Route126_Text_PabloDefeat:
-	.string "Whoops! Too strong!\n"
-	.string "Not bad! Not bad at all!$"
+	.string "Oeps! Te sterk! Niet slecht!\n"
+	.string "Helemaal niet slecht!$"
 
 Route126_Text_PabloPostBattle:
-	.string "Losing to you stimulated my senses!\n"
-	.string "I'll train myself and POKéMON harder!$"
+	.string "Nu ik van je verloren heb, ben ik\n"
+	.string "weer helemaal wakker! Ik ga nog\l"
+	.string "harder trainen met mijn Pokémon!$"
 
 Route126_Text_PabloRegister:
-	.string "Yep, you're not bad at all!\n"
-	.string "I'd like to get to know you more!$"
+	.string "Jij kunt er wat van! Ik wil je\n"
+	.string "graag beter leren kennen!$"
 
 Route126_Text_PabloRematchIntro:
-	.string "Check out this beautiful body!\n"
-	.string "I'm more shapely than a SWIMMER!$"
+	.string "Kijk eens hoe goed ik in vorm\n"
+	.string "ben! Daar kan geen zwemmer\l"
+	.string "tegenop!$"
 
 Route126_Text_PabloRematchDefeat:
-	.string "Whoops! Really too strong!\n"
-	.string "Not bad! Not bad at all!$"
+	.string "Oeps! Echt veel te sterk! Niet\n"
+	.string "slecht! Helemaal niet slecht!$"
 
 Route126_Text_PabloPostRematch:
-	.string "I'm going to train even harder!\n"
-	.string "You're a great motivator!\l"
-	.string "You have to come back again!$"
+	.string "Ik ga nog harder trainen! Door\n"
+	.string "jou heb ik er weer zin in. Kom\l"
+	.string "gauw nog eens terug!$"
 
 Route126_Text_LeonardoIntro:
-	.string "I couldn't even swim last year,\n"
-	.string "but now I'm a decent SWIMMER.\p"
-	.string "I think I'm capable of anything now.$"
+	.string "Vorig jaar kon ik nog niet eens\n"
+	.string "zwemmen. Nu zwem ik al best goed.\p"
+	.string "Ik heb het gevoel dat ik alles\n"
+	.string "kan!$"
 
 Route126_Text_LeonardoDefeat:
-	.string "Sheesh, getting greedy didn't do\n"
-	.string "a thing for me.$"
+	.string "Tja, ik wilde te veel tegelijk.\n"
+	.string "Dat hielp dus niet.$"
 
 Route126_Text_LeonardoPostBattle:
-	.string "If you practice at something,\n"
-	.string "you will get better at it.\p"
-	.string "You're young--don't be afraid to\n"
-	.string "try all sorts of things!$"
+	.string "Als je iets oefent, word je er\n"
+	.string "steeds beter in.\p"
+	.string "Je bent nog jong. Durf van alles\n"
+	.string "uit te proberen!$"
 
 Route126_Text_IsobelIntro:
-	.string "If seawater gets up your nose,\n"
-	.string "doesn't it feel terrible?$"
+	.string "Vreselijk hè, als je zeewater in\n"
+	.string "je neus krijgt?$"
 
 Route126_Text_IsobelDefeat:
-	.string "Ack! Why, you…\n"
-	.string "Glub!$"
+	.string "Aah! Jij… Blub!$"
 
 Route126_Text_IsobelPostBattle:
-	.string "Ooh, I choked on some water!\n"
-	.string "It's bitter! It's salty!!$"
+	.string "Oei, ik verslikte me in het\n"
+	.string "water! Wat bitter! Wat zout!$"
 
 Route126_Text_SiennaIntro:
-	.string "I'm throwing my whole heart\n"
-	.string "into this!$"
+	.string "Ik ga er met hart en ziel voor!$"
 
 Route126_Text_SiennaDefeat:
-	.string "You had more heart!$"
+	.string "Jij had nog meer vechtlust!$"
 
 Route126_Text_SiennaPostBattle:
-	.string "I need to cool down now…\n"
-	.string "I think I'll go for a dive.$"
+	.string "Even afkoelen… Ik denk dat ik een\n"
+	.string "duik neem.$"
 
 Route127_Text_CamdenIntro:
-	.string "I can see it in your face.\n"
-	.string "You want to challenge me.$"
+	.string "Ik zie het aan je gezicht. Je\n"
+	.string "wilt me uitdagen.$"
 
 Route127_Text_CamdenDefeat:
-	.string "Awawawawawa…$"
+	.string "Aiaiaiaiai…$"
 
 Route127_Text_CamdenPostBattle:
-	.string "A well-played match leaves me feeling\n"
-	.string "refreshed and serene.$"
+	.string "Na een mooi gevecht voel ik me\n"
+	.string "weer fris en rustig.$"
 
 Route127_Text_DonnyIntro:
-	.string "Do you have a rival whom you just\n"
-	.string "hate to lose against?$"
+	.string "Heb jij ook een rivaal van wie je\n"
+	.string "echt niet wilt verliezen?$"
 
 Route127_Text_DonnyDefeat:
-	.string "Arrrgh!\n"
-	.string "I hate losing!$"
+	.string "Argh! Ik haat verliezen!$"
 
 Route127_Text_DonnyPostBattle:
-	.string "If you have a rival, don't you get the\n"
-	.string "feeling that you have to keep getting\l"
-	.string "better?$"
+	.string "Als je een rivaal hebt, wil je\n"
+	.string "toch steeds beter worden?$"
 
 Route127_Text_JonahIntro:
-	.string "Through fishing, I have attained a\n"
-	.string "state of becalmed serenity…\p"
-	.string "Please, allow me to demonstrate…$"
+	.string "Door te vissen heb ik volmaakte\n"
+	.string "rust gevonden…\p"
+	.string "Sta me toe dat te laten zien…$"
 
 Route127_Text_JonahDefeat:
-	.string "Though I have lost, my heart remains\n"
-	.string "calm…$"
+	.string "Ik heb verloren, maar mijn hart\n"
+	.string "blijft rustig…$"
 
 Route127_Text_JonahPostBattle:
-	.string "It matters not that I catch nothing.\n"
-	.string "The line remains in the water…$"
+	.string "Het geeft niet dat ik niks vang.\n"
+	.string "Mijn dobber blijft in het water…$"
 
 Route127_Text_HenryIntro:
-	.string "Whoops! Don't tell me I snagged\n"
-	.string "a SURFING POKéMON?$"
+	.string "Oeps! Heb ik nou een Pokémon aan\n"
+	.string "de haak die SURF gebruikt?$"
 
 Route127_Text_HenryDefeat:
-	.string "I can't keep up!$"
+	.string "Ik kan je niet bijhouden!$"
 
 Route127_Text_HenryPostBattle:
-	.string "It'd be a handful if I hooked\n"
-	.string "your tough POKéMON!$"
+	.string "Als ik zo'n sterke Pokémon als\n"
+	.string "die van jou aan de haak sla, heb\l"
+	.string "ik mijn handen vol!$"
 
 Route127_Text_RogerIntro:
-	.string "Well, hey! This is a match between\n"
-	.string "a POKéMON fan and a fishing buff!$"
+	.string "Hé, kijk eens aan! Een gevecht\n"
+	.string "tussen een Pokémon-fan en een\l"
+	.string "fanatieke visser!$"
 
 Route127_Text_RogerDefeat:
-	.string "No! My line's all tangled!\n"
-	.string "The party's over!$"
+	.string "Nee! Mijn lijn zit helemaal in de\n"
+	.string "knoop! Einde oefening!$"
 
 Route127_Text_RogerPostBattle:
-	.string "My fishing line's doing a dance!\n"
-	.string "The tangle tango! Hahaha, snarl!$"
+	.string "Mijn vislijn doet een dansje! De\n"
+	.string "knopen-tango! Hahaha!$"
 
 Route127_Text_AidanIntro:
-	.string "BIRD POKéMON have excellent vision.\n"
-	.string "They spot prey from great heights.$"
+	.string "Vogel-Pokémon hebben scherpe\n"
+	.string "ogen. Ze zien hun prooi al van\l"
+	.string "grote hoogte.$"
 
 Route127_Text_AidanDefeat:
-	.string "Whew… I give up.$"
+	.string "Poeh… Ik geef het op.$"
 
 Route127_Text_AidanPostBattle:
-	.string "There're lots of diving spots in\n"
-	.string "the sea around here.\p"
-	.string "You can spot them easily from the sky\n"
-	.string "because of their darker color.$"
+	.string "Hier in zee kun je op veel\n"
+	.string "plekken duiken met DIVE.\p"
+	.string "Vanuit de lucht zie je ze goed.\n"
+	.string "Het water is daar donkerder.$"
 
 Route127_Text_KojiIntro:
-	.string "Run in your bare feet.\n"
-	.string "That will toughen up your soles!$"
+	.string "Ga eens op blote voeten rennen.\n"
+	.string "Daar krijg je sterke voetzolen\l"
+	.string "van!$"
 
 Route127_Text_KojiDefeat:
-	.string "Yowch!\n"
-	.string "I got a pebble under a toenail!$"
+	.string "Au! Er zit een steentje onder\n"
+	.string "mijn teennagel!$"
 
 Route127_Text_KojiPostBattle:
-	.string "Going barefoot feels great.\n"
-	.string "But your RUNNING SHOES are cool, too.$"
+	.string "Op blote voeten lopen is\n"
+	.string "heerlijk. Maar jouw\l"
+	.string "hardloopschoenen zijn ook gaaf.$"
 
 Route127_Text_KojiRegister:
-	.string "This is what I do to people who beat me!\n"
-	.string "I hope we can do this again.$"
+	.string "Dit doe ik altijd als iemand van\n"
+	.string "me wint! Hopelijk kunnen we nog\l"
+	.string "eens vechten.$"
 
 Route127_Text_KojiRematchIntro:
-	.string "I still run in my bare feet daily.\n"
-	.string "My soles are tough!$"
+	.string "Ik ren nog steeds elke dag op\n"
+	.string "blote voeten. Mijn voetzolen zijn\l"
+	.string "keihard!$"
 
 Route127_Text_KojiRematchDefeat:
-	.string "Yowch!\n"
-	.string "Pebbles dug into my arches!$"
+	.string "Au! Er prikken steentjes in mijn\n"
+	.string "voeten!$"
 
 Route127_Text_KojiPostRematch:
-	.string "Want to go barefoot for a while?\n"
-	.string "So I can try your RUNNING SHOES?$"
+	.string "Wil je even op blote voeten\n"
+	.string "lopen? Dan kan ik je\l"
+	.string "hardloopschoenen eens proberen.$"
 
 Route127_Text_AthenaIntro:
-	.string "We should have a slow and methodical\n"
-	.string "match.$"
+	.string "Laten we de tijd nemen en goed\n"
+	.string "nadenken over elke zet.$"
 
 Route127_Text_AthenaDefeat:
-	.string "You didn't give me the chance to\n"
-	.string "do any strategizing.$"
+	.string "Ik kreeg niet eens de kans om een\n"
+	.string "plan te bedenken.$"
 
 Route127_Text_AthenaPostBattle:
-	.string "When I'm surrounded by the blue sea\n"
-	.string "and sky, it feels as if time slows down.$"
+	.string "Met al dat blauw van de zee en de\n"
+	.string "lucht om me heen lijkt de tijd\l"
+	.string "langzamer te gaan.$"
 
 Route128_Text_IsaiahIntro:
 	.string "EVER GRANDE CITY is nog ver weg…$"

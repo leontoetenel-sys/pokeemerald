@@ -102,99 +102,102 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadSizeRecord::
 	end
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
-	.string "Do you know the POKéMON SEEDOT?\n"
-	.string "It's hardly ever seen in SOOTOPOLIS.\p"
-	.string "Anyway, I love big SEEDOT.\n"
-	.string "The bigger the better.\p"
-	.string "But my younger brother, he says that\n"
-	.string "LOTAD is bigger.\p"
-	.string "That's silly.\n"
-	.string "SEEDOT has to be bigger than that!\p"
-	.string "Huh? Do you have a SEEDOT with you?\n"
-	.string "P-p-please, show me!$"
+	.string "Ken je de Pokémon SEEDOT? Die zie\n"
+	.string "je bijna nooit in SOOTOPOLIS.\p"
+	.string "Ik hou van grote SEEDOT. Hoe\n"
+	.string "groter, hoe beter!\p"
+	.string "Maar mijn broertje zegt dat LOTAD\n"
+	.string "groter is.\p"
+	.string "Wat een onzin! SEEDOT is toch\n"
+	.string "veel groter!\p"
+	.string "Hè? Heb jij een SEEDOT bij je?\n"
+	.string "L-laat eens zien, alsjeblieft!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad:
-	.string "{STR_VAR_2} inches!\n"
-	.string "Oh, my gosh, this is a big one!\p"
-	.string "It might even beat the big LOTAD\n"
-	.string "my younger brother saw!\p"
-	.string "Thanks for showing me.\n"
-	.string "This is my thanks!$"
+	.string "{STR_VAR_2} inch! Mijn hemel,\n"
+	.string "wat een grote!\p"
+	.string "Misschien is deze zelfs groter\n"
+	.string "dan de enorme LOTAD die mijn\l"
+	.string "broertje zag!\p"
+	.string "Bedankt dat ik mocht kijken.\n"
+	.string "Hier, dit is voor jou!$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion1:
-	.string "{PLAYER} received a POTION.$"
+	.string "{PLAYER} kreeg een POTION.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1:
-	.string "Hunh?\n"
-	.string "Your BAG is crammed full.$"
+	.string "Hè? Je rugzak zit helemaal vol.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
-	.string "{STR_VAR_2} inches, is it?\p"
-	.string "Hmm… I've seen a bigger SEEDOT\n"
-	.string "than this one.$"
+	.string "{STR_VAR_2} inch, zeg je?\p"
+	.string "Hmm… Ik heb weleens een grotere\n"
+	.string "SEEDOT gezien.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot:
-	.string "Oh, now this is quite something…\n"
-	.string "But it's not a SEEDOT!$"
+	.string "Zo, die mag er zijn… Maar dat is\n"
+	.string "geen SEEDOT!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot:
-	.string "You don't have a big SEEDOT?\n"
-	.string "That's too bad…\p"
-	.string "If you get a big SEEDOT, please\n"
-	.string "come show me.$"
+	.string "Heb je geen grote SEEDOT? Wat\n"
+	.string "jammer…\p"
+	.string "Als je er eentje vindt, kom je\n"
+	.string "die dan laten zien?$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory:
-	.string "The biggest SEEDOT in history!\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3}-inch giant!\p"
-	.string "A SEEDOT bigger than a LOTAD\n"
-	.string "always wanted!$"
+	.string "De grootste SEEDOT ooit! Die van\n"
+	.string "{STR_VAR_2} is maar liefst\l"
+	.string "{STR_VAR_3} inch!\p"
+	.string "Gezocht: een SEEDOT die groter is\n"
+	.string "dan een LOTAD!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad:
-	.string "Do you know the POKéMON LOTAD?\n"
-	.string "It's rarely seen in SOOTOPOLIS.\p"
-	.string "I love, I mean love, big LOTAD!\p"
-	.string "My big brother says that SEEDOT is\n"
-	.string "bigger.\p"
-	.string "But that's wrong! Everyone knows that\n"
-	.string "LOTAD is a lot bigger.\p"
-	.string "Hunh? Do you have a LOTAD?\n"
-	.string "P-p-please show me!$"
+	.string "Ken je de Pokémon LOTAD? Die zie\n"
+	.string "je zelden in SOOTOPOLIS.\p"
+	.string "Ik ben dol, echt dol op grote\n"
+	.string "LOTAD!\p"
+	.string "Mijn grote broer zegt dat SEEDOT\n"
+	.string "groter is.\p"
+	.string "Maar dat klopt niet! Iedereen\n"
+	.string "weet dat LOTAD veel groter is.\p"
+	.string "Hè? Heb jij een LOTAD? L-laat\n"
+	.string "eens zien, alsjeblieft!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot:
-	.string "{STR_VAR_2} inches!\n"
-	.string "Wow, that is big!\p"
-	.string "It might be even bigger than the huge\n"
-	.string "SEEDOT my big brother saw.\p"
-	.string "Thanks for showing me!\n"
-	.string "This is my thanks!$"
+	.string "{STR_VAR_2} inch! Wauw, wat\n"
+	.string "groot!\p"
+	.string "Misschien is deze zelfs groter\n"
+	.string "dan de enorme SEEDOT die mijn\l"
+	.string "grote broer zag.\p"
+	.string "Bedankt dat ik mocht kijken!\n"
+	.string "Hier, dit is voor jou!$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion2:
-	.string "{PLAYER} received a POTION.$"
+	.string "{PLAYER} kreeg een POTION.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2:
-	.string "Hunh?\n"
-	.string "Your BAG is crammed full.$"
+	.string "Hè? Je rugzak zit helemaal vol.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
-	.string "{STR_VAR_2} inches?\p"
-	.string "Hmm… I've seen a bigger LOTAD\n"
-	.string "than this one here.$"
+	.string "{STR_VAR_2} inch?\p"
+	.string "Hmm… Ik heb weleens een grotere\n"
+	.string "LOTAD gezien.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
-	.string "Well, isn't this something!\n"
-	.string "But it's no LOTAD!$"
+	.string "Nou, die mag er zijn! Maar het is\n"
+	.string "geen LOTAD!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:
-	.string "Don't you have a big LOTAD?\n"
-	.string "How disappointing…\p"
-	.string "If you get a big LOTAD, please\n"
-	.string "come show me!$"
+	.string "Heb je geen grote LOTAD? Wat\n"
+	.string "jammer…\p"
+	.string "Als je een grote LOTAD vindt, kom\n"
+	.string "hem dan laten zien!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory:
-	.string "The biggest LOTAD in history!\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3}-inch colossus!\p"
-	.string "A LOTAD bigger than a SEEDOT\n"
-	.string "always wanted!$"
+	.string "De grootste LOTAD ooit! Die van\n"
+	.string "{STR_VAR_2} is maar liefst\l"
+	.string "{STR_VAR_3} inch!\p"
+	.string "Gezocht: een LOTAD die groter is\n"
+	.string "dan een SEEDOT!$"
 

@@ -200,35 +200,36 @@ Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries:
 	.string "I want some candy, too.$"
 
 SootopolisCity_Text_NameIsKiriHaveOneOfThese:
-	.string "Hi, what's your name?\p"
-	.string "… … …  … … …  … … …\n"
-	.string "Okay. That's nice!\p"
-	.string "My name is KIRI.\p"
-	.string "My mommy and daddy named me that so\n"
-	.string "I would grow healthy and warmhearted.\l"
-	.string "That's what they wished.\p"
-	.string "You can have one of these.$"
+	.string "Hoi, hoe heet jij?\p"
+	.string "… … … Wat een mooie naam!\p"
+	.string "Ik heet KIRI.\p"
+	.string "Mama en papa gaven me die naam\n"
+	.string "omdat ze hoopten dat ik gezond\l"
+	.string "zou opgroeien en een warm hart\l"
+	.string "zou hebben. Dat was hun wens.\p"
+	.string "Hier, jij mag er eentje hebben.$"
 
 SootopolisCity_Text_GiveYouThisBerryToo:
-	.string "KIRI will give you this BERRY, too!\n"
-	.string "I really like it lots!$"
+	.string "Deze bes krijg je ook van KIRI!\n"
+	.string "Die vind ik zelf héél lekker!$"
 
 SootopolisCity_Text_WhatKindOfWishInYourName:
-	.string "I wonder what kind of wish is included\n"
-	.string "in your name.$"
+	.string "Ik ben benieuwd welke wens er in\n"
+	.string "jouw naam verstopt zit.$"
 
 SootopolisCity_Text_LikeSeasonBornIn:
-	.string "Spring, summer, autumn, and winter.\p"
-	.string "If you're born in springtime, do you like\n"
-	.string "the spring, and if you're born in the\l"
-	.string "summer, do you like the summer?$"
+	.string "Lente, zomer, herfst en winter.\p"
+	.string "Als je in de lente geboren bent,\n"
+	.string "hou je dan van de lente? En als\l"
+	.string "je in de zomer geboren bent, hou\l"
+	.string "je dan van de zomer?$"
 
 SootopolisCity_Text_ThenILoveAutumn:
-	.string "Then KIRI was born in the autumn,\n"
-	.string "so I love the autumn!\p"
-	.string "Which season do you like?$"
+	.string "KIRI is in de herfst geboren, dus\n"
+	.string "ik ben dol op de herfst!\p"
+	.string "Wat is jouw lievelingsseizoen?$"
 
 SootopolisCity_Text_OhDoesntMatter:
-	.string "Oh…\n"
-	.string "It doesn't matter…\p"
-	.string "There's so much that I want to know…$"
+	.string "O… Laat maar…\p"
+	.string "Er is nog zoveel dat ik wil\n"
+	.string "weten…$"

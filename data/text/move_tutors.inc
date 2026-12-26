@@ -189,27 +189,26 @@ MoveTutor_Text_DynamicPunchTaught:
 	.string "met die DYNAMICPUNCH!$"
 
 MoveTutor_Text_DoubleEdgeTeach:
-	.string "Sigh…\p"
-	.string "SOOTOPOLIS's GYM LEADER is really\n"
-	.string "lovably admirable.\p"
-	.string "But that also means I have many\n"
-	.string "rivals for his attention.\p"
-	.string "He's got appeal with a DOUBLE-EDGE.\n"
-	.string "I couldn't even catch his eye.\p"
-	.string "Please, let me teach your POKéMON\n"
-	.string "the move DOUBLE-EDGE!$"
+	.string "Zucht…\p"
+	.string "De gymleider van SOOTOPOLIS is zo\n"
+	.string "lief en zo knap!\p"
+	.string "Maar ik ben lang niet de enige\n"
+	.string "die zijn aandacht wil.\p"
+	.string "Verliefd zijn heeft twee kanten.\n"
+	.string "Hij keek me niet eens aan…\p"
+	.string "Mag ik jouw Pokémon de aanval\n"
+	.string "DOUBLE-EDGE leren?$"
 
 MoveTutor_Text_DoubleEdgeDeclined:
-	.string "Oh…\n"
-	.string "Even you rejected me…$"
+	.string "O… Zelfs jij wijst me af…$"
 
 MoveTutor_Text_DoubleEdgeWhichMon:
-	.string "Okay, which POKéMON should I teach\n"
-	.string "DOUBLE-EDGE?$"
+	.string "Goed, welke Pokémon zal ik\n"
+	.string "DOUBLE-EDGE leren?$"
 
 MoveTutor_Text_DoubleEdgeTaught:
-	.string "I won't live for love anymore!\n"
-	.string "I'll become tough!$"
+	.string "Het is uit met die liefde! Ik ga\n"
+	.string "sterk worden!$"
 
 MoveTutor_Text_ExplosionTeach:
 	.string "I don't intend to be going nowhere\n"

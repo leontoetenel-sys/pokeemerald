@@ -53,23 +53,24 @@ SootopolisCity_Mart_EventScript_GentlemanNoLegendaries::
 	end
 
 SootopolisCity_Mart_Text_PPUpIsGreat:
-	.string "PP UP is great!\p"
-	.string "It raises the POWER POINTS, the PP,\n"
-	.string "of a POKéMON move.$"
+	.string "PP UP is geweldig!\p"
+	.string "Het verhoogt de PP van een\n"
+	.string "aanval. Zo kan je Pokémon die\l"
+	.string "aanval vaker gebruiken.$"
 
 SootopolisCity_Mart_Text_TooScaryOutside:
-	.string "What…\n"
-	.string "What is happening?\p"
-	.string "I really want to know, but it's too\n"
-	.string "scary to go outside.$"
+	.string "Wat… Wat gebeurt er?\p"
+	.string "Ik wil het dolgraag weten, maar\n"
+	.string "ik durf niet naar buiten.$"
 
 SootopolisCity_Mart_Text_FullRestoreItemOfDreams:
-	.string "Do you know FULL RESTORE?\p"
-	.string "Full restoration of HP!\n"
-	.string "Eradication of all status problems!\p"
-	.string "It's truly an item of your dreams!$"
+	.string "Ken je FULL RESTORE?\p"
+	.string "Alle HP weer vol! Alle\n"
+	.string "statusproblemen genezen!\p"
+	.string "Daar droomt toch elke trainer\n"
+	.string "van?$"
 
 SootopolisCity_Mart_Text_DidSomethingAwaken:
-	.string "This weather…\n"
-	.string "Did something awaken?$"
+	.string "Dit weer… Zou er iets wakker\n"
+	.string "geworden zijn?$"
 
